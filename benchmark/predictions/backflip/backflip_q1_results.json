@@ -1,0 +1,305 @@
+{
+ "flexpert139": {
+  "n": 139,
+  "pearson300": {
+   "backflip_mean": 0.9412224545923707,
+   "backflip_mean_ci95": [
+    0.9307722392409149,
+    0.9506108761745731
+   ],
+   "backflip_median": 0.960378422870774,
+   "backflip_median_ci95": [
+    0.9504929996755932,
+    0.9704348513659844
+   ],
+   "meltra_mean": 0.8125314831401381,
+   "meltra_median": 0.8584195590618728,
+   "paired_median_diff": 0.0928854420410925,
+   "paired_mean_diff": 0.12869097145223268,
+   "backflip_wins": 129,
+   "wilcoxon_p": 2.9900362655308185e-22
+  },
+  "spearman300": {
+   "backflip_mean": 0.9172657225126766,
+   "backflip_mean_ci95": [
+    0.903334373740085,
+    0.9291883773243628
+   ],
+   "backflip_median": 0.9409564016104501,
+   "backflip_median_ci95": [
+    0.9332957072716361,
+    0.9467253903626188
+   ],
+   "meltra_mean": 0.7714758773674842,
+   "meltra_median": 0.8040520012898535,
+   "paired_median_diff": 0.13074475862898527,
+   "paired_mean_diff": 0.14578984514519241,
+   "backflip_wins": 131,
+   "wilcoxon_p": 2.588091894325669e-22
+  },
+  "mae300_A": {
+   "backflip_mean": 0.40629795560913384,
+   "backflip_mean_ci95": [
+    0.3310904344877555,
+    0.4921235108002727
+   ],
+   "backflip_median": 0.22065266236693337,
+   "backflip_median_ci95": [
+    0.19192612498274966,
+    0.26755587896457494
+   ],
+   "meltra_mean": 0.8822418472000794,
+   "meltra_median": 0.6351033993446045,
+   "paired_median_diff": -0.3688646802448091,
+   "paired_mean_diff": -0.47594389159094563,
+   "backflip_wins": 128,
+   "wilcoxon_p": 5.0655765085066586e-20
+  }
+ },
+ "dynamode82": {
+  "n": 82,
+  "pearson300": {
+   "backflip_mean": 0.8748531701582187,
+   "backflip_mean_ci95": [
+    0.8567776236195167,
+    0.8926289615920744
+   ],
+   "backflip_median": 0.8908148075740747,
+   "backflip_median_ci95": [
+    0.8648988342202125,
+    0.9103926044455417
+   ],
+   "meltra_mean": 0.8121624342119081,
+   "meltra_median": 0.8495522160015523,
+   "paired_median_diff": 0.04323997581415723,
+   "paired_mean_diff": 0.0626907359463104,
+   "backflip_wins": 61,
+   "wilcoxon_p": 2.1285641264006063e-06
+  },
+  "spearman300": {
+   "backflip_mean": 0.8521821560531069,
+   "backflip_mean_ci95": [
+    0.8343310208802073,
+    0.8685265061797953
+   ],
+   "backflip_median": 0.8637904564927587,
+   "backflip_median_ci95": [
+    0.852695166204279,
+    0.8861987028836592
+   ],
+   "meltra_mean": 0.7440839680418673,
+   "meltra_median": 0.7711098812417085,
+   "paired_median_diff": 0.10526149612836028,
+   "paired_mean_diff": 0.10809818801123952,
+   "backflip_wins": 66,
+   "wilcoxon_p": 8.915917491849355e-10
+  },
+  "mae300_A": {
+   "backflip_mean": 0.5019766413744389,
+   "backflip_mean_ci95": [
+    0.4189299181990862,
+    0.5912725760028267
+   ],
+   "backflip_median": 0.34513387215612135,
+   "backflip_median_ci95": [
+    0.31099205367451005,
+    0.3747921563013158
+   ],
+   "meltra_mean": 0.8421636861613653,
+   "meltra_median": 0.5973221398581077,
+   "paired_median_diff": -0.2189338531480753,
+   "paired_mean_diff": -0.3401870447869265,
+   "backflip_wins": 68,
+   "wilcoxon_p": 8.660574203589419e-10
+  }
+ },
+ "contamination": {
+  "checkpoint_train_split": "AlphaFlow (train_csv=alphaflow_train.csv, 1266 chains; from checkpoint hyper_parameters)",
+  "flexpert139": {
+   "n": 139,
+   "in_alphaflow_train": 107,
+   "in_alphaflow_val": 8,
+   "in_alphaflow_test": 24,
+   "in_neither": 0
+  },
+  "dynamode82": {
+   "n": 82,
+   "in_alphaflow_train": 0,
+   "in_alphaflow_val": 0,
+   "in_alphaflow_test": 82,
+   "in_neither": 0
+  },
+  "paper_table1_note": "Paper Table 1 (0.87 mean Pearson, 0.58 A MAE) is for a FlexPert-split-trained model; the released backflip-2.1 checkpoint is AlphaFlow-split-trained, so Table 1 is NOT reproducible from the released weights (would need retraining on the FlexPert split). The 139-set numbers below are therefore contaminated and must never be reported as a clean win."
+ },
+ "flexpert139_clean32": {
+  "n": 32,
+  "pearson300": {
+   "backflip_mean": 0.8919199087254678,
+   "backflip_mean_ci95": [
+    0.8668286235767104,
+    0.9149785772358144
+   ],
+   "backflip_median": 0.9031114580513162,
+   "backflip_median_ci95": [
+    0.8690271066957935,
+    0.9370977882743703
+   ],
+   "meltra_mean": 0.8371753418851252,
+   "meltra_median": 0.8719318581934047,
+   "paired_median_diff": 0.03033980874305453,
+   "paired_mean_diff": 0.05474456684034249,
+   "backflip_wins": 24,
+   "wilcoxon_p": 0.0015479698777198792
+  },
+  "spearman300": {
+   "backflip_mean": 0.8748195501349926,
+   "backflip_mean_ci95": [
+    0.8533006682557749,
+    0.8955121576320073
+   ],
+   "backflip_median": 0.8797278747847701,
+   "backflip_median_ci95": [
+    0.8540257667995466,
+    0.9038266960969701
+   ],
+   "meltra_mean": 0.7850587230184338,
+   "meltra_median": 0.8202698319205948,
+   "paired_median_diff": 0.06498324855981052,
+   "paired_mean_diff": 0.08976082711655878,
+   "backflip_wins": 25,
+   "wilcoxon_p": 0.00025640055537223816
+  },
+  "mae300_A": {
+   "backflip_mean": 0.5088648707207619,
+   "backflip_mean_ci95": [
+    0.37383201587955067,
+    0.6570844499692333
+   ],
+   "backflip_median": 0.328921278591641,
+   "backflip_median_ci95": [
+    0.29056851285505436,
+    0.3746157185317681
+   ],
+   "meltra_mean": 0.8625704384572241,
+   "meltra_median": 0.5985834243774095,
+   "paired_median_diff": -0.22612578870511624,
+   "paired_mean_diff": -0.35370556773646233,
+   "backflip_wins": 29,
+   "wilcoxon_p": 2.0042061805725098e-06
+  }
+ },
+ "flexpert139_clean24": {
+  "n": 24,
+  "pearson300": {
+   "backflip_mean": 0.8984123567453476,
+   "backflip_mean_ci95": [
+    0.8736267384719023,
+    0.9222842245293748
+   ],
+   "backflip_median": 0.9031114580513162,
+   "backflip_median_ci95": [
+    0.8666420370906756,
+    0.9460514145604219
+   ],
+   "meltra_mean": 0.8481391600221265,
+   "meltra_median": 0.8792441310638055,
+   "paired_median_diff": 0.03033980874305453,
+   "paired_mean_diff": 0.05027319672322089,
+   "backflip_wins": 18,
+   "wilcoxon_p": 0.005897641181945801
+  },
+  "spearman300": {
+   "backflip_mean": 0.8739567997207137,
+   "backflip_mean_ci95": [
+    0.8472040121689097,
+    0.8998887824753304
+   ],
+   "backflip_median": 0.8759528844369096,
+   "backflip_median_ci95": [
+    0.8514947025796938,
+    0.9111578383996494
+   ],
+   "meltra_mean": 0.7768349191789962,
+   "meltra_median": 0.8160469907602743,
+   "paired_median_diff": 0.06498324855981052,
+   "paired_mean_diff": 0.09712188054171733,
+   "backflip_wins": 18,
+   "wilcoxon_p": 0.002245783805847168
+  },
+  "mae300_A": {
+   "backflip_mean": 0.5637443194338235,
+   "backflip_mean_ci95": [
+    0.388916443492187,
+    0.7571335798405044
+   ],
+   "backflip_median": 0.328921278591641,
+   "backflip_median_ci95": [
+    0.2518705958174803,
+    0.5984991462414082
+   ],
+   "meltra_mean": 0.9458792570009434,
+   "meltra_median": 0.6311579563773158,
+   "paired_median_diff": -0.22612578870511624,
+   "paired_mean_diff": -0.38213493756711986,
+   "backflip_wins": 21,
+   "wilcoxon_p": 0.0001270771026611328
+  }
+ },
+ "dynamode82_clean": {
+  "n": 82,
+  "pearson300": {
+   "backflip_mean": 0.8748531701582187,
+   "backflip_mean_ci95": [
+    0.8567776236195167,
+    0.8926289615920744
+   ],
+   "backflip_median": 0.8908148075740747,
+   "backflip_median_ci95": [
+    0.8648988342202125,
+    0.9103926044455417
+   ],
+   "meltra_mean": 0.8121624342119081,
+   "meltra_median": 0.8495522160015523,
+   "paired_median_diff": 0.04323997581415723,
+   "paired_mean_diff": 0.0626907359463104,
+   "backflip_wins": 61,
+   "wilcoxon_p": 2.1285641264006063e-06
+  },
+  "spearman300": {
+   "backflip_mean": 0.8521821560531069,
+   "backflip_mean_ci95": [
+    0.8343310208802073,
+    0.8685265061797953
+   ],
+   "backflip_median": 0.8637904564927587,
+   "backflip_median_ci95": [
+    0.852695166204279,
+    0.8861987028836592
+   ],
+   "meltra_mean": 0.7440839680418673,
+   "meltra_median": 0.7711098812417085,
+   "paired_median_diff": 0.10526149612836028,
+   "paired_mean_diff": 0.10809818801123952,
+   "backflip_wins": 66,
+   "wilcoxon_p": 8.915917491849355e-10
+  },
+  "mae300_A": {
+   "backflip_mean": 0.5019766413744389,
+   "backflip_mean_ci95": [
+    0.4189299181990862,
+    0.5912725760028267
+   ],
+   "backflip_median": 0.34513387215612135,
+   "backflip_median_ci95": [
+    0.31099205367451005,
+    0.3747921563013158
+   ],
+   "meltra_mean": 0.8421636861613653,
+   "meltra_median": 0.5973221398581077,
+   "paired_median_diff": -0.2189338531480753,
+   "paired_mean_diff": -0.3401870447869265,
+   "backflip_wins": 68,
+   "wilcoxon_p": 8.660574203589419e-10
+  }
+ }
+}

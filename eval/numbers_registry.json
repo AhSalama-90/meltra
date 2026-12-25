@@ -1,0 +1,3163 @@
+{
+  "fields": {
+    "aggregation": "mean | median | none (none only for a single value that is not an average, e.g. a parameter count or a p-value)",
+    "key": "unique id, MUST end in _mean or _median when it is an aggregation (a bare key with no _mean/_median suffix is rejected by the check script)",
+    "metric": "Spearman | Pearson | MAE | AUROC | p_value | count | ratio | other (free text if other)",
+    "n": "sample size the number is computed over (integer; null ONLY for a pure constant such as a parameter count, and then aggregation must be 'none')",
+    "scope": "dataset + temperature + model, e.g. 'ATLAS Strict OOD n=866, 300K, aSAMt' or 'test-529, 320K, Meltra frozen'",
+    "source": {
+      "file": "path relative to meltra/ (the raw file the number came from)",
+      "md5": "MD5 of that file at the time the number was recorded",
+      "script": "script that produced it (or 'manual extraction' with the extraction command)"
+    },
+    "value": "the number, copied verbatim from the source file (full float precision; rounding happens only at render time)"
+  },
+  "fields_required": [
+    "key",
+    "value",
+    "n",
+    "metric",
+    "aggregation",
+    "scope",
+    "source"
+  ],
+  "numbers": [
+    {
+      "aggregation": "mean",
+      "key": "asamt_spearman300_mean",
+      "metric": "Spearman",
+      "n": 48,
+      "scope": "ATLAS Strict OOD (48/50), 300K, aSAMt",
+      "source": {
+        "file": "results/full/asamt_stage1/compare48.json",
+        "md5": "83c52c2230a4178fd2309780fca4c696",
+        "script": "scripts/85_asamt_compare50.py"
+      },
+      "value": 0.8785
+    },
+    {
+      "aggregation": "median",
+      "key": "asamt_spearman300_median",
+      "metric": "Spearman",
+      "n": 48,
+      "scope": "ATLAS Strict OOD (48/50), 300K, aSAMt",
+      "source": {
+        "file": "results/full/asamt_stage1/compare48.json",
+        "md5": "83c52c2230a4178fd2309780fca4c696",
+        "script": "scripts/85_asamt_compare50.py"
+      },
+      "value": 0.8862
+    },
+    {
+      "aggregation": "mean",
+      "key": "meltra_asamt48_spearman300_mean",
+      "metric": "Spearman",
+      "n": 48,
+      "scope": "ATLAS Strict OOD (48/50), 300K, Meltra frozen (same 48 domains as aSAMt)",
+      "source": {
+        "file": "results/full/asamt_stage1/compare48.json",
+        "md5": "83c52c2230a4178fd2309780fca4c696",
+        "script": "scripts/85_asamt_compare50.py"
+      },
+      "value": 0.7885
+    },
+    {
+      "aggregation": "median",
+      "key": "meltra_asamt48_spearman300_median",
+      "metric": "Spearman",
+      "n": 48,
+      "scope": "ATLAS Strict OOD (48/50), 300K, Meltra frozen (same 48 domains as aSAMt)",
+      "source": {
+        "file": "results/full/asamt_stage1/compare48.json",
+        "md5": "83c52c2230a4178fd2309780fca4c696",
+        "script": "scripts/85_asamt_compare50.py"
+      },
+      "value": 0.7958
+    },
+    {
+      "aggregation": "mean",
+      "key": "asamt_mae300_A_mean",
+      "metric": "MAE",
+      "n": 48,
+      "scope": "ATLAS Strict OOD (48/50), 300K, aSAMt, Angstrom",
+      "source": {
+        "file": "results/full/asamt_stage1/compare48.json",
+        "md5": "83c52c2230a4178fd2309780fca4c696",
+        "script": "scripts/85_asamt_compare50.py"
+      },
+      "value": 1.5346
+    },
+    {
+      "aggregation": "mean",
+      "key": "meltra_asamt48_mae300_A_mean",
+      "metric": "MAE",
+      "n": 48,
+      "scope": "ATLAS Strict OOD (48/50), 300K, Meltra frozen, Angstrom",
+      "source": {
+        "file": "results/full/asamt_stage1/compare48.json",
+        "md5": "83c52c2230a4178fd2309780fca4c696",
+        "script": "scripts/85_asamt_compare50.py"
+      },
+      "value": 0.7408
+    },
+    {
+      "aggregation": "none",
+      "key": "asamt_vs_meltra_spearman_wilcoxon_p",
+      "metric": "p_value",
+      "n": 48,
+      "scope": "ATLAS Strict OOD (48/50), 300K, paired Wilcoxon aSAMt vs Meltra Spearman",
+      "source": {
+        "file": "results/full/asamt_stage1/compare48.json",
+        "md5": "83c52c2230a4178fd2309780fca4c696",
+        "script": "scripts/85_asamt_compare50.py"
+      },
+      "value": 4.5647716717667215e-08
+    },
+    {
+      "aggregation": "none",
+      "key": "asamt_vs_meltra_mae_wilcoxon_p",
+      "metric": "p_value",
+      "n": 48,
+      "scope": "ATLAS Strict OOD (48/50), 300K, paired Wilcoxon aSAMt vs Meltra MAE",
+      "source": {
+        "file": "results/full/asamt_stage1/compare48.json",
+        "md5": "83c52c2230a4178fd2309780fca4c696",
+        "script": "scripts/85_asamt_compare50.py"
+      },
+      "value": 2.7285041767299845e-05
+    },
+    {
+      "aggregation": "median",
+      "key": "headroom_true_379_median",
+      "metric": "Spearman",
+      "n": 529,
+      "scope": "test-529, 379K, true headroom (noise ceiling minus oracle 320K vs 379K)",
+      "source": {
+        "file": "results/full/headroom_379_413_450/headroom_379_413_450.json",
+        "md5": "5e65d80cb65ac4ae073b5a1455f45c83",
+        "script": "results/full/headroom_379_413_450/headroom_379_413_450.py"
+      },
+      "value": 0.07785724378946379
+    },
+    {
+      "aggregation": "median",
+      "key": "headroom_true_413_median",
+      "metric": "Spearman",
+      "n": 529,
+      "scope": "test-529, 413K, true headroom (noise ceiling minus oracle 320K vs 413K)",
+      "source": {
+        "file": "results/full/headroom_379_413_450/headroom_379_413_450.json",
+        "md5": "5e65d80cb65ac4ae073b5a1455f45c83",
+        "script": "results/full/headroom_379_413_450/headroom_379_413_450.py"
+      },
+      "value": 0.16186462428538506
+    },
+    {
+      "aggregation": "median",
+      "key": "headroom_true_450_median",
+      "metric": "Spearman",
+      "n": 529,
+      "scope": "test-529, 450K, true headroom (noise ceiling minus oracle 320K vs 450K)",
+      "source": {
+        "file": "results/full/headroom_379_413_450/headroom_379_413_450.json",
+        "md5": "5e65d80cb65ac4ae073b5a1455f45c83",
+        "script": "results/full/headroom_379_413_450/headroom_379_413_450.py"
+      },
+      "value": 0.39012501837019953
+    },
+    {
+      "aggregation": "mean",
+      "key": "headroom_true_450_mean",
+      "metric": "Spearman",
+      "n": 529,
+      "scope": "test-529, 450K, true headroom (noise ceiling minus oracle 320K vs 450K)",
+      "source": {
+        "file": "results/full/headroom_379_413_450/headroom_379_413_450.json",
+        "md5": "5e65d80cb65ac4ae073b5a1455f45c83",
+        "script": "results/full/headroom_379_413_450/headroom_379_413_450.py"
+      },
+      "value": 0.45736922917460227
+    },
+    {
+      "aggregation": "median",
+      "key": "oracle_320_vs_450_median",
+      "metric": "Spearman",
+      "n": 529,
+      "scope": "test-529, oracle true-320K RMSF vs true-450K RMSF",
+      "source": {
+        "file": "results/full/headroom_379_413_450/headroom_379_413_450.json",
+        "md5": "5e65d80cb65ac4ae073b5a1455f45c83",
+        "script": "results/full/headroom_379_413_450/headroom_379_413_450.py"
+      },
+      "value": 0.5602851227260514
+    },
+    {
+      "aggregation": "none",
+      "key": "loto450_frobenius_320K_p",
+      "metric": "p_value",
+      "n": 529,
+      "scope": "test-529, LOTO-450 clean, Sigma Frobenius cosine vs ANM at 320K (the max p across LOTO-450 temps; this is why the blanket 'all p < 1e-37' was FALSE)",
+      "source": {
+        "file": "results/full/loto_sigma_table.json",
+        "md5": "01a5a1d1094b4083b2aed0b48a28ddf8",
+        "script": "loto_sigma_table.py (see results/full/loto_sigma_table.md:40-41)"
+      },
+      "value": 3.82e-37
+    },
+    {
+      "key": "model_params_count",
+      "value": 4847914,
+      "n": null,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "Meltra frozen model, best_val.pt",
+      "source": {
+        "file": "results/full/model/best_val.pt",
+        "md5": "6cb1ca062df86fc62a9314e5576486ad",
+        "script": "torch direct count (sum p.numel(), 137 tensors)"
+      }
+    },
+    {
+      "key": "mdcath_domains_count",
+      "value": 5398,
+      "n": 5398,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "mdCATH domains",
+      "source": {
+        "file": "data/mdcath/mdCATH_domains.txt",
+        "md5": "679f98f2e92d66b332f0a47289dfba3e",
+        "script": "line count, 0 duplicates"
+      }
+    },
+    {
+      "key": "gate3_train_count",
+      "value": 4319,
+      "n": 5398,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "Gate 3 split, train",
+      "source": {
+        "file": "results/full/gate3_full/splits_clean.json",
+        "md5": "4b610fc1db4bc898f68737b3a5e402cc",
+        "script": "splits_clean.json list count"
+      }
+    },
+    {
+      "key": "gate3_val_count",
+      "value": 533,
+      "n": 5398,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "Gate 3 split, val",
+      "source": {
+        "file": "results/full/gate3_full/splits_clean.json",
+        "md5": "4b610fc1db4bc898f68737b3a5e402cc",
+        "script": "splits_clean.json list count"
+      }
+    },
+    {
+      "key": "gate3_test_count",
+      "value": 529,
+      "n": 5398,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "Gate 3 split, test",
+      "source": {
+        "file": "results/full/gate3_full/splits_clean.json",
+        "md5": "4b610fc1db4bc898f68737b3a5e402cc",
+        "script": "splits_clean.json list count"
+      }
+    },
+    {
+      "key": "gate3_quarantine_count",
+      "value": 17,
+      "n": 5398,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "Gate 3 split, quarantined",
+      "source": {
+        "file": "results/full/gate3_full/splits_clean.json",
+        "md5": "4b610fc1db4bc898f68737b3a5e402cc",
+        "script": "splits_clean.json list count"
+      }
+    },
+    {
+      "key": "pdb_overlap_test_count",
+      "value": 73,
+      "n": 529,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "test-529 sharing a PDB code with train",
+      "source": {
+        "file": "results/full/frozen_model_leakage_check.json",
+        "md5": "50ddc92eec151bfd7943cfddb9405e15",
+        "script": "frozen_model_leakage_check.json"
+      }
+    },
+    {
+      "key": "pdb_overlap_same_chain_count",
+      "value": 51,
+      "n": 529,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "test-529 sharing the same chain with train",
+      "source": {
+        "file": "results/full/frozen_model_leakage_check.json",
+        "md5": "50ddc92eec151bfd7943cfddb9405e15",
+        "script": "frozen_model_leakage_check.json"
+      }
+    },
+    {
+      "key": "pdb_overlap_spearman_mean",
+      "value": 0.6318340712613704,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-529 PDB-overlap 73, mean across 5 temps",
+      "source": {
+        "file": "results/full/pdb_entry_sensitivity.json",
+        "md5": "74a65e093f9e37a7a77c569630ca6491",
+        "script": "recomputed from cath_class_rows_test529.jsonl"
+      }
+    },
+    {
+      "key": "pdb_clean_spearman_mean",
+      "value": 0.6578132437277094,
+      "n": 456,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-529 clean 456, mean across 5 temps",
+      "source": {
+        "file": "results/full/pdb_entry_sensitivity.json",
+        "md5": "74a65e093f9e37a7a77c569630ca6491",
+        "script": "recomputed from cath_class_rows_test529.jsonl"
+      }
+    },
+    {
+      "key": "pdb_overlap_mannwhitney_p",
+      "value": 0.18794843074064194,
+      "n": 529,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "test-529 PDB-overlap vs clean, Mann-Whitney",
+      "source": {
+        "file": "results/full/pdb_entry_sensitivity.json",
+        "md5": "74a65e093f9e37a7a77c569630ca6491",
+        "script": "recomputed from cath_class_rows_test529.jsonl"
+      }
+    },
+    {
+      "key": "sigma_spd_fraction",
+      "value": 1.0,
+      "n": 310745,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "predicted Sigma positive definite, test-529 x 5 temps",
+      "source": {
+        "file": "results/full/model/test_sigma_spd_summary.json",
+        "md5": "ca14407b649ab4d6fae54b5dffb8fd30",
+        "script": "test_sigma_spd_summary.json (62,149 residues x 5 temps = 310,745)"
+      }
+    },
+    {
+      "key": "so3_max_rmsf_diff_A",
+      "value": 1.049041748046875e-05,
+      "n": 5,
+      "metric": "RMSF",
+      "aggregation": "none",
+      "scope": "SO(3) max RMSF diff, Angstrom, n=5 domains",
+      "source": {
+        "file": "results/full/model/so3_latency.json",
+        "md5": "388e3df9efeb16eb962115dbd2638e43",
+        "script": "so3_latency.json max_rmsf_diff"
+      }
+    },
+    {
+      "key": "so3_max_curve_diff_A",
+      "value": 6.103515625e-05,
+      "n": 5,
+      "metric": "RMSF",
+      "aggregation": "none",
+      "scope": "SO(3) max curve diff, Angstrom, n=5 domains (threshold 1e-05, so3_pass=false)",
+      "source": {
+        "file": "results/full/model/so3_latency.json",
+        "md5": "388e3df9efeb16eb962115dbd2638e43",
+        "script": "so3_latency.json max_curve_diff"
+      }
+    },
+    {
+      "key": "latency_ms_per_protein_mean",
+      "value": 3391.58,
+      "n": 20,
+      "metric": "count",
+      "aggregation": "mean",
+      "scope": "inference latency ms/protein, 1 CPU thread, 401-residue domain (1a39A00)",
+      "source": {
+        "file": "results/full/model/so3_latency.json",
+        "md5": "388e3df9efeb16eb962115dbd2638e43",
+        "script": "so3_latency.json latency_ms.mean_ms_per_protein"
+      }
+    },
+    {
+      "key": "val533_spearman_mean",
+      "value": 0.65392,
+      "n": 533,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "val-533, frozen best_val.pt epoch 19 (1-indexed epoch 20)",
+      "source": {
+        "file": "results/full/model/val_history.jsonl",
+        "md5": "6ced76591bf7f6e7e95ae4a85c230c97",
+        "script": "val_history.jsonl epoch-19 per-temp means"
+      }
+    },
+    {
+      "key": "test529_spearman_mean",
+      "value": 0.6542282161,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-529, frozen model",
+      "source": {
+        "file": "results/full/model/cath_class_rows_test529.jsonl",
+        "md5": "b3d0ae8146d444a88669410f326d3b0b",
+        "script": "recomputed from 529 per-domain rows"
+      }
+    },
+    {
+      "key": "test529_spearman_320_mean",
+      "value": 0.7703700859,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-529, 320K",
+      "source": {
+        "file": "results/full/model/cath_class_rows_test529.jsonl",
+        "md5": "b3d0ae8146d444a88669410f326d3b0b",
+        "script": "recomputed from 529 per-domain rows"
+      }
+    },
+    {
+      "key": "test529_spearman_348_mean",
+      "value": 0.7486632215,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-529, 348K",
+      "source": {
+        "file": "results/full/model/cath_class_rows_test529.jsonl",
+        "md5": "b3d0ae8146d444a88669410f326d3b0b",
+        "script": "recomputed from 529 per-domain rows"
+      }
+    },
+    {
+      "key": "test529_spearman_379_mean",
+      "value": 0.6924683539,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-529, 379K",
+      "source": {
+        "file": "results/full/model/cath_class_rows_test529.jsonl",
+        "md5": "b3d0ae8146d444a88669410f326d3b0b",
+        "script": "recomputed from 529 per-domain rows"
+      }
+    },
+    {
+      "key": "test529_spearman_413_mean",
+      "value": 0.6059635818,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-529, 413K",
+      "source": {
+        "file": "results/full/model/cath_class_rows_test529.jsonl",
+        "md5": "b3d0ae8146d444a88669410f326d3b0b",
+        "script": "recomputed from 529 per-domain rows"
+      }
+    },
+    {
+      "key": "test529_spearman_450_mean",
+      "value": 0.4536758375,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-529, 450K",
+      "source": {
+        "file": "results/full/model/cath_class_rows_test529.jsonl",
+        "md5": "b3d0ae8146d444a88669410f326d3b0b",
+        "script": "recomputed from 529 per-domain rows"
+      }
+    },
+    {
+      "key": "sigma_frobenius_wins_320",
+      "value": 425,
+      "n": 529,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "test-529 Sigma Frobenius cosine vs ANM wins, 320K",
+      "source": {
+        "file": "results/full/model/test_sigma_paired_rows.jsonl",
+        "md5": "a04f9a2aad6d3fd49ab082594045b3cf",
+        "script": "full-precision per-domain rows"
+      }
+    },
+    {
+      "key": "sigma_frobenius_wins_450",
+      "value": 514,
+      "n": 529,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "test-529 Sigma Frobenius cosine vs ANM wins, 450K",
+      "source": {
+        "file": "results/full/model/test_sigma_paired_rows.jsonl",
+        "md5": "a04f9a2aad6d3fd49ab082594045b3cf",
+        "script": "full-precision per-domain rows"
+      }
+    },
+    {
+      "key": "pac_450_win_fraction",
+      "value": 0.5501,
+      "n": 529,
+      "metric": "ratio",
+      "aggregation": "none",
+      "scope": "test-529 PAC wins at 450K (291/529)",
+      "source": {
+        "file": "results/full/model/test_sigma_paired_rows.jsonl",
+        "md5": "a04f9a2aad6d3fd49ab082594045b3cf",
+        "script": "full-precision per-domain rows"
+      }
+    },
+    {
+      "key": "pac_450_wilcoxon_p",
+      "value": 0.0353258,
+      "n": 529,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "test-529 PAC Wilcoxon at 450K",
+      "source": {
+        "file": "results/full/model/test_sigma_paired.json",
+        "md5": "b314e1c18b9b037a0bf22e99c8b4b803",
+        "script": "test_sigma_paired.json per_temp paired.wilcoxon_pac"
+      }
+    },
+    {
+      "key": "atlas_full_spearman300_mean",
+      "value": 0.768873,
+      "n": 1938,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "ATLAS full n=1938, 300K, Meltra",
+      "source": {
+        "file": "results/full/model/atlas_eval.jsonl",
+        "md5": "57dffa33e01a7b2101b91f212bfcbc00",
+        "script": "recomputed from 1,938 per-domain rows"
+      }
+    },
+    {
+      "key": "atlas_full_spearman300_median",
+      "value": 0.79749,
+      "n": 1938,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "ATLAS full n=1938, 300K, Meltra",
+      "source": {
+        "file": "results/full/model/atlas_eval.jsonl",
+        "md5": "57dffa33e01a7b2101b91f212bfcbc00",
+        "script": "recomputed from 1,938 per-domain rows"
+      }
+    },
+    {
+      "key": "atlas_full_pearson300_mean",
+      "value": 0.814168,
+      "n": 1938,
+      "metric": "Pearson",
+      "aggregation": "mean",
+      "scope": "ATLAS full n=1938, 300K, Meltra",
+      "source": {
+        "file": "results/full/model/atlas_eval.jsonl",
+        "md5": "57dffa33e01a7b2101b91f212bfcbc00",
+        "script": "recomputed from 1,938 per-domain rows"
+      }
+    },
+    {
+      "key": "atlas_full_pearson300_median",
+      "value": 0.852296,
+      "n": 1938,
+      "metric": "Pearson",
+      "aggregation": "median",
+      "scope": "ATLAS full n=1938, 300K, Meltra",
+      "source": {
+        "file": "results/full/model/atlas_eval.jsonl",
+        "md5": "57dffa33e01a7b2101b91f212bfcbc00",
+        "script": "recomputed from 1,938 per-domain rows"
+      }
+    },
+    {
+      "key": "atlas_full_mae300_A_mean",
+      "value": 0.866823,
+      "n": 1938,
+      "metric": "MAE",
+      "aggregation": "mean",
+      "scope": "ATLAS full n=1938, 300K, Meltra, Angstrom",
+      "source": {
+        "file": "results/full/model/atlas_eval.jsonl",
+        "md5": "57dffa33e01a7b2101b91f212bfcbc00",
+        "script": "recomputed from 1,938 per-domain rows"
+      }
+    },
+    {
+      "key": "atlas_full_mae300_A_median",
+      "value": 0.612324,
+      "n": 1938,
+      "metric": "MAE",
+      "aggregation": "median",
+      "scope": "ATLAS full n=1938, 300K, Meltra, Angstrom",
+      "source": {
+        "file": "results/full/model/atlas_eval.jsonl",
+        "md5": "57dffa33e01a7b2101b91f212bfcbc00",
+        "script": "recomputed from 1,938 per-domain rows"
+      }
+    },
+    {
+      "key": "atlas_strict_ood_count",
+      "value": 866,
+      "n": 1938,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "ATLAS Strict OOD (seq<30% and TM<0.5)",
+      "source": {
+        "file": "results/full/model/atlas_eval.jsonl",
+        "md5": "57dffa33e01a7b2101b91f212bfcbc00",
+        "script": "strict_ood flag count"
+      }
+    },
+    {
+      "key": "atlas_ood_spearman300_mean",
+      "value": 0.775629,
+      "n": 866,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "ATLAS Strict OOD n=866, 300K, Meltra",
+      "source": {
+        "file": "results/full/model/atlas_eval.jsonl",
+        "md5": "57dffa33e01a7b2101b91f212bfcbc00",
+        "script": "recomputed from 866 per-domain rows"
+      }
+    },
+    {
+      "key": "atlas_ood_spearman300_median",
+      "value": 0.802069,
+      "n": 866,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "ATLAS Strict OOD n=866, 300K, Meltra",
+      "source": {
+        "file": "results/full/model/atlas_eval.jsonl",
+        "md5": "57dffa33e01a7b2101b91f212bfcbc00",
+        "script": "recomputed from 866 per-domain rows"
+      }
+    },
+    {
+      "key": "atlas_ood_pearson300_mean",
+      "value": 0.829287,
+      "n": 866,
+      "metric": "Pearson",
+      "aggregation": "mean",
+      "scope": "ATLAS Strict OOD n=866, 300K, Meltra",
+      "source": {
+        "file": "results/full/model/atlas_eval.jsonl",
+        "md5": "57dffa33e01a7b2101b91f212bfcbc00",
+        "script": "recomputed from 866 per-domain rows"
+      }
+    },
+    {
+      "key": "atlas_ood_pearson300_median",
+      "value": 0.864637,
+      "n": 866,
+      "metric": "Pearson",
+      "aggregation": "median",
+      "scope": "ATLAS Strict OOD n=866, 300K, Meltra",
+      "source": {
+        "file": "results/full/model/atlas_eval.jsonl",
+        "md5": "57dffa33e01a7b2101b91f212bfcbc00",
+        "script": "recomputed from 866 per-domain rows"
+      }
+    },
+    {
+      "key": "atlas_ood_mae300_A_mean",
+      "value": 0.908114,
+      "n": 866,
+      "metric": "MAE",
+      "aggregation": "mean",
+      "scope": "ATLAS Strict OOD n=866, 300K, Meltra, Angstrom",
+      "source": {
+        "file": "results/full/model/atlas_eval.jsonl",
+        "md5": "57dffa33e01a7b2101b91f212bfcbc00",
+        "script": "recomputed from 866 per-domain rows"
+      }
+    },
+    {
+      "key": "atlas_ood_mae300_A_median",
+      "value": 0.658336,
+      "n": 866,
+      "metric": "MAE",
+      "aggregation": "median",
+      "scope": "ATLAS Strict OOD n=866, 300K, Meltra, Angstrom",
+      "source": {
+        "file": "results/full/model/atlas_eval.jsonl",
+        "md5": "57dffa33e01a7b2101b91f212bfcbc00",
+        "script": "recomputed from 866 per-domain rows"
+      }
+    },
+    {
+      "key": "loto450_spearman_mean",
+      "value": 0.59564,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "LOTO-450 test-529, mean across 5 temps",
+      "source": {
+        "file": "results/full/loto_450_clean/eval48/posttrain_eval.json",
+        "md5": "bfd6d644d1fd4b336713fc7918ef7244",
+        "script": "posttrain_eval.json per-temp Spearman"
+      }
+    },
+    {
+      "key": "loto450_heldout_spearman_mean",
+      "value": 0.3703,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "LOTO-450 held-out 450K, test-529",
+      "source": {
+        "file": "results/full/loto_450_clean/eval48/posttrain_eval.json",
+        "md5": "bfd6d644d1fd4b336713fc7918ef7244",
+        "script": "posttrain_eval.json"
+      }
+    },
+    {
+      "key": "loto450_heldout_mae_A_mean",
+      "value": 4.1413,
+      "n": 529,
+      "metric": "MAE",
+      "aggregation": "mean",
+      "scope": "LOTO-450 held-out 450K, test-529, Angstrom",
+      "source": {
+        "file": "results/full/loto_450_clean/eval48/posttrain_eval.json",
+        "md5": "bfd6d644d1fd4b336713fc7918ef7244",
+        "script": "posttrain_eval.json"
+      }
+    },
+    {
+      "key": "loto450_drmsf_450_mean",
+      "value": 0.0947,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "LOTO-450 delta-RMSF at 450K, test-529",
+      "source": {
+        "file": "results/full/loto_450_clean/eval48/posttrain_eval.json",
+        "md5": "bfd6d644d1fd4b336713fc7918ef7244",
+        "script": "posttrain_eval.json"
+      }
+    },
+    {
+      "key": "loto450_frobenius_max_p",
+      "value": 3.8225e-37,
+      "n": 529,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "LOTO-450 Sigma Frobenius max Wilcoxon p across temps (at 320K)",
+      "source": {
+        "file": "results/full/loto_sigma_table.json",
+        "md5": "01a5a1d1094b4083b2aed0b48a28ddf8",
+        "script": "loto_sigma_table.json"
+      }
+    },
+    {
+      "key": "loto379_spearman_mean",
+      "value": 0.65734,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "LOTO-379 test-529, mean across 5 temps",
+      "source": {
+        "file": "results/full/loto_379_clean/eval48/posttrain_eval.json",
+        "md5": "1012cd65250a17676d17d5c3d15bc2d2",
+        "script": "posttrain_eval.json per-temp Spearman"
+      }
+    },
+    {
+      "key": "loto379_heldout_spearman_mean",
+      "value": 0.6854,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "LOTO-379 held-out 379K, test-529",
+      "source": {
+        "file": "results/full/loto_379_clean/eval48/posttrain_eval.json",
+        "md5": "1012cd65250a17676d17d5c3d15bc2d2",
+        "script": "posttrain_eval.json"
+      }
+    },
+    {
+      "key": "loto379_heldout_mae_A_mean",
+      "value": 1.4828,
+      "n": 529,
+      "metric": "MAE",
+      "aggregation": "mean",
+      "scope": "LOTO-379 held-out 379K, test-529, Angstrom",
+      "source": {
+        "file": "results/full/loto_379_clean/eval48/posttrain_eval.json",
+        "md5": "1012cd65250a17676d17d5c3d15bc2d2",
+        "script": "posttrain_eval.json"
+      }
+    },
+    {
+      "key": "bfactor_wcn_spearman_median",
+      "value": 0.6744547081858896,
+      "n": 300,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "B-factors n=300, WCN median Spearman",
+      "source": {
+        "file": "results/full/model/bfactor_expansion_300.json",
+        "md5": "be64aa8c9584b9f7ad4ca56c7cb2014e",
+        "script": "recomputed from 300 rows"
+      }
+    },
+    {
+      "key": "bfactor_meltra_spearman_median",
+      "value": 0.6115161505627082,
+      "n": 300,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "B-factors n=300, Meltra@300K median Spearman",
+      "source": {
+        "file": "results/full/model/bfactor_expansion_300.json",
+        "md5": "be64aa8c9584b9f7ad4ca56c7cb2014e",
+        "script": "recomputed from 300 rows"
+      }
+    },
+    {
+      "key": "bfactor_wcn_vs_meltra_p",
+      "value": 8.807065300566035e-23,
+      "n": 300,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "B-factors n=300, WCN vs Meltra Wilcoxon",
+      "source": {
+        "file": "results/full/model/bfactor_expansion_300.json",
+        "md5": "be64aa8c9584b9f7ad4ca56c7cb2014e",
+        "script": "recomputed from 300 rows"
+      }
+    },
+    {
+      "key": "nmr_s2_wcn_mean",
+      "value": 0.3408217724977949,
+      "n": 72,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "NMR S2 n=72, WCN MEAN Spearman (not median)",
+      "source": {
+        "file": "results/full/model/bmrb_s2/bmrb_s2_comparison.json",
+        "md5": "4738ebdd0b102b04e8e6c52201911e3d",
+        "script": "recomputed from 72 per-protein rows"
+      }
+    },
+    {
+      "key": "nmr_s2_meltra_mean",
+      "value": 0.2835842168142937,
+      "n": 72,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "NMR S2 n=72, Meltra MEAN Spearman (not median)",
+      "source": {
+        "file": "results/full/model/bmrb_s2/bmrb_s2_comparison.json",
+        "md5": "4738ebdd0b102b04e8e6c52201911e3d",
+        "script": "recomputed from 72 per-protein rows"
+      }
+    },
+    {
+      "key": "nmr_s2_wcn_vs_meltra_p",
+      "value": 2.382994718720056e-05,
+      "n": 72,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "NMR S2 n=72, WCN vs Meltra Wilcoxon",
+      "source": {
+        "file": "results/full/model/bmrb_s2/bmrb_s2_comparison.json",
+        "md5": "4738ebdd0b102b04e8e6c52201911e3d",
+        "script": "recomputed from 72 per-protein rows"
+      }
+    },
+    {
+      "key": "atlas_wcn_spearman_mean",
+      "value": 0.7826497162664156,
+      "n": 1659,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "ATLAS n=1659 with AFDB models, 300K, WCN mean (stored aggregate only, no per-domain rows)",
+      "source": {
+        "file": "results/full/model/plddt_wcn_rsa_comparison.json",
+        "md5": "7aac6bc1486d59261586271141264dde",
+        "script": "plddt_wcn_rsa_comparison.json per_domain_spearman300"
+      }
+    },
+    {
+      "key": "atlas_meltra1659_spearman_mean",
+      "value": 0.7692806302401596,
+      "n": 1659,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "ATLAS n=1659 with AFDB models, 300K, Meltra mean",
+      "source": {
+        "file": "results/full/model/plddt_wcn_rsa_comparison.json",
+        "md5": "7aac6bc1486d59261586271141264dde",
+        "script": "plddt_wcn_rsa_comparison.json per_domain_spearman300"
+      }
+    },
+    {
+      "key": "meltra_vs_wcn_test_max_p",
+      "value": 2.423635514347362e-11,
+      "n": 449,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "test-529 Meltra vs WCN, max Wilcoxon p across 5 temps (n=449 with AFDB models)",
+      "source": {
+        "file": "results/full/model/plddt_wcn_rsa_comparison.json",
+        "md5": "7aac6bc1486d59261586271141264dde",
+        "script": "plddt_wcn_rsa_comparison.json test529 per-temp"
+      }
+    },
+    {
+      "key": "gdv_spearman886_mean",
+      "value": 0.7683876884592183,
+      "n": 886,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "GDV honest n=886, 300K, GDV mean Spearman",
+      "source": {
+        "file": "results/full/gdv_atlas/pred/pred_886.csv",
+        "md5": "6805e14987dc9bd26e7568ffb8241f29",
+        "script": "recomputed from 886 rows"
+      }
+    },
+    {
+      "key": "gdv_meltra886_spearman_mean",
+      "value": 0.7397921552731695,
+      "n": 886,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "GDV honest n=886, 300K, Meltra mean Spearman",
+      "source": {
+        "file": "results/full/gdv_atlas/pred/pred_886.csv",
+        "md5": "6805e14987dc9bd26e7568ffb8241f29",
+        "script": "recomputed from 886 rows (Meltra side via atlas_eval.jsonl)"
+      }
+    },
+    {
+      "key": "gdv_vs_meltra_p",
+      "value": 6.895078870447032e-16,
+      "n": 886,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "GDV n=886, GDV vs Meltra Wilcoxon",
+      "source": {
+        "file": "results/full/gdv_atlas/pred/pred_886.csv",
+        "md5": "6805e14987dc9bd26e7568ffb8241f29",
+        "script": "recomputed from 886 rows"
+      }
+    },
+    {
+      "key": "gdv_pearson1938_mean",
+      "value": 0.7684856944020532,
+      "n": 1938,
+      "metric": "Pearson",
+      "aggregation": "mean",
+      "scope": "GDV Pearson mean, ATLAS n=1938",
+      "source": {
+        "file": "results/full/gdv_atlas/pred/gdv_atlas_1938.csv",
+        "md5": "3f58ebf016c16668926bb122bb057a54",
+        "script": "recomputed from 1,938 rows"
+      }
+    },
+    {
+      "key": "bf2_q1_pearson_mean",
+      "value": 0.8748531701582187,
+      "n": 82,
+      "metric": "Pearson",
+      "aggregation": "mean",
+      "scope": "BackFlip-2 Q1 clean 82-set, Pearson mean",
+      "source": {
+        "file": "results/full/door1/backflip/backflip_rows_union197.csv",
+        "md5": "7c45e73fefa490be0bbf33a3e79b2615",
+        "script": "recomputed from 82 per-domain rows"
+      }
+    },
+    {
+      "key": "bf2_q1_spearman_mean",
+      "value": 0.8521821560531069,
+      "n": 82,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "BackFlip-2 Q1 clean 82-set, Spearman mean",
+      "source": {
+        "file": "results/full/door1/backflip/backflip_rows_union197.csv",
+        "md5": "7c45e73fefa490be0bbf33a3e79b2615",
+        "script": "recomputed from 82 per-domain rows"
+      }
+    },
+    {
+      "key": "bf2_q1_mae_A_mean",
+      "value": 0.5019766413744389,
+      "n": 82,
+      "metric": "MAE",
+      "aggregation": "mean",
+      "scope": "BackFlip-2 Q1 clean 82-set, MAE mean Angstrom",
+      "source": {
+        "file": "results/full/door1/backflip/backflip_rows_union197.csv",
+        "md5": "7c45e73fefa490be0bbf33a3e79b2615",
+        "script": "recomputed from 82 per-domain rows"
+      }
+    },
+    {
+      "key": "dynaprot_q1_pearson_mean",
+      "value": 0.8492892337250874,
+      "n": 82,
+      "metric": "Pearson",
+      "aggregation": "mean",
+      "scope": "DynaProt Q1 clean 82-set, Pearson mean",
+      "source": {
+        "file": "results/full/door1/dynaprot/dynaprot_rows_union197.csv",
+        "md5": "b27c098d06d7eb586b35d7f5f8624b53",
+        "script": "recomputed from 82 per-domain rows"
+      }
+    },
+    {
+      "key": "dynaprot_q1_spearman_mean",
+      "value": 0.8220336677927934,
+      "n": 82,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "DynaProt Q1 clean 82-set, Spearman mean",
+      "source": {
+        "file": "results/full/door1/dynaprot/dynaprot_rows_union197.csv",
+        "md5": "b27c098d06d7eb586b35d7f5f8624b53",
+        "script": "recomputed from 82 per-domain rows"
+      }
+    },
+    {
+      "key": "dynaprot_q1_mae_A_mean",
+      "value": 0.6138889631018195,
+      "n": 82,
+      "metric": "MAE",
+      "aggregation": "mean",
+      "scope": "DynaProt Q1 clean 82-set, MAE mean Angstrom",
+      "source": {
+        "file": "results/full/door1/dynaprot/dynaprot_rows_union197.csv",
+        "md5": "b27c098d06d7eb586b35d7f5f8624b53",
+        "script": "recomputed from 82 per-domain rows"
+      }
+    },
+    {
+      "key": "meltra_q1_pearson_mean",
+      "value": 0.8121624342119081,
+      "n": 82,
+      "metric": "Pearson",
+      "aggregation": "mean",
+      "scope": "Meltra Q1 clean 82-set, Pearson mean",
+      "source": {
+        "file": "results/full/door1/backflip/backflip_rows_union197.csv",
+        "md5": "7c45e73fefa490be0bbf33a3e79b2615",
+        "script": "recomputed from 82 per-domain rows"
+      }
+    },
+    {
+      "key": "meltra_q1_spearman_mean",
+      "value": 0.7440839680418673,
+      "n": 82,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "Meltra Q1 clean 82-set, Spearman mean",
+      "source": {
+        "file": "results/full/door1/backflip/backflip_rows_union197.csv",
+        "md5": "7c45e73fefa490be0bbf33a3e79b2615",
+        "script": "recomputed from 82 per-domain rows"
+      }
+    },
+    {
+      "key": "meltra_q1_mae_A_mean",
+      "value": 0.8421636861613653,
+      "n": 82,
+      "metric": "MAE",
+      "aggregation": "mean",
+      "scope": "Meltra Q1 clean 82-set, MAE mean Angstrom",
+      "source": {
+        "file": "results/full/door1/backflip/backflip_rows_union197.csv",
+        "md5": "7c45e73fefa490be0bbf33a3e79b2615",
+        "script": "recomputed from 82 per-domain rows"
+      }
+    },
+    {
+      "key": "meltra_q1_pearson_median",
+      "value": 0.8495522160015523,
+      "n": 82,
+      "metric": "Pearson",
+      "aggregation": "median",
+      "scope": "Meltra Q1 clean 82-set, Pearson median",
+      "source": {
+        "file": "results/full/model/atlas_eval.jsonl",
+        "md5": "57dffa33e01a7b2101b91f212bfcbc00",
+        "script": "recomputed from atlas_eval.jsonl on the 82 IDs"
+      }
+    },
+    {
+      "key": "q2_bf2_bfactor_mean",
+      "value": 0.5887653958055727,
+      "n": 300,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "Q2 B-factors n=300, BackFlip-2 mean Spearman",
+      "source": {
+        "file": "results/full/door1/q2/bfactor300/bfactor300_q2_results.json",
+        "md5": "e4e5fece3ac260a76e9cfad10082ab05",
+        "script": "recomputed from 300 rows"
+      }
+    },
+    {
+      "key": "q2_meltra_bfactor_mean",
+      "value": 0.5722808327132565,
+      "n": 300,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "Q2 B-factors n=300, Meltra mean Spearman",
+      "source": {
+        "file": "results/full/door1/q2/bfactor300/bfactor300_q2_results.json",
+        "md5": "e4e5fece3ac260a76e9cfad10082ab05",
+        "script": "recomputed from 300 rows"
+      }
+    },
+    {
+      "key": "q2_bf2_bfactor_p",
+      "value": 0.12336177813352998,
+      "n": 300,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "Q2 B-factors n=300, BF2 vs Meltra Wilcoxon",
+      "source": {
+        "file": "results/full/door1/q2/bfactor300/bfactor300_q2_results.json",
+        "md5": "e4e5fece3ac260a76e9cfad10082ab05",
+        "script": "recomputed from 300 rows"
+      }
+    },
+    {
+      "key": "q2_bf2_450k_mean",
+      "value": 0.43458687874083923,
+      "n": 528,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "Q2 450K n=528, BackFlip-2 mean Spearman",
+      "source": {
+        "file": "results/full/door1/q2/test529_450k/test529_450k_q2_results.json",
+        "md5": "eedbfec7c0da28f6124a45cff6506024",
+        "script": "recomputed from 528 rows"
+      }
+    },
+    {
+      "key": "q2_meltra_450k_paired528_mean",
+      "value": 0.453510372399315,
+      "n": 528,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "Q2 450K n=528 paired, Meltra mean Spearman",
+      "source": {
+        "file": "results/full/door1/q2/test529_450k/test529_450k_q2_results.json",
+        "md5": "eedbfec7c0da28f6124a45cff6506024",
+        "script": "recomputed from 528 rows"
+      }
+    },
+    {
+      "key": "q2_dp_cypa_mean",
+      "value": 0.3639978695443311,
+      "n": 9,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "Q2 CypA n=9 temps, DynaProt mean Spearman",
+      "source": {
+        "file": "results/full/door1/q2/cypa/cypa_q2_results.json",
+        "md5": "f9c630923c3442901ca44cc5f701c8ab",
+        "script": "recomputed from 9 paired temps"
+      }
+    },
+    {
+      "key": "q2_meltra_cypa_mean",
+      "value": 0.4598644012396502,
+      "n": 9,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "Q2 CypA n=9 temps, Meltra mean Spearman",
+      "source": {
+        "file": "results/full/door1/q2/cypa/cypa_q2_results.json",
+        "md5": "f9c630923c3442901ca44cc5f701c8ab",
+        "script": "recomputed from 9 paired temps"
+      }
+    },
+    {
+      "key": "q2_dp_450k_mean",
+      "value": 0.4119323277313489,
+      "n": 528,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "Q2 450K n=528, DynaProt mean Spearman",
+      "source": {
+        "file": "results/full/door1/q2/test529_450k/test529_450k_q2_results.json",
+        "md5": "eedbfec7c0da28f6124a45cff6506024",
+        "script": "recomputed from 528 rows"
+      }
+    },
+    {
+      "key": "q2_dp_450k_p",
+      "value": 0.0009788911034741257,
+      "n": 528,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "Q2 450K n=528, DynaProt vs Meltra Wilcoxon",
+      "source": {
+        "file": "results/full/door1/q2/test529_450k/test529_450k_q2_results.json",
+        "md5": "eedbfec7c0da28f6124a45cff6506024",
+        "script": "recomputed from 528 rows"
+      }
+    },
+    {
+      "key": "wcn_cypa_mean",
+      "value": 0.6879504260723297,
+      "n": 9,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "CypA n=9 temps, WCN MEAN Spearman",
+      "source": {
+        "file": "results/full/door1/door1_q2_classical_baselines.json",
+        "md5": "35f35879658a466ce29fee23226db354",
+        "script": "recomputed from 9 per-temp values"
+      }
+    },
+    {
+      "key": "dynaprot_gromiha_fraction",
+      "value": 0.6127167630057804,
+      "n": 173,
+      "metric": "ratio",
+      "aggregation": "none",
+      "scope": "DynaProt Gromiha 106/173",
+      "source": {
+        "file": "results/full/door1/q2/gromiha/gromiha_q2_results.json",
+        "md5": "c88fbd64f88a0c84430d0e3ea68f16e0",
+        "script": "recomputed from per-pair d<0 count 106"
+      }
+    },
+    {
+      "key": "dynaprot_gromiha_p",
+      "value": 0.0004719291618086457,
+      "n": 173,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "DynaProt Gromiha Wilcoxon",
+      "source": {
+        "file": "results/full/door1/q2/gromiha/gromiha_q2_results.json",
+        "md5": "c88fbd64f88a0c84430d0e3ea68f16e0",
+        "script": "recomputed exactly"
+      }
+    },
+    {
+      "key": "meltra_gromiha_fraction",
+      "value": 0.5260115606936416,
+      "n": 173,
+      "metric": "ratio",
+      "aggregation": "none",
+      "scope": "Meltra Gromiha 91/173 (null)",
+      "source": {
+        "file": "results/full/gromiha/gromiha_comparison.json",
+        "md5": "78d00daa3da1a8ec4d6c03e6f7439394",
+        "script": "recomputed from per-pair counts"
+      }
+    },
+    {
+      "key": "asamt_pearson300_mean",
+      "value": 0.8925393806924253,
+      "n": 48,
+      "metric": "Pearson",
+      "aggregation": "mean",
+      "scope": "ATLAS Strict OOD (48/50), 300K, aSAMt",
+      "source": {
+        "file": "results/full/asamt_stage1/compare48.json",
+        "md5": "83c52c2230a4178fd2309780fca4c696",
+        "script": "scripts/85_asamt_compare50.py"
+      }
+    },
+    {
+      "key": "asamt_pearson300_median",
+      "value": 0.9159,
+      "n": 48,
+      "metric": "Pearson",
+      "aggregation": "median",
+      "scope": "ATLAS Strict OOD (48/50), 300K, aSAMt",
+      "source": {
+        "file": "results/full/asamt_stage1/compare48.json",
+        "md5": "83c52c2230a4178fd2309780fca4c696",
+        "script": "scripts/85_asamt_compare50.py"
+      }
+    },
+    {
+      "key": "meltra_asamt48_pearson300_mean",
+      "value": 0.8531176541104483,
+      "n": 48,
+      "metric": "Pearson",
+      "aggregation": "mean",
+      "scope": "ATLAS Strict OOD (48/50), 300K, Meltra",
+      "source": {
+        "file": "results/full/asamt_stage1/compare48.json",
+        "md5": "83c52c2230a4178fd2309780fca4c696",
+        "script": "scripts/85_asamt_compare50.py"
+      }
+    },
+    {
+      "key": "asamt_mae300_A_median",
+      "value": 1.0208,
+      "n": 48,
+      "metric": "MAE",
+      "aggregation": "median",
+      "scope": "ATLAS Strict OOD (48/50), 300K, aSAMt, Angstrom",
+      "source": {
+        "file": "results/full/asamt_stage1/compare48.json",
+        "md5": "83c52c2230a4178fd2309780fca4c696",
+        "script": "scripts/85_asamt_compare50.py"
+      }
+    },
+    {
+      "key": "meltra_asamt48_mae300_A_median",
+      "value": 0.6223,
+      "n": 48,
+      "metric": "MAE",
+      "aggregation": "median",
+      "scope": "ATLAS Strict OOD (48/50), 300K, Meltra, Angstrom",
+      "source": {
+        "file": "results/full/asamt_stage1/compare48.json",
+        "md5": "83c52c2230a4178fd2309780fca4c696",
+        "script": "scripts/85_asamt_compare50.py"
+      }
+    },
+    {
+      "key": "asamt_vs_meltra_pearson_wilcoxon_p",
+      "value": 0.0001611254342464008,
+      "n": 48,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "ATLAS Strict OOD (48/50), 300K, paired Wilcoxon aSAMt vs Meltra Pearson",
+      "source": {
+        "file": "results/full/asamt_stage1/compare48.json",
+        "md5": "83c52c2230a4178fd2309780fca4c696",
+        "script": "scripts/85_asamt_compare50.py"
+      }
+    },
+    {
+      "key": "asamt_pred_A_median",
+      "value": 1.7091531306505203,
+      "n": 48,
+      "metric": "RMSF",
+      "aggregation": "median",
+      "scope": "ATLAS Strict OOD (48/50), 300K, aSAMt median predicted RMSF Angstrom",
+      "source": {
+        "file": "results/full/asamt_stage1/compare48_rows.jsonl",
+        "md5": "d49c7ddd56b67118f194bee6aa51fa7b",
+        "script": "recomputed from 48 per-domain rows"
+      }
+    },
+    {
+      "key": "true_rmsf_A_median",
+      "value": 1.1841666666666666,
+      "n": 48,
+      "metric": "RMSF",
+      "aggregation": "median",
+      "scope": "ATLAS Strict OOD (48/50), 300K, true median RMSF Angstrom",
+      "source": {
+        "file": "results/full/asamt_stage1/compare48_rows.jsonl",
+        "md5": "d49c7ddd56b67118f194bee6aa51fa7b",
+        "script": "recomputed from 48 per-domain rows"
+      }
+    },
+    {
+      "key": "asamt_ratio_median",
+      "value": 1.6645500738755792,
+      "n": 48,
+      "metric": "ratio",
+      "aggregation": "median",
+      "scope": "ATLAS Strict OOD (48/50), 300K, median per-protein aSAMt/true ratio",
+      "source": {
+        "file": "results/full/asamt_stage1/compare48_rows.jsonl",
+        "md5": "d49c7ddd56b67118f194bee6aa51fa7b",
+        "script": "recomputed from 48 per-domain rows"
+      }
+    },
+    {
+      "key": "esm2_val_spearman_mean",
+      "value": 0.60526,
+      "n": 533,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "ESM-2 ablation val-533, mean across 5 temps",
+      "source": {
+        "file": "results/full/esm2_ablation/metrics.json",
+        "md5": "a245a81e3c1a8a13e898f70c631e1dc8",
+        "script": "esm2_ablation metrics.json"
+      }
+    },
+    {
+      "key": "esm2_test_spearman_mean",
+      "value": 0.61198,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "ESM-2 ablation test-529, mean across 5 temps",
+      "source": {
+        "file": "results/full/esm2_ablation/test_eval.json",
+        "md5": "21673b27dbc24a5d95fffd0b88b3e9e3",
+        "script": "esm2_ablation test_eval.json"
+      }
+    },
+    {
+      "key": "meltome_spearman",
+      "value": -0.008663378081416064,
+      "n": 227,
+      "metric": "Spearman",
+      "aggregation": "none",
+      "scope": "Meltome-227, Meltra Tmid pred vs Tm Spearman",
+      "source": {
+        "file": "results/full/meltome_stratification/meltome_stratification_results.json",
+        "md5": "521552e2f4f56adbc156eb556b82b89e",
+        "script": "meltome_stratification_results.json tmid_pred_vs_tm"
+      }
+    },
+    {
+      "key": "meltome_bf2_spearman",
+      "value": -0.00164711392145343,
+      "n": 227,
+      "metric": "Spearman",
+      "aggregation": "none",
+      "scope": "Meltome-227, BackFlip-2 mean RMSF(300K) vs Tm",
+      "source": {
+        "file": "results/full/meltome_bf2_dp/meltome_bf2_dp_rows.csv",
+        "md5": "dd739bb5779dd27243f88c915b58bf15",
+        "script": "recomputed from 227 rows"
+      }
+    },
+    {
+      "key": "meltome_bf2_p",
+      "value": 0.9803107750298823,
+      "n": 227,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "Meltome-227, BackFlip-2 Spearman p",
+      "source": {
+        "file": "results/full/meltome_bf2_dp/meltome_bf2_dp.json",
+        "md5": "fc66db903c43e052a45209d459030c24",
+        "script": "meltome_bf2_dp.json"
+      }
+    },
+    {
+      "key": "meltome_dp_spearman",
+      "value": 0.06691868381723098,
+      "n": 227,
+      "metric": "Spearman",
+      "aggregation": "none",
+      "scope": "Meltome-227, DynaProt mean RMSF(300K) vs Tm",
+      "source": {
+        "file": "results/full/meltome_bf2_dp/meltome_bf2_dp_rows.csv",
+        "md5": "dd739bb5779dd27243f88c915b58bf15",
+        "script": "recomputed from 227 rows"
+      }
+    },
+    {
+      "key": "meltome_dp_p",
+      "value": 0.31547925257207987,
+      "n": 227,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "Meltome-227, DynaProt Spearman p",
+      "source": {
+        "file": "results/full/meltome_bf2_dp/meltome_bf2_dp.json",
+        "md5": "fc66db903c43e052a45209d459030c24",
+        "script": "meltome_bf2_dp.json"
+      }
+    },
+    {
+      "key": "pocketminer_drmsf_auroc",
+      "value": 0.41169169308737324,
+      "n": 1735,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "PocketMiner delta-RMSF AUROC, test split (563 pos / 1,172 neg)",
+      "source": {
+        "file": "results/full/pocketminer_meltra320/pocketminer_meltra320.json",
+        "md5": "e5195bf0620e88b09df2c20fb019740c",
+        "script": "pocketminer_meltra320.json dRMSF pct_test"
+      }
+    },
+    {
+      "key": "pocketminer_neg_meltra320_auroc",
+      "value": 0.5595079686467547,
+      "n": 1735,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "PocketMiner -Meltra RMSF(320K) AUROC, test split (563 pos / 1,172 neg)",
+      "source": {
+        "file": "results/full/pocketminer_meltra320/pocketminer_meltra320.json",
+        "md5": "e5195bf0620e88b09df2c20fb019740c",
+        "script": "pocketminer_meltra320.json neg_rmsf320 pct_test"
+      }
+    },
+    {
+      "key": "pocketminer_wcn_auroc",
+      "value": 0.7434847446941362,
+      "n": 1735,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "PocketMiner WCN AUROC, test split",
+      "source": {
+        "file": "results/full/door1/q2/pocketminer/pocketminer_q2_results.json",
+        "md5": "76ac3d10fb3baf1c3c75b8d30e509147",
+        "script": "wcn_baseline.scores.wcn.pct_test.auroc"
+      }
+    },
+    {
+      "key": "pocketminer_neg_drmsf_auroc",
+      "value": 0.5883083069126267,
+      "n": 1735,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "PocketMiner -delta-RMSF AUROC, test split",
+      "source": {
+        "file": "results/full/pocketminer_meltra320/pocketminer_meltra320.json",
+        "md5": "e5195bf0620e88b09df2c20fb019740c",
+        "script": "pocketminer_meltra320.json neg_dRMSF pct_test"
+      }
+    },
+    {
+      "key": "pocketminer_bf2_auroc",
+      "value": 0.5566117944458926,
+      "n": 1735,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "PocketMiner BackFlip-2 AUROC, test split",
+      "source": {
+        "file": "results/full/door1/q2/pocketminer/pocketminer_q2_results.json",
+        "md5": "76ac3d10fb3baf1c3c75b8d30e509147",
+        "script": "models.backflip.scores.neg_rmsf.pct_test.auroc"
+      }
+    },
+    {
+      "key": "pocketminer_dp_auroc",
+      "value": 0.5772745045738638,
+      "n": 1735,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "PocketMiner DynaProt AUROC, test split",
+      "source": {
+        "file": "results/full/door1/q2/pocketminer/pocketminer_q2_results.json",
+        "md5": "76ac3d10fb3baf1c3c75b8d30e509147",
+        "script": "models.dynaprot.scores.neg_rmsf.pct_test.auroc"
+      }
+    },
+    {
+      "key": "gromiha_funnel_raw",
+      "value": 373,
+      "n": 373,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "Gromiha funnel raw pairs",
+      "source": {
+        "file": "results/full/gromiha/clean_pairs.json",
+        "md5": "b2dd96df006d9a1b08aff3b75efd6628",
+        "script": "PEER_REVIEW_1.md funnel dict"
+      }
+    },
+    {
+      "key": "gromiha_funnel_maxsub",
+      "value": 241,
+      "n": 373,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "Gromiha funnel after MaxSub>85",
+      "source": {
+        "file": "results/full/gromiha/clean_pairs.json",
+        "md5": "b2dd96df006d9a1b08aff3b75efd6628",
+        "script": "recomputed from raw gromiha_373_raw.csv"
+      }
+    },
+    {
+      "key": "gromiha_funnel_ogt",
+      "value": 180,
+      "n": 373,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "Gromiha funnel after OGT>=60 (thermo end)",
+      "source": {
+        "file": "results/full/gromiha/clean_pairs.json",
+        "md5": "b2dd96df006d9a1b08aff3b75efd6628",
+        "script": "PEER_REVIEW_1.md funnel dict"
+      }
+    },
+    {
+      "key": "gromiha_funnel_final",
+      "value": 173,
+      "n": 373,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "Gromiha funnel after Pfam dedup (final pairs)",
+      "source": {
+        "file": "results/full/gromiha/clean_pairs.json",
+        "md5": "b2dd96df006d9a1b08aff3b75efd6628",
+        "script": "clean list length 173"
+      }
+    },
+    {
+      "key": "fang_control_320_fraction",
+      "value": 0.5995,
+      "n": 407,
+      "metric": "ratio",
+      "aggregation": "none",
+      "scope": "Fang control 320K, 244/407",
+      "source": {
+        "file": "results/full/gromiha/fang/fang_comparison.json",
+        "md5": "6d7c1e9f96e3fbf8dec0616ad4ea9886",
+        "script": "recomputed from per-pair counts"
+      }
+    },
+    {
+      "key": "monomer_complex_n",
+      "value": 35,
+      "n": 44,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "monomer-vs-complex n_domains_ok (44 selected)",
+      "source": {
+        "file": "results/full/monomer_vs_complex/results.json",
+        "md5": "1e1c7f2a73371cff26c4156c8b90b526",
+        "script": "monomer_vs_complex results.json"
+      }
+    },
+    {
+      "key": "meltome_stratification_pass",
+      "value": 0,
+      "n": 27,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "Meltome stratification tests passing Bonferroni, out of 27",
+      "source": {
+        "file": "results/full/meltome_stratification/meltome_stratification_results.json",
+        "md5": "521552e2f4f56adbc156eb556b82b89e",
+        "script": "meltome_stratification_results.json"
+      }
+    },
+    {
+      "key": "headroom_true_379_mean",
+      "value": 0.12143483564707833,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-529, 379K, true headroom",
+      "source": {
+        "file": "results/full/headroom_379_413_450/headroom_379_413_450.json",
+        "md5": "5e65d80cb65ac4ae073b5a1455f45c83",
+        "script": "headroom_379_413_450.py"
+      }
+    },
+    {
+      "key": "headroom_true_413_mean",
+      "value": 0.24767557827818734,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-529, 413K, true headroom",
+      "source": {
+        "file": "results/full/headroom_379_413_450/headroom_379_413_450.json",
+        "md5": "5e65d80cb65ac4ae073b5a1455f45c83",
+        "script": "headroom_379_413_450.py"
+      }
+    },
+    {
+      "key": "headroom_ceiling_450_median",
+      "value": 0.9661538708819686,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "test-529, 450K, noise ceiling sqrt(r5) median",
+      "source": {
+        "file": "results/full/headroom_379_413_450/headroom_audit_20261207.json",
+        "md5": "ac5dcf2b332ddf0b7f9bd8aad69f6547",
+        "script": "headroom_audit_20261207.py"
+      }
+    },
+    {
+      "key": "oracle_320_vs_450_mean",
+      "value": 0.4979488473894809,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-529, oracle true-320K RMSF vs true-450K RMSF",
+      "source": {
+        "file": "results/full/headroom_379_413_450/headroom_379_413_450.json",
+        "md5": "5e65d80cb65ac4ae073b5a1455f45c83",
+        "script": "headroom_379_413_450.py"
+      }
+    },
+    {
+      "key": "testb_meltra450_median",
+      "value": 0.485013444,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "TEST B, Meltra@450K vs true 450K, test-529 median",
+      "source": {
+        "file": "results/full/amplitude_ranking_decomposition_20261206.json",
+        "md5": "7a160321a643db9d0cf2683ba05bf2fb",
+        "script": "amplitude_ranking_decomposition.py"
+      }
+    },
+    {
+      "key": "testb_meltra320_median",
+      "value": 0.4851000351,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "TEST B, Meltra@320K vs true 450K, test-529 median",
+      "source": {
+        "file": "results/full/amplitude_ranking_decomposition_20261206.json",
+        "md5": "7a160321a643db9d0cf2683ba05bf2fb",
+        "script": "amplitude_ranking_decomposition.py"
+      }
+    },
+    {
+      "key": "testb_meltra450_mean",
+      "value": 0.4536757473,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "TEST B, Meltra@450K vs true 450K, test-529 mean",
+      "source": {
+        "file": "results/full/amplitude_ranking_decomposition_20261206.json",
+        "md5": "7a160321a643db9d0cf2683ba05bf2fb",
+        "script": "amplitude_ranking_decomposition.py"
+      }
+    },
+    {
+      "key": "testb_meltra320_mean",
+      "value": 0.422222107,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "TEST B, Meltra@320K vs true 450K, test-529 mean",
+      "source": {
+        "file": "results/full/amplitude_ranking_decomposition_20261206.json",
+        "md5": "7a160321a643db9d0cf2683ba05bf2fb",
+        "script": "amplitude_ranking_decomposition.py"
+      }
+    },
+    {
+      "key": "testb_paired_diff_median",
+      "value": 0.0083849457,
+      "n": 529,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "TEST B, paired-difference median (Meltra@450K minus Meltra@320K)",
+      "source": {
+        "file": "results/full/calibration_report_20261205.md",
+        "md5": "e46a37606a62c75413178a7ff1871883",
+        "script": "recomputed from test529_pred_dump + true RMSF"
+      }
+    },
+    {
+      "key": "testb_win_fraction",
+      "value": 0.534972,
+      "n": 529,
+      "metric": "ratio",
+      "aggregation": "none",
+      "scope": "TEST B, Meltra@450K wins 283/529",
+      "source": {
+        "file": "results/full/calibration_report_20261205.md",
+        "md5": "e46a37606a62c75413178a7ff1871883",
+        "script": "recomputed from test529_pred_dump + true RMSF"
+      }
+    },
+    {
+      "key": "testb_wilcoxon_p",
+      "value": 0.010286745810918287,
+      "n": 529,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "TEST B, Meltra@450K vs Meltra@320K Wilcoxon",
+      "source": {
+        "file": "results/full/calibration_report_20261205.md",
+        "md5": "e46a37606a62c75413178a7ff1871883",
+        "script": "recomputed from test529_pred_dump + true RMSF"
+      }
+    },
+    {
+      "key": "calib_slope_cypa",
+      "value": 1.3023,
+      "n": 1,
+      "metric": "ratio",
+      "aggregation": "none",
+      "scope": "Calibration slope, CypA fractional growth (single protein)",
+      "source": {
+        "file": "results/full/calibration/consolidated_numbers.json",
+        "md5": "c01777cd6b41d6c9afb005a431b1d1a2",
+        "script": "OLS from stored pairs"
+      }
+    },
+    {
+      "key": "calib_slope_pk",
+      "value": 0.7759,
+      "n": 1,
+      "metric": "ratio",
+      "aggregation": "none",
+      "scope": "Calibration slope, Proteinase K fractional growth (single protein)",
+      "source": {
+        "file": "results/full/calibration/consolidated_numbers.json",
+        "md5": "c01777cd6b41d6c9afb005a431b1d1a2",
+        "script": "OLS from stored pairs"
+      }
+    },
+    {
+      "key": "calib_slope_trypsin",
+      "value": 1.5215,
+      "n": 1,
+      "metric": "ratio",
+      "aggregation": "none",
+      "scope": "Calibration slope, trypsin fractional growth (single protein)",
+      "source": {
+        "file": "results/full/calibration/consolidated_numbers.json",
+        "md5": "c01777cd6b41d6c9afb005a431b1d1a2",
+        "script": "OLS from stored pairs"
+      }
+    },
+    {
+      "key": "calib_slope_glnbp",
+      "value": 2.6955,
+      "n": 1,
+      "metric": "ratio",
+      "aggregation": "none",
+      "scope": "Calibration slope, GlnBP bound fractional growth (single protein)",
+      "source": {
+        "file": "results/full/calibration/consolidated_numbers.json",
+        "md5": "c01777cd6b41d6c9afb005a431b1d1a2",
+        "script": "OLS from stored pairs"
+      }
+    },
+    {
+      "key": "calib_tm50_cypa_median",
+      "value": 453.45977783203125,
+      "n": 163,
+      "metric": "count",
+      "aggregation": "median",
+      "scope": "Calibration Tm50 median K, CypA (consolidated n=163; leg shared-set n=162, median 453.3 K)",
+      "source": {
+        "file": "results/full/calibration/consolidated_numbers.json",
+        "md5": "c01777cd6b41d6c9afb005a431b1d1a2",
+        "script": "consolidated_numbers.json tm50_cypa"
+      }
+    },
+    {
+      "key": "testh_cypa_auroc",
+      "value": 0.637405647190383,
+      "n": 122,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "TEST H CypA (240-310K), P1 AUROC, n=122, 49 positives",
+      "source": {
+        "file": "results/full/calibration/test_h_consolidated_verdict.json",
+        "md5": "ce43b984555fb945ad9695e5190dccde",
+        "script": "test_h_consolidated_verdict.json"
+      }
+    },
+    {
+      "key": "testh_cypa_p",
+      "value": 0.0096990300969903,
+      "n": 122,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "TEST H CypA P1 AUROC p",
+      "source": {
+        "file": "results/full/calibration/test_h_consolidated_verdict.json",
+        "md5": "ce43b984555fb945ad9695e5190dccde",
+        "script": "test_h_consolidated_verdict.json"
+      }
+    },
+    {
+      "key": "testh_pk_auroc",
+      "value": 0.6040582726326743,
+      "n": 279,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "TEST H Proteinase K, P1 AUROC",
+      "source": {
+        "file": "results/full/calibration/test_h_consolidated_verdict.json",
+        "md5": "ce43b984555fb945ad9695e5190dccde",
+        "script": "test_h_consolidated_verdict.json"
+      }
+    },
+    {
+      "key": "testh_ptp1b_auroc",
+      "value": 0.6198589894242068,
+      "n": 267,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "TEST H PTP1B, P1 AUROC",
+      "source": {
+        "file": "results/full/calibration/test_h_consolidated_verdict.json",
+        "md5": "ce43b984555fb945ad9695e5190dccde",
+        "script": "test_h_consolidated_verdict.json"
+      }
+    },
+    {
+      "key": "testh_dhfr_auroc",
+      "value": 0.6285714285714286,
+      "n": 53,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "TEST H DHFR, P1 AUROC",
+      "source": {
+        "file": "results/full/calibration/test_h_consolidated_verdict.json",
+        "md5": "ce43b984555fb945ad9695e5190dccde",
+        "script": "test_h_consolidated_verdict.json"
+      }
+    },
+    {
+      "key": "testh_pooled_auroc",
+      "value": 0.6224084239584377,
+      "n": 721,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "TEST H pooled 4 systems, P1 AUROC (logit fixed-effect)",
+      "source": {
+        "file": "results/full/calibration/test_h_consolidated_verdict.json",
+        "md5": "ce43b984555fb945ad9695e5190dccde",
+        "script": "logit fixed-effect re-run"
+      }
+    },
+    {
+      "key": "testh_pooled_p",
+      "value": 2.9549981767e-05,
+      "n": 721,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "TEST H pooled P1 AUROC p",
+      "source": {
+        "file": "results/full/calibration/test_h_consolidated_verdict.json",
+        "md5": "ce43b984555fb945ad9695e5190dccde",
+        "script": "logit fixed-effect re-run"
+      }
+    },
+    {
+      "key": "testh_pooled_fisher_p",
+      "value": 0.0005901959135555761,
+      "n": 721,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "TEST H pooled Fisher combined p",
+      "source": {
+        "file": "results/full/calibration/test_h_consolidated_verdict.json",
+        "md5": "ce43b984555fb945ad9695e5190dccde",
+        "script": "Fisher X2=27.453246024887132"
+      }
+    },
+    {
+      "key": "testh_wo_cypa_auroc",
+      "value": 0.6160023627941164,
+      "n": 599,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "TEST H pooled without CypA (3 systems), P1 AUROC",
+      "source": {
+        "file": "results/full/calibration/test_h_controls_20261206.json",
+        "md5": "06b2fc2dd21b6e900bdedbb0c85d33c3",
+        "script": "logit fixed-effect re-run"
+      }
+    },
+    {
+      "key": "testh_wo_cypa_p",
+      "value": 0.0009264056868996118,
+      "n": 599,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "TEST H pooled without CypA p",
+      "source": {
+        "file": "results/full/calibration/test_h_controls_20261206.json",
+        "md5": "06b2fc2dd21b6e900bdedbb0c85d33c3",
+        "script": "logit fixed-effect re-run"
+      }
+    },
+    {
+      "key": "testh_rsa_pooled_auroc",
+      "value": 0.503273548277472,
+      "n": 721,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "TEST H pooled RSA baseline AUROC",
+      "source": {
+        "file": "results/full/calibration/test_h_consolidated_verdict.json",
+        "md5": "ce43b984555fb945ad9695e5190dccde",
+        "script": "test_h_consolidated_verdict.json"
+      }
+    },
+    {
+      "key": "testh_wcn_pooled_auroc",
+      "value": 0.5186221536526114,
+      "n": 721,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "TEST H pooled WCN baseline AUROC",
+      "source": {
+        "file": "results/full/calibration/test_h_consolidated_verdict.json",
+        "md5": "ce43b984555fb945ad9695e5190dccde",
+        "script": "test_h_consolidated_verdict.json"
+      }
+    },
+    {
+      "key": "testh_static_control_auroc",
+      "value": 0.6091288458406141,
+      "n": 721,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "TEST H static control -Meltra RMSF(320K) pooled AUROC",
+      "source": {
+        "file": "results/full/calibration/test_h_controls_20261206.json",
+        "md5": "06b2fc2dd21b6e900bdedbb0c85d33c3",
+        "script": "test_h_controls_20261206.json"
+      }
+    },
+    {
+      "key": "testh_anm_pooled_auroc",
+      "value": 0.533765150773244,
+      "n": 721,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "TEST H control -ANM pooled AUROC",
+      "source": {
+        "file": "results/full/calibration/test_h_controls_bf2_anm/test_h_bf2_anm_controls.json",
+        "md5": "ef54e415696b61378e2428ff98f39887",
+        "script": "test_h_bf2_anm_controls.json"
+      }
+    },
+    {
+      "key": "testh_anm_pooled_p",
+      "value": 0.25685485260527585,
+      "n": 721,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "TEST H control -ANM pooled p",
+      "source": {
+        "file": "results/full/calibration/test_h_controls_bf2_anm/test_h_bf2_anm_controls.json",
+        "md5": "ef54e415696b61378e2428ff98f39887",
+        "script": "test_h_bf2_anm_controls.json"
+      }
+    },
+    {
+      "key": "testh_bf2_cypa_auroc",
+      "value": 0.6016214705060107,
+      "n": 122,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "TEST H control -BackFlip-2 on CypA only AUROC",
+      "source": {
+        "file": "results/full/calibration/test_h_controls_bf2_anm/test_h_bf2_anm_controls.json",
+        "md5": "ef54e415696b61378e2428ff98f39887",
+        "script": "test_h_bf2_anm_controls.json"
+      }
+    },
+    {
+      "key": "testh_bf2_cypa_p",
+      "value": 0.056694330566943306,
+      "n": 122,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "TEST H control -BackFlip-2 on CypA only p",
+      "source": {
+        "file": "results/full/calibration/test_h_controls_bf2_anm/test_h_bf2_anm_controls.json",
+        "md5": "ef54e415696b61378e2428ff98f39887",
+        "script": "test_h_bf2_anm_controls.json"
+      }
+    },
+    {
+      "key": "testh_total_residues",
+      "value": 721,
+      "n": 721,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "TEST H total residues across 4 systems",
+      "source": {
+        "file": "results/full/calibration/test_h_consolidated_verdict.json",
+        "md5": "ce43b984555fb945ad9695e5190dccde",
+        "script": "122+279+267+53"
+      }
+    },
+    {
+      "key": "testh_total_positives",
+      "value": 142,
+      "n": 721,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "TEST H total positives across 4 systems",
+      "source": {
+        "file": "results/full/calibration/test_h_consolidated_verdict.json",
+        "md5": "ce43b984555fb945ad9695e5190dccde",
+        "script": "49+31+37+25"
+      }
+    },
+    {
+      "key": "plddt_missing_count",
+      "value": 359,
+      "n": 2467,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "pLDDT backfill missing domains (279 ATLAS + 80 test)",
+      "source": {
+        "file": "data/afdb_plddt/coverage_report.json",
+        "md5": "ff766b6b9c351cb22cbff5efe86352a7",
+        "script": "coverage_report.json counts + failures list"
+      }
+    },
+    {
+      "key": "plddt_missing_atlas_count",
+      "value": 279,
+      "n": 1938,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "pLDDT backfill missing ATLAS domains",
+      "source": {
+        "file": "data/afdb_plddt/coverage_report.json",
+        "md5": "ff766b6b9c351cb22cbff5efe86352a7",
+        "script": "failures list by set"
+      }
+    },
+    {
+      "key": "plddt_missing_test_count",
+      "value": 80,
+      "n": 529,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "pLDDT backfill missing test domains",
+      "source": {
+        "file": "data/afdb_plddt/coverage_report.json",
+        "md5": "ff766b6b9c351cb22cbff5efe86352a7",
+        "script": "failures list by set"
+      }
+    },
+    {
+      "key": "atlas_full_spearman320_mean",
+      "value": 0.7652,
+      "n": 1938,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "ATLAS full n=1938, Meltra pred at 320K vs true 300K RMSF",
+      "source": {
+        "file": "results/full/atlas_320k_numbers.json",
+        "md5": "95b54457c830d2351c83c29b3bc68cad",
+        "script": "scripts/57_atlas_eval.py (per-domain 320K rows); extracted to atlas_320k_numbers.json"
+      }
+    },
+    {
+      "key": "atlas_full_spearman320_median",
+      "value": 0.7934,
+      "n": 1938,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "ATLAS full n=1938, Meltra pred at 320K vs true 300K RMSF",
+      "source": {
+        "file": "results/full/atlas_320k_numbers.json",
+        "md5": "95b54457c830d2351c83c29b3bc68cad",
+        "script": "scripts/57_atlas_eval.py (per-domain 320K rows); extracted to atlas_320k_numbers.json"
+      }
+    },
+    {
+      "key": "atlas_full_pearson320_mean",
+      "value": 0.8079,
+      "n": 1938,
+      "metric": "Pearson",
+      "aggregation": "mean",
+      "scope": "ATLAS full n=1938, Meltra pred at 320K vs true 300K RMSF",
+      "source": {
+        "file": "results/full/atlas_320k_numbers.json",
+        "md5": "95b54457c830d2351c83c29b3bc68cad",
+        "script": "scripts/57_atlas_eval.py (per-domain 320K rows); extracted to atlas_320k_numbers.json"
+      }
+    },
+    {
+      "key": "atlas_full_pearson320_median",
+      "value": 0.8448,
+      "n": 1938,
+      "metric": "Pearson",
+      "aggregation": "median",
+      "scope": "ATLAS full n=1938, Meltra pred at 320K vs true 300K RMSF",
+      "source": {
+        "file": "results/full/atlas_320k_numbers.json",
+        "md5": "95b54457c830d2351c83c29b3bc68cad",
+        "script": "scripts/57_atlas_eval.py (per-domain 320K rows); extracted to atlas_320k_numbers.json"
+      }
+    },
+    {
+      "key": "atlas_full_mae320_A_mean",
+      "value": 0.9643,
+      "n": 1938,
+      "metric": "MAE",
+      "aggregation": "mean",
+      "scope": "ATLAS full n=1938, Meltra pred at 320K vs true 300K RMSF (NOT like-for-like)",
+      "source": {
+        "file": "results/full/atlas_320k_numbers.json",
+        "md5": "95b54457c830d2351c83c29b3bc68cad",
+        "script": "scripts/57_atlas_eval.py (per-domain 320K rows); extracted to atlas_320k_numbers.json"
+      }
+    },
+    {
+      "key": "atlas_full_mae320_A_median",
+      "value": 0.7062,
+      "n": 1938,
+      "metric": "MAE",
+      "aggregation": "median",
+      "scope": "ATLAS full n=1938, Meltra pred at 320K vs true 300K RMSF (NOT like-for-like)",
+      "source": {
+        "file": "results/full/atlas_320k_numbers.json",
+        "md5": "95b54457c830d2351c83c29b3bc68cad",
+        "script": "scripts/57_atlas_eval.py (per-domain 320K rows); extracted to atlas_320k_numbers.json"
+      }
+    },
+    {
+      "key": "atlas_ood_spearman320_mean",
+      "value": 0.7715,
+      "n": 866,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "ATLAS Strict OOD n=866, Meltra pred at 320K vs true 300K RMSF",
+      "source": {
+        "file": "results/full/atlas_320k_numbers.json",
+        "md5": "95b54457c830d2351c83c29b3bc68cad",
+        "script": "scripts/57_atlas_eval.py (per-domain 320K rows); extracted to atlas_320k_numbers.json"
+      }
+    },
+    {
+      "key": "atlas_ood_spearman320_median",
+      "value": 0.7987,
+      "n": 866,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "ATLAS Strict OOD n=866, Meltra pred at 320K vs true 300K RMSF",
+      "source": {
+        "file": "results/full/atlas_320k_numbers.json",
+        "md5": "95b54457c830d2351c83c29b3bc68cad",
+        "script": "scripts/57_atlas_eval.py (per-domain 320K rows); extracted to atlas_320k_numbers.json"
+      }
+    },
+    {
+      "key": "atlas_ood_pearson320_mean",
+      "value": 0.8228,
+      "n": 866,
+      "metric": "Pearson",
+      "aggregation": "mean",
+      "scope": "ATLAS Strict OOD n=866, Meltra pred at 320K vs true 300K RMSF",
+      "source": {
+        "file": "results/full/atlas_320k_numbers.json",
+        "md5": "95b54457c830d2351c83c29b3bc68cad",
+        "script": "scripts/57_atlas_eval.py (per-domain 320K rows); extracted to atlas_320k_numbers.json"
+      }
+    },
+    {
+      "key": "atlas_ood_pearson320_median",
+      "value": 0.858,
+      "n": 866,
+      "metric": "Pearson",
+      "aggregation": "median",
+      "scope": "ATLAS Strict OOD n=866, Meltra pred at 320K vs true 300K RMSF",
+      "source": {
+        "file": "results/full/atlas_320k_numbers.json",
+        "md5": "95b54457c830d2351c83c29b3bc68cad",
+        "script": "scripts/57_atlas_eval.py (per-domain 320K rows); extracted to atlas_320k_numbers.json"
+      }
+    },
+    {
+      "key": "atlas_ood_mae320_A_mean",
+      "value": 1.0257,
+      "n": 866,
+      "metric": "MAE",
+      "aggregation": "mean",
+      "scope": "ATLAS Strict OOD n=866, Meltra pred at 320K vs true 300K RMSF (NOT like-for-like)",
+      "source": {
+        "file": "results/full/atlas_320k_numbers.json",
+        "md5": "95b54457c830d2351c83c29b3bc68cad",
+        "script": "scripts/57_atlas_eval.py (per-domain 320K rows); extracted to atlas_320k_numbers.json"
+      }
+    },
+    {
+      "key": "atlas_ood_mae320_A_median",
+      "value": 0.7694,
+      "n": 866,
+      "metric": "MAE",
+      "aggregation": "median",
+      "scope": "ATLAS Strict OOD n=866, Meltra pred at 320K vs true 300K RMSF (NOT like-for-like)",
+      "source": {
+        "file": "results/full/atlas_320k_numbers.json",
+        "md5": "95b54457c830d2351c83c29b3bc68cad",
+        "script": "scripts/57_atlas_eval.py (per-domain 320K rows); extracted to atlas_320k_numbers.json"
+      }
+    },
+    {
+      "key": "test456_spearman_320_mean",
+      "value": 0.7713,
+      "n": 456,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 320K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_spearman_320_median",
+      "value": 0.808,
+      "n": 456,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 320K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_mae_320_mean",
+      "value": 0.912,
+      "n": 456,
+      "metric": "MAE_A",
+      "aggregation": "mean",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 320K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_mae_320_median",
+      "value": 0.6457,
+      "n": 456,
+      "metric": "MAE_A",
+      "aggregation": "median",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 320K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_spearman_348_mean",
+      "value": 0.7514,
+      "n": 456,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 348K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_spearman_348_median",
+      "value": 0.7937,
+      "n": 456,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 348K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_mae_348_mean",
+      "value": 1.0914,
+      "n": 456,
+      "metric": "MAE_A",
+      "aggregation": "mean",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 348K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_mae_348_median",
+      "value": 0.8029,
+      "n": 456,
+      "metric": "MAE_A",
+      "aggregation": "median",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 348K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_spearman_379_mean",
+      "value": 0.6976,
+      "n": 456,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 379K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_spearman_379_median",
+      "value": 0.7535,
+      "n": 456,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 379K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_mae_379_mean",
+      "value": 1.475,
+      "n": 456,
+      "metric": "MAE_A",
+      "aggregation": "mean",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 379K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_mae_379_median",
+      "value": 1.1764,
+      "n": 456,
+      "metric": "MAE_A",
+      "aggregation": "median",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 379K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_spearman_413_mean",
+      "value": 0.6081,
+      "n": 456,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 413K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_spearman_413_median",
+      "value": 0.6844,
+      "n": 456,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 413K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_mae_413_mean",
+      "value": 2.1306,
+      "n": 456,
+      "metric": "MAE_A",
+      "aggregation": "mean",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 413K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_mae_413_median",
+      "value": 1.8317,
+      "n": 456,
+      "metric": "MAE_A",
+      "aggregation": "median",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 413K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_spearman_450_mean",
+      "value": 0.4607,
+      "n": 456,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 450K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_spearman_450_median",
+      "value": 0.4939,
+      "n": 456,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 450K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_mae_450_mean",
+      "value": 2.8491,
+      "n": 456,
+      "metric": "MAE_A",
+      "aggregation": "mean",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 450K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_mae_450_median",
+      "value": 2.4271,
+      "n": 456,
+      "metric": "MAE_A",
+      "aggregation": "median",
+      "scope": "test-456 (test-529 minus 73 PDB-overlap domains), 450K",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "test456_spearman_mean",
+      "value": 0.6578,
+      "n": 456,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-456 overall (mean of the 5 per-temp Spearman means)",
+      "source": {
+        "file": "results/full/test456_clean.json",
+        "md5": "a2d27cecd4a7832f21154cfb18de173f",
+        "script": "test456_compute.py"
+      }
+    },
+    {
+      "key": "gromiha_dynaprot_vs_meltra_diff_mean",
+      "value": 0.0867,
+      "n": 173,
+      "metric": "fraction_difference",
+      "aggregation": "mean",
+      "scope": "Gromiha n=173, DynaProt minus Meltra(320K) fraction thermo-stiffer (0.613 - 0.526). Bootstrap 95% CI on the paired fraction difference (each pair contributes -1/0/+1). Lower bound is exactly 0.0 because the bootstrap distribution is discrete (multiples of 1/173) and, with the pre-specified seed 20261206 in pair order, the 2.5th percentile of the 10,000 bootstrap means lands on 0. Not a clamp, not a rounding artifact. The DynaProt advantage (0.087) is borderline, not clearly significant.",
+      "source": {
+        "file": "results/full/door1/q2/gromiha/gromiha_q2_results.json",
+        "md5": "c88fbd64f88a0c84430d0e3ea68f16e0",
+        "script": "gromiha_analysis.py"
+      }
+    },
+    {
+      "key": "gromiha_dynaprot_vs_meltra_ci95_lo",
+      "value": 0.0,
+      "n": 173,
+      "metric": "fraction_difference",
+      "aggregation": "none",
+      "scope": "Gromiha n=173, lower bound of the bootstrap 95% CI on the DynaProt-minus-Meltra fraction difference. Bootstrap 95% CI on the paired fraction difference (each pair contributes -1/0/+1). Lower bound is exactly 0.0 because the bootstrap distribution is discrete (multiples of 1/173) and, with the pre-specified seed 20261206 in pair order, the 2.5th percentile of the 10,000 bootstrap means lands on 0. Not a clamp, not a rounding artifact. The DynaProt advantage (0.087) is borderline, not clearly significant.",
+      "source": {
+        "file": "results/full/door1/q2/gromiha/gromiha_q2_results.json",
+        "md5": "c88fbd64f88a0c84430d0e3ea68f16e0",
+        "script": "gromiha_analysis.py"
+      }
+    },
+    {
+      "key": "gromiha_dynaprot_vs_meltra_ci95_hi",
+      "value": 0.1792,
+      "n": 173,
+      "metric": "fraction_difference",
+      "aggregation": "none",
+      "scope": "Gromiha n=173, upper bound of the bootstrap 95% CI on the DynaProt-minus-Meltra fraction difference. Bootstrap 95% CI on the paired fraction difference (each pair contributes -1/0/+1). Lower bound is exactly 0.0 because the bootstrap distribution is discrete (multiples of 1/173) and, with the pre-specified seed 20261206 in pair order, the 2.5th percentile of the 10,000 bootstrap means lands on 0. Not a clamp, not a rounding artifact. The DynaProt advantage (0.087) is borderline, not clearly significant.",
+      "source": {
+        "file": "results/full/door1/q2/gromiha/gromiha_q2_results.json",
+        "md5": "c88fbd64f88a0c84430d0e3ea68f16e0",
+        "script": "gromiha_analysis.py"
+      }
+    },
+    {
+      "key": "test73_spearman_320_mean",
+      "value": 0.7648,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 320K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_spearman_320_median",
+      "value": 0.8176,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 320K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_mae_320_mean",
+      "value": 0.9454,
+      "n": 73,
+      "metric": "MAE_A",
+      "aggregation": "mean",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 320K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_mae_320_median",
+      "value": 0.6933,
+      "n": 73,
+      "metric": "MAE_A",
+      "aggregation": "median",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 320K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_spearman_348_mean",
+      "value": 0.7316,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 348K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_spearman_348_median",
+      "value": 0.7895,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 348K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_mae_348_mean",
+      "value": 1.1867,
+      "n": 73,
+      "metric": "MAE_A",
+      "aggregation": "mean",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 348K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_mae_348_median",
+      "value": 0.8151,
+      "n": 73,
+      "metric": "MAE_A",
+      "aggregation": "median",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 348K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_spearman_379_mean",
+      "value": 0.6606,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 379K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_spearman_379_median",
+      "value": 0.7383,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 379K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_mae_379_mean",
+      "value": 1.5094,
+      "n": 73,
+      "metric": "MAE_A",
+      "aggregation": "mean",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 379K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_mae_379_median",
+      "value": 1.1201,
+      "n": 73,
+      "metric": "MAE_A",
+      "aggregation": "median",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 379K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_spearman_413_mean",
+      "value": 0.5924,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 413K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_spearman_413_median",
+      "value": 0.6711,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 413K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_mae_413_mean",
+      "value": 2.3168,
+      "n": 73,
+      "metric": "MAE_A",
+      "aggregation": "mean",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 413K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_mae_413_median",
+      "value": 1.9028,
+      "n": 73,
+      "metric": "MAE_A",
+      "aggregation": "median",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 413K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_spearman_450_mean",
+      "value": 0.4098,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 450K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_spearman_450_median",
+      "value": 0.4153,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "median",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 450K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_mae_450_mean",
+      "value": 2.7654,
+      "n": 73,
+      "metric": "MAE_A",
+      "aggregation": "mean",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 450K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_mae_450_median",
+      "value": 2.2657,
+      "n": 73,
+      "metric": "MAE_A",
+      "aggregation": "median",
+      "scope": "test-73 (test-529 domains sharing a parent PDB code with train), 450K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_spearman_mean",
+      "value": 0.6318,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "test-73 overall (mean of the 5 per-temp Spearman means)",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_minus_test456_spearman_diff_320_mean",
+      "value": -0.0065,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "difference of Spearman means, test-73 minus test-456; two-sample bootstrap (groups disjoint, 73 vs 456), 10,000 resamples, seed 20261207, 320K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_minus_test456_spearman_diff_348_mean",
+      "value": -0.0198,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "difference of Spearman means, test-73 minus test-456; two-sample bootstrap (groups disjoint, 73 vs 456), 10,000 resamples, seed 20261207, 348K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_minus_test456_spearman_diff_379_mean",
+      "value": -0.037,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "difference of Spearman means, test-73 minus test-456; two-sample bootstrap (groups disjoint, 73 vs 456), 10,000 resamples, seed 20261207, 379K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_minus_test456_spearman_diff_413_mean",
+      "value": -0.0157,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "difference of Spearman means, test-73 minus test-456; two-sample bootstrap (groups disjoint, 73 vs 456), 10,000 resamples, seed 20261207, 413K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_minus_test456_spearman_diff_450_mean",
+      "value": -0.0509,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "difference of Spearman means, test-73 minus test-456; two-sample bootstrap (groups disjoint, 73 vs 456), 10,000 resamples, seed 20261207, 450K",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_minus_test456_spearman_diff_overall_mean",
+      "value": -0.026,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "mean",
+      "scope": "difference of Spearman means, test-73 minus test-456; two-sample bootstrap (groups disjoint, 73 vs 456), 10,000 resamples, seed 20261207, overall (mean of the 5 per-temp diffs)",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_minus_test456_diff_overall_ci95_lo",
+      "value": -0.0689,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "none",
+      "scope": "difference of Spearman means, test-73 minus test-456; two-sample bootstrap (groups disjoint, 73 vs 456), 10,000 resamples, seed 20261207, overall, lower bound of the bootstrap 95% CI. CI includes 0: the evidence is the SIGN (negative at all 5 temps), not the size.",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "test73_minus_test456_diff_overall_ci95_hi",
+      "value": 0.0162,
+      "n": 73,
+      "metric": "Spearman",
+      "aggregation": "none",
+      "scope": "difference of Spearman means, test-73 minus test-456; two-sample bootstrap (groups disjoint, 73 vs 456), 10,000 resamples, seed 20261207, overall, upper bound of the bootstrap 95% CI. CI includes 0: the evidence is the SIGN (negative at all 5 temps), not the size.",
+      "source": {
+        "file": "results/full/test73_overlap.json",
+        "md5": "03c6459391f386fe12b7242be8f1dc07",
+        "script": "test73_compute.py"
+      }
+    },
+    {
+      "key": "dynaprot_450k_fixed_baseline_pearson_p",
+      "value": 9.46e-47,
+      "n": 528,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "DynaProt fixed-baseline 450K, Wilcoxon paired vs Meltra on Pearson (n=528; 1whsB02 dropped, insertion code). Value as stored in door1_q2_dynaprot.json; full precision in test529_450k_q2_results.json is 9.463434542038497e-47. NOT 0.0.",
+      "source": {
+        "file": "results/full/door1/door1_q2_dynaprot.json",
+        "md5": "bde2bd923407e113830bac4e68b60940",
+        "script": "compiled from test529_450k_q2_results.json wilcoxon_p"
+      }
+    },
+    {
+      "key": "dynaprot_450k_fixed_baseline_mae_p",
+      "value": 2.7e-79,
+      "n": 528,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "DynaProt fixed-baseline 450K, Wilcoxon paired vs Meltra on MAE (n=528). Value as stored in door1_q2_dynaprot.json; full precision 2.6981947113344282e-79. NOT 0.0.",
+      "source": {
+        "file": "results/full/door1/door1_q2_dynaprot.json",
+        "md5": "bde2bd923407e113830bac4e68b60940",
+        "script": "compiled from test529_450k_q2_results.json wilcoxon_p"
+      }
+    },
+    {
+      "key": "backflip2_450k_fixed_baseline_pearson_p",
+      "value": 2.46e-31,
+      "n": 528,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "BackFlip-2 fixed-baseline 450K, Wilcoxon paired vs Meltra on Pearson (n=528; 1whsB02 dropped, insertion code). Value as stored in door1_q2_backflip2.json; full precision in test529_450k_q2_results.json is 2.464842677681684e-31. NOT 0.0.",
+      "source": {
+        "file": "results/full/door1/door1_q2_backflip2.json",
+        "md5": "8383952fde9162016afa0b271e31cda1",
+        "script": "compiled from test529_450k_q2_results.json wilcoxon_p"
+      }
+    },
+    {
+      "key": "backflip2_450k_fixed_baseline_mae_p",
+      "value": 1.08e-79,
+      "n": 528,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "BackFlip-2 fixed-baseline 450K, Wilcoxon paired vs Meltra on MAE (n=528). Value as stored in door1_q2_backflip2.json; full precision 1.0778609509970505e-79. NOT 0.0.",
+      "source": {
+        "file": "results/full/door1/door1_q2_backflip2.json",
+        "md5": "8383952fde9162016afa0b271e31cda1",
+        "script": "compiled from test529_450k_q2_results.json wilcoxon_p"
+      }
+    },
+    {
+      "key": "test73_vs_test456_mann_whitney_p",
+      "value": 0.18794843074064194,
+      "n": 73,
+      "metric": "p_value",
+      "aggregation": "none",
+      "scope": "two-sided Mann-Whitney U on per-domain mean-across-temps Spearman, test-73 (n=73) vs test-456 (n=456), U=15047.0. Not significant: the directional evidence is the sign (negative at all 5 temps), not the size.",
+      "source": {
+        "file": "results/full/pdb_entry_sensitivity.json",
+        "md5": "74a65e093f9e37a7a77c569630ca6491",
+        "script": "pdb_entry_sensitivity.py"
+      }
+    },
+    {
+      "key": "test_h_random_effects_pooled",
+      "value": 0.6225,
+      "n": 721,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "TEST H random-effects (DerSimonian-Laird, logit scale) sensitivity alongside the fixed-effect pooled AUROC 0.6224. Pooled AUROC (full precision 0.622495108332311).",
+      "source": {
+        "file": "results/full/calibration/test_h_random_effects.json",
+        "md5": "cd16ffaf4fc637096c08b4503fa1098f",
+        "script": "results/full/calibration/test_h_random_effects.py"
+      }
+    },
+    {
+      "key": "test_h_random_effects_ci95_lo",
+      "value": 0.5648,
+      "n": 721,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "TEST H random-effects (DerSimonian-Laird, logit scale) sensitivity alongside the fixed-effect pooled AUROC 0.6224, lower bound of the 95% CI.",
+      "source": {
+        "file": "results/full/calibration/test_h_random_effects.json",
+        "md5": "cd16ffaf4fc637096c08b4503fa1098f",
+        "script": "results/full/calibration/test_h_random_effects.py"
+      }
+    },
+    {
+      "key": "test_h_random_effects_ci95_hi",
+      "value": 0.6769,
+      "n": 721,
+      "metric": "AUROC",
+      "aggregation": "none",
+      "scope": "TEST H random-effects (DerSimonian-Laird, logit scale) sensitivity alongside the fixed-effect pooled AUROC 0.6224, upper bound of the 95% CI.",
+      "source": {
+        "file": "results/full/calibration/test_h_random_effects.json",
+        "md5": "cd16ffaf4fc637096c08b4503fa1098f",
+        "script": "results/full/calibration/test_h_random_effects.py"
+      }
+    },
+    {
+      "key": "test_h_heterogeneity_q",
+      "value": 0.1901074355671134,
+      "n": 4,
+      "metric": "other",
+      "aggregation": "none",
+      "scope": "TEST H heterogeneity Q (df=3). Q < df, so the DerSimonian-Laird tau2 truncates to exactly 0.",
+      "source": {
+        "file": "results/full/calibration/test_h_random_effects.json",
+        "md5": "cd16ffaf4fc637096c08b4503fa1098f",
+        "script": "results/full/calibration/test_h_random_effects.py"
+      }
+    },
+    {
+      "key": "test_h_heterogeneity_tau2",
+      "value": 0.0,
+      "n": 4,
+      "metric": "other",
+      "aggregation": "none",
+      "scope": "TEST H DerSimonian-Laird tau2. Exactly 0 because Q (0.190) < df (3); this is a truncation at the boundary, NOT proof of homogeneity.",
+      "source": {
+        "file": "results/full/calibration/test_h_random_effects.json",
+        "md5": "cd16ffaf4fc637096c08b4503fa1098f",
+        "script": "results/full/calibration/test_h_random_effects.py"
+      }
+    },
+    {
+      "key": "test_h_heterogeneity_i2",
+      "value": 0.0,
+      "n": 4,
+      "metric": "other",
+      "aggregation": "none",
+      "scope": "TEST H I2 (percent, 0-100 scale). Exactly 0 because tau2 = 0. With k=4 the estimate is highly uncertain; I2=0% does NOT prove homogeneity. Fixed-effect choice rests on the narrow point-estimate range (0.604-0.637), not on a powered homogeneity test.",
+      "source": {
+        "file": "results/full/calibration/test_h_random_effects.json",
+        "md5": "cd16ffaf4fc637096c08b4503fa1098f",
+        "script": "results/full/calibration/test_h_random_effects.py"
+      }
+    },
+    {
+      "key": "test_h_n_systems",
+      "value": 4,
+      "n": 4,
+      "metric": "count",
+      "aggregation": "none",
+      "scope": "TEST H number of systems (k=4: CypA, Proteinase K, PTP1B, DHFR). k=4 is too few for a powered homogeneity test.",
+      "source": {
+        "file": "results/full/calibration/test_h_random_effects.json",
+        "md5": "cd16ffaf4fc637096c08b4503fa1098f",
+        "script": "results/full/calibration/test_h_random_effects.py"
+      }
+    }
+  ],
+  "rule": "Any number NOT in this registry does NOT go in the paper. A number is used only via its key (e.g. {{asamt_spearman300_mean}}); it is NEVER typed by hand into the manuscript. A missing field = the number is not usable.",
+  "schema_version": 1,
+  "seeded_note": "Seeded 2026-12-07 with 14 numbers; extended 2026-12-07 by the full independent audit (numbers_audit_20261207.md) to 164 numbers. Every value copied verbatim from its source file and re-derived independently (per-domain/per-row recomputation). One mismatch found (L21 SO(3) labelling) is recorded in the audit report; the registry stores the CORRECT file values (so3_max_rmsf_diff_A and so3_max_curve_diff_A separately). Status-only items (DynaMode 0.734, aSAMt +131K, seed-2 death, Kaggle quota, Drive archive) are NOT in the registry.",
+  "title": "Meltra numbers registry \u2014 single source of truth for every number in the paper"
+}

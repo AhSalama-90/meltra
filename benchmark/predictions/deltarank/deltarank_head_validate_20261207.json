@@ -1,0 +1,55 @@
+{
+  "mode": "validate",
+  "target_temp": 450,
+  "n_train_domains": 423,
+  "n_test_domains": 106,
+  "signed_drank": {
+    "r2_train": 0.6789,
+    "r2_test": 0.2437,
+    "spearman_train": 0.7969,
+    "spearman_test": 0.4591
+  },
+  "downstream_heldout106": {
+    "base_pred320_vs_trueT": {
+      "n": 106,
+      "median": 0.5529,
+      "mean": 0.4581
+    },
+    "base_predT_vs_trueT": {
+      "n": 106,
+      "median": 0.5265,
+      "mean": 0.4885
+    },
+    "oracle_true320_vs_trueT": {
+      "n": 106,
+      "median": 0.6136,
+      "mean": 0.5307
+    },
+    "corrected_probe": {
+      "n": 106,
+      "median": 0.6679,
+      "mean": 0.6254
+    },
+    "paired_gain_corrected_probe_minus_pred320": {
+      "median": 0.0856,
+      "mean": 0.1673,
+      "frac_positive": 0.7736,
+      "wilcoxon_p": "2.6e-11",
+      "n": 106
+    },
+    "paired_gain_base_predT_vs_trueT_minus_pred320": {
+      "median": 0.017,
+      "mean": 0.0304,
+      "frac_positive": 0.5472,
+      "wilcoxon_p": "0.139",
+      "n": 106
+    },
+    "paired_gain_corrected_minus_predT": {
+      "median": 0.0843,
+      "mean": 0.1369,
+      "frac_positive": 0.783,
+      "wilcoxon_p": "2.8e-09",
+      "n": 106
+    }
+  }
+}

@@ -1,0 +1,8 @@
+# Demo-only dependencies (meltra-bench/demo/).
+# The verification CLI (eval/meltra_bench.py) does NOT need torch — it
+# scores saved predictions. The demo DOES: it runs the model itself.
+# Install CPU-only torch (the --index-url below avoids the ~800 MB CUDA
+# bundle); any torch >= 2.0 works. Measured with torch 2.15.0+cpu.
+--index-url https://download.pytorch.org/whl/cpu
+torch>=2.0
+numpy>=1.26,<3

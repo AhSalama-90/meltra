@@ -1,0 +1,38 @@
+# the headline model — record of the exact settings (scripts/24 CLI is the source of truth).
+# Same config as Run 1c, EXCEPT sigma_weight 0.3 (was 1.0).
+# Reason: Run 1c val Spearman plateaued ~0.58 (vs Run 1b 0.6544) while Sigma
+# cosine beat ANM — the real Sigma signal likely dominates the shared
+# backbone (MTL gradient dominance). Lowering the Sigma loss weight should
+# let the curve head recover toward 0.65 while keeping cosine > 0.66.
+# Runs on Colab GPU (Kaggle runs Run 1c in parallel). Decided 2026-12-02.
+model:
+  hidden: 288
+  layers: 8
+  k_nn: 16
+  params: 4847914  # same architecture as Run 1b/1c
+training:
+  epochs: 30
+  lr: 0.001
+  weight_decay: 0.0001
+  optimizer: AdamW
+  schedule: cosine
+  accum: 4
+  grad_clip: 1.0
+  seed: 42
+  coupling_weight: 0.0
+  sigma_weight: 0.3  # CHANGED from 1.0 (Run 1c)
+  spread_weight: 0.3
+  holdout_temp: 0
+data:
+  list: data/mdcath/mdCATH_domains.txt
+  splits: {train: 4319, val: 533, test: 529}
+  quarantined: 17
+  cov_dir: data/mdcath/sigma_core_pdb  # via MELTRA_COV_DIR; originals in data/mdcath/sigma_core
+  temps_K: [320, 348, 379, 413, 450]
+  replicas: 5
+target:
+  # Freeze + open test/ATLAS/Meltome only if BOTH hold on val-533:
+  #   Spearman(mean) recovers toward ~0.65 AND Sigma cosine beats ANM
+  #   [0.652, 0.623, 0.593, 0.544, 0.479] at all 5 temps.
+  spearman_target: 0.65
+  cosine_keep_above: 0.66  # at 320K

@@ -1,0 +1,451 @@
+{
+ "n_domains": 529,
+ "paired_anm_domains": 529,
+ "n_residues": 62149,
+ "per_temp": {
+  "320": {
+   "model": {
+    "spearman": {
+     "mean": 0.7704,
+     "median": 0.8097
+    },
+    "pearson": {
+     "mean": 0.8132,
+     "median": 0.846
+    },
+    "mae_A": {
+     "mean": 0.9166,
+     "median": 0.6487
+    },
+    "shape_mae_A": {
+     "mean": 0.7444,
+     "median": 0.5149
+    }
+   },
+   "anm": {
+    "spearman": {
+     "mean": 0.7091,
+     "median": 0.7464
+    },
+    "pearson": {
+     "mean": 0.6902,
+     "median": 0.7113
+    },
+    "mae_A": {
+     "mean": 1.4927,
+     "median": 0.7077
+    },
+    "shape_mae_A": {
+     "mean": 0.7551,
+     "median": 0.5794
+    }
+   },
+   "paired": {
+    "n_domains": 529,
+    "mean_diff_spearman_model_minus_anm": 0.0612,
+    "bootstrap_ci_95_spearman_diff": [
+     0.0503,
+     0.0724
+    ],
+    "wilcoxon_spearman": {
+     "p_value": 1.5334403724654308e-25
+    },
+    "mean_diff_mae_model_minus_anm_A": -0.5761,
+    "bootstrap_ci_95_mae_diff_A": [
+     -0.8677,
+     -0.3542
+    ],
+    "wilcoxon_mae": {
+     "p_value": 3.2169085827136915e-19
+    },
+    "mean_diff_shape_mae_model_minus_anm_A": -0.0107,
+    "bootstrap_ci_95_shape_mae_diff_A": [
+     -0.0522,
+     0.0324
+    ],
+    "wilcoxon_shape_mae": {
+     "p_value": 1.472552477805689e-08
+    },
+    "bootstrap": {
+     "n_resamples": 2000,
+     "seed": 42,
+     "unit": "domains (resampled with replacement)"
+    }
+   }
+  },
+  "348": {
+   "model": {
+    "spearman": {
+     "mean": 0.7487,
+     "median": 0.7933
+    },
+    "pearson": {
+     "mean": 0.7999,
+     "median": 0.8367
+    },
+    "mae_A": {
+     "mean": 1.1046,
+     "median": 0.8081
+    },
+    "shape_mae_A": {
+     "mean": 0.9132,
+     "median": 0.6586
+    }
+   },
+   "anm": {
+    "spearman": {
+     "mean": 0.6809,
+     "median": 0.727
+    },
+    "pearson": {
+     "mean": 0.6664,
+     "median": 0.6957
+    },
+    "mae_A": {
+     "mean": 1.9102,
+     "median": 0.909
+    },
+    "shape_mae_A": {
+     "mean": 0.9448,
+     "median": 0.7497
+    }
+   },
+   "paired": {
+    "n_domains": 529,
+    "mean_diff_spearman_model_minus_anm": 0.0678,
+    "bootstrap_ci_95_spearman_diff": [
+     0.056,
+     0.0797
+    ],
+    "wilcoxon_spearman": {
+     "p_value": 6.36853036718408e-27
+    },
+    "mean_diff_mae_model_minus_anm_A": -0.8056,
+    "bootstrap_ci_95_mae_diff_A": [
+     -1.1835,
+     -0.5155
+    ],
+    "wilcoxon_mae": {
+     "p_value": 2.2261425037849704e-31
+    },
+    "mean_diff_shape_mae_model_minus_anm_A": -0.0316,
+    "bootstrap_ci_95_shape_mae_diff_A": [
+     -0.0868,
+     0.0224
+    ],
+    "wilcoxon_shape_mae": {
+     "p_value": 9.600587200438396e-07
+    },
+    "bootstrap": {
+     "n_resamples": 2000,
+     "seed": 42,
+     "unit": "domains (resampled with replacement)"
+    }
+   }
+  },
+  "379": {
+   "model": {
+    "spearman": {
+     "mean": 0.6925,
+     "median": 0.7507
+    },
+    "pearson": {
+     "mean": 0.7664,
+     "median": 0.8048
+    },
+    "mae_A": {
+     "mean": 1.4798,
+     "median": 1.1637
+    },
+    "shape_mae_A": {
+     "mean": 1.1557,
+     "median": 0.8605
+    }
+   },
+   "anm": {
+    "spearman": {
+     "mean": 0.6199,
+     "median": 0.6697
+    },
+    "pearson": {
+     "mean": 0.6176,
+     "median": 0.6536
+    },
+    "mae_A": {
+     "mean": 2.7044,
+     "median": 1.3165
+    },
+    "shape_mae_A": {
+     "mean": 1.3003,
+     "median": 1.0056
+    }
+   },
+   "paired": {
+    "n_domains": 529,
+    "mean_diff_spearman_model_minus_anm": 0.0726,
+    "bootstrap_ci_95_spearman_diff": [
+     0.059,
+     0.0862
+    ],
+    "wilcoxon_spearman": {
+     "p_value": 1.079362833793391e-24
+    },
+    "mean_diff_mae_model_minus_anm_A": -1.2246,
+    "bootstrap_ci_95_mae_diff_A": [
+     -1.7847,
+     -0.7972
+    ],
+    "wilcoxon_mae": {
+     "p_value": 7.4073658334737e-34
+    },
+    "mean_diff_shape_mae_model_minus_anm_A": -0.1446,
+    "bootstrap_ci_95_shape_mae_diff_A": [
+     -0.2116,
+     -0.084
+    ],
+    "wilcoxon_shape_mae": {
+     "p_value": 5.026264681972971e-10
+    },
+    "bootstrap": {
+     "n_resamples": 2000,
+     "seed": 42,
+     "unit": "domains (resampled with replacement)"
+    }
+   }
+  },
+  "413": {
+   "model": {
+    "spearman": {
+     "mean": 0.606,
+     "median": 0.6778
+    },
+    "pearson": {
+     "mean": 0.7126,
+     "median": 0.7661
+    },
+    "mae_A": {
+     "mean": 2.1563,
+     "median": 1.8371
+    },
+    "shape_mae_A": {
+     "mean": 1.406,
+     "median": 1.1695
+    }
+   },
+   "anm": {
+    "spearman": {
+     "mean": 0.5267,
+     "median": 0.6014
+    },
+    "pearson": {
+     "mean": 0.5409,
+     "median": 0.5802
+    },
+    "mae_A": {
+     "mean": 4.3754,
+     "median": 2.1879
+    },
+    "shape_mae_A": {
+     "mean": 1.8714,
+     "median": 1.5349
+    }
+   },
+   "paired": {
+    "n_domains": 529,
+    "mean_diff_spearman_model_minus_anm": 0.0792,
+    "bootstrap_ci_95_spearman_diff": [
+     0.063,
+     0.096
+    ],
+    "wilcoxon_spearman": {
+     "p_value": 1.663187721545492e-20
+    },
+    "mean_diff_mae_model_minus_anm_A": -2.2191,
+    "bootstrap_ci_95_mae_diff_A": [
+     -3.2358,
+     -1.4505
+    ],
+    "wilcoxon_mae": {
+     "p_value": 4.169740984774662e-28
+    },
+    "mean_diff_shape_mae_model_minus_anm_A": -0.4654,
+    "bootstrap_ci_95_shape_mae_diff_A": [
+     -0.5537,
+     -0.3815
+    ],
+    "wilcoxon_shape_mae": {
+     "p_value": 5.644625287204849e-33
+    },
+    "bootstrap": {
+     "n_resamples": 2000,
+     "seed": 42,
+     "unit": "domains (resampled with replacement)"
+    }
+   }
+  },
+  "450": {
+   "model": {
+    "spearman": {
+     "mean": 0.4537,
+     "median": 0.485
+    },
+    "pearson": {
+     "mean": 0.6376,
+     "median": 0.6815
+    },
+    "mae_A": {
+     "mean": 2.8375,
+     "median": 2.4091
+    },
+    "shape_mae_A": {
+     "mean": 1.6352,
+     "median": 1.5258
+    }
+   },
+   "anm": {
+    "spearman": {
+     "mean": 0.3562,
+     "median": 0.4141
+    },
+    "pearson": {
+     "mean": 0.4052,
+     "median": 0.4481
+    },
+    "mae_A": {
+     "mean": 8.688,
+     "median": 4.0599
+    },
+    "shape_mae_A": {
+     "mean": 2.8224,
+     "median": 2.4457
+    }
+   },
+   "paired": {
+    "n_domains": 529,
+    "mean_diff_spearman_model_minus_anm": 0.0975,
+    "bootstrap_ci_95_spearman_diff": [
+     0.077,
+     0.1201
+    ],
+    "wilcoxon_spearman": {
+     "p_value": 8.657107328479067e-17
+    },
+    "mean_diff_mae_model_minus_anm_A": -5.8505,
+    "bootstrap_ci_95_mae_diff_A": [
+     -8.3005,
+     -4.0135
+    ],
+    "wilcoxon_mae": {
+     "p_value": 2.259232015373208e-59
+    },
+    "mean_diff_shape_mae_model_minus_anm_A": -1.1872,
+    "bootstrap_ci_95_shape_mae_diff_A": [
+     -1.3121,
+     -1.0658
+    ],
+    "wilcoxon_shape_mae": {
+     "p_value": 1.592281625403486e-72
+    },
+    "bootstrap": {
+     "n_resamples": 2000,
+     "seed": 42,
+     "unit": "domains (resampled with replacement)"
+    }
+   }
+  }
+ },
+ "spread_calibration": {
+  "320": {
+   "vs_true_std": [
+    0.5935,
+    0.5925
+   ],
+   "vs_abs_pred_minus_true": [
+    0.4803,
+    0.5196
+   ]
+  },
+  "348": {
+   "vs_true_std": [
+    0.5018,
+    0.5832
+   ],
+   "vs_abs_pred_minus_true": [
+    0.4365,
+    0.4977
+   ]
+  },
+  "379": {
+   "vs_true_std": [
+    0.4189,
+    0.4837
+   ],
+   "vs_abs_pred_minus_true": [
+    0.374,
+    0.4396
+   ]
+  },
+  "413": {
+   "vs_true_std": [
+    0.2393,
+    0.2225
+   ],
+   "vs_abs_pred_minus_true": [
+    0.257,
+    0.2664
+   ]
+  },
+  "450": {
+   "vs_true_std": [
+    0.2686,
+    0.2193
+   ],
+   "vs_abs_pred_minus_true": [
+    0.2708,
+    0.274
+   ]
+  }
+ },
+ "sigma_direction_vs_anm_median_cos": {
+  "320": [
+   0.7513,
+   0.7726
+  ],
+  "348": [
+   0.7353,
+   0.7558
+  ],
+  "379": [
+   0.7014,
+   0.724
+  ],
+  "413": [
+   0.6203,
+   0.641
+  ],
+  "450": [
+   0.4766,
+   0.4919
+  ]
+ },
+ "method": {
+  "anm_global_scale_s_T": [
+   2.3632,
+   2.947,
+   4.1834,
+   6.9509,
+   15.3959
+  ],
+  "anm_global_scale_fit": {
+   "split": "train",
+   "n_domains": 100,
+   "rule": "s(T) = median over fit domains of median(true RMSF at T)/median(raw ANM RMSF)"
+  },
+  "checkpoint": "results/full/model/best_val.pt",
+  "epoch": 19,
+  "params": 4847914,
+  "script": "scripts/58_test_supplementary.py",
+  "anm_failures": [],
+  "note": "LOCAL RECONSTRUCTION from the Colab SUMMARY pasted in chat (2026-12-02 22:51 EET), verified against script 48's independent test eval (model MAE matches exactly). The auditable original is on Drive (colab_results/test_supplementary.json, id 1MP45_KIlRKFF-IMqIJBDwDyGCjvhN2h7, MD5 548030770a7eabf9b4f6df1ab3ed03c2, 16644 bytes); the Drive CLI truncated the download at 11000 bytes."
+ }
+}

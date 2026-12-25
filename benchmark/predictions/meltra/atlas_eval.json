@@ -1,0 +1,27 @@
+{
+  "checkpoint": "results/full/meltra/best_val.pt",
+  "checkpoint_epoch": 19,
+  "temperature_K": 300,
+  "units": "Angstrom (model native; ATLAS RMSF in Angstrom; NO conversion)",
+  "full": {
+    "n_domains": 1938,
+    "spearman300_mean": 0.7689,
+    "spearman300_median": 0.7975,
+    "pearson300_mean": 0.8142,
+    "pearson300_median": 0.8523,
+    "mae300_A_mean": 0.8668,
+    "mae300_A_median": 0.6123,
+    "spearman320_median": 0.7934
+  },
+  "strict_ood_866": {
+    "n_domains": 866,
+    "spearman300_mean": 0.7756,
+    "spearman300_median": 0.8021,
+    "pearson300_mean": 0.8293,
+    "pearson300_median": 0.8646,
+    "mae300_A_mean": 0.9081,
+    "mae300_A_median": 0.6583,
+    "spearman320_median": 0.7987
+  },
+  "n_rows": 1938
+}

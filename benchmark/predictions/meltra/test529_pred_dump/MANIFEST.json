@@ -1,0 +1,89 @@
+{
+  "script": "71_dump_test529_predictions.py",
+  "checkpoint": "results/full/model/best_val.pt",
+  "epoch": 19,
+  "n_params": 4847898,
+  "separate_trunk": false,
+  "device": "cpu",
+  "threads": 4,
+  "temps": [
+    320,
+    348,
+    379,
+    413,
+    450
+  ],
+  "extra_temps": [
+    250,
+    275,
+    475,
+    500
+  ],
+  "triu_order": [
+    "xx",
+    "xy",
+    "xz",
+    "yy",
+    "yz",
+    "zz"
+  ],
+  "units": {
+    "sigma": "nm^2 (global/PDB frame)",
+    "rmsf": "A",
+    "spread": "A",
+    "curve": "A, A, K, K"
+  },
+  "n_test": 529,
+  "n_dumped_this_run": 527,
+  "n_skipped_valid": 2,
+  "n_failed": 0,
+  "failed": [],
+  "elapsed_s": 2395.9,
+  "verify": {
+    "n_domains": 529,
+    "n_missing_npz": 0,
+    "per_temp": {
+      "320": {
+        "spearman_mean": 0.7704,
+        "mae_A_mean": 0.9166,
+        "ref_spearman": 0.7704,
+        "ref_mae_A": 0.9166,
+        "diff_spearman": -0.0,
+        "diff_mae_A": 0.0
+      },
+      "348": {
+        "spearman_mean": 0.7487,
+        "mae_A_mean": 1.1046,
+        "ref_spearman": 0.7487,
+        "ref_mae_A": 1.1046,
+        "diff_spearman": -0.0,
+        "diff_mae_A": -0.0
+      },
+      "379": {
+        "spearman_mean": 0.6925,
+        "mae_A_mean": 1.4798,
+        "ref_spearman": 0.6925,
+        "ref_mae_A": 1.4798,
+        "diff_spearman": -0.0,
+        "diff_mae_A": -0.0
+      },
+      "413": {
+        "spearman_mean": 0.606,
+        "mae_A_mean": 2.1563,
+        "ref_spearman": 0.606,
+        "ref_mae_A": 2.1563,
+        "diff_spearman": -0.0,
+        "diff_mae_A": -0.0
+      },
+      "450": {
+        "spearman_mean": 0.4537,
+        "mae_A_mean": 2.8375,
+        "ref_spearman": 0.4537,
+        "ref_mae_A": 2.8375,
+        "diff_spearman": -0.0,
+        "diff_mae_A": 0.0
+      }
+    },
+    "pass": true
+  }
+}

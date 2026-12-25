@@ -1,0 +1,446 @@
+{
+ "test": "TEST H replication \u2014 consolidated verdict (CypA + PK + PTP1B + DHFR)",
+ "section": "Diagnostic of the Simulation-to-Experiment Temperature Offset (NOT a general calibration function)",
+ "seed": 20261206,
+ "powered_analysis_per_system": {
+  "CypA": "primary (gains a CA rotamer, n=122, 49 pos)",
+  "Proteinase K": "all-shared secondary (minor-occ rise >=0.10, n=279, 31 pos); primary set (n=27) underpowered and not Meltra-specific (WCN 0.8944, RSA 0.8111 beat P1 0.8556 there)",
+  "PTP1B": "primary (n=267, 37 pos)",
+  "DHFR": "primary (n=53, 25 pos; conditional 2-point fallback, churn pair)"
+ },
+ "per_system_powered": [
+  {
+   "system": "CypA",
+   "analysis_block": "primary",
+   "window_K": [
+    240,
+    310
+   ],
+   "n": 122,
+   "n_positive": 49,
+   "P1_-abs_dRMSF": {
+    "auroc": 0.637405647190383,
+    "block_ci_95": [
+     0.5224213286713287,
+     0.7213698960964875
+    ],
+    "naive_ci_95": [
+     0.5312998065764023,
+     0.73846386213341
+    ],
+    "permutation_p": 0.0096990300969903,
+    "n": 122,
+    "n_positive": 49
+   },
+   "P2_-abs_dRMSF_buried_only": {
+    "auroc": 0.6568627450980392,
+    "block_ci_95": [
+     0.5535714285714286,
+     0.7233413978494624
+    ],
+    "naive_ci_95": [
+     0.5096519340874179,
+     0.7920370434742305
+    ],
+    "permutation_p": 0.0362963703629637,
+    "n": 61,
+    "n_positive": 27
+   },
+   "P3_signed_dRMSF": {
+    "auroc": 0.362594352809617,
+    "block_ci_95": [
+     0.27863010390351245,
+     0.47757867132867127
+    ],
+    "naive_ci_95": [
+     0.26153613786659,
+     0.46870019342359764
+    ],
+    "permutation_p": 0.009599040095990401,
+    "n": 122,
+    "n_positive": 49
+   },
+   "B1_-RSA": {
+    "auroc": 0.5497623707017053,
+    "block_ci_95": [
+     0.45453667953667953,
+     0.6432913961038961
+    ],
+    "naive_ci_95": [
+     0.442989679646752,
+     0.6562756357670222
+    ],
+    "permutation_p": 0.35696430356964304,
+    "n": 122,
+    "n_positive": 49
+   },
+   "B2_WCN": {
+    "auroc": 0.5345261392228124,
+    "block_ci_95": [
+     0.4210664558756806,
+     0.636525671312121
+    ],
+    "naive_ci_95": [
+     0.42988711316836314,
+     0.637098711106064
+    ],
+    "permutation_p": 0.5202479752024798,
+    "n": 122,
+    "n_positive": 49
+   },
+   "C1_combined_z": {
+    "auroc": 0.5859658932065978,
+    "block_ci_95": [
+     0.47436791796287153,
+     0.6729741112280466
+    ],
+    "naive_ci_95": [
+     0.47833287187372314,
+     0.6891031241263629
+    ],
+    "permutation_p": 0.10718928107189281,
+    "n": 122,
+    "n_positive": 49
+   }
+  },
+  {
+   "system": "Proteinase K",
+   "analysis_block": "secondary_all_shared_ge0.10",
+   "window_K": [
+    313,
+    363
+   ],
+   "n": 279,
+   "n_positive": 31,
+   "P1_-abs_dRMSF": {
+    "auroc": 0.6040582726326743,
+    "block_ci_95": [
+     0.49159791694455557,
+     0.7194649888417232
+    ],
+    "naive_ci_95": [
+     0.5077381386936368,
+     0.6931322704049976
+    ],
+    "permutation_p": 0.05729427057294271,
+    "n": 279,
+    "n_positive": 31
+   },
+   "P3_signed_dRMSF": {
+    "auroc": 0.3959417273673257,
+    "block_ci_95": [
+     0.2805350111582769,
+     0.5084020830554442
+    ],
+    "naive_ci_95": [
+     0.3068677295950023,
+     0.49226186130636307
+    ],
+    "permutation_p": 0.05729427057294271,
+    "n": 279,
+    "n_positive": 31
+   },
+   "B1_-RSA": {
+    "auroc": 0.49850416233090533,
+    "block_ci_95": [
+     0.394267151220476,
+     0.606097270875563
+    ],
+    "naive_ci_95": [
+     0.39811191143123914,
+     0.6040865753831975
+    ],
+    "permutation_p": 0.978002199780022,
+    "n": 279,
+    "n_positive": 31
+   },
+   "B2_WCN": {
+    "auroc": 0.5270551508844953,
+    "block_ci_95": [
+     0.425197628458498,
+     0.6523667780332679
+    ],
+    "naive_ci_95": [
+     0.4217200878782802,
+     0.6251805314034654
+    ],
+    "permutation_p": 0.6213378662133786,
+    "n": 279,
+    "n_positive": 31
+   }
+  },
+  {
+   "system": "PTP1B",
+   "analysis_block": "primary",
+   "window_K": [
+    100,
+    278
+   ],
+   "n": 267,
+   "n_positive": 37,
+   "P1_-abs_dRMSF": {
+    "auroc": 0.6198589894242068,
+    "block_ci_95": [
+     0.5195026875876105,
+     0.7102566807313643
+    ],
+    "naive_ci_95": [
+     0.5369401566773281,
+     0.7001870936081462
+    ],
+    "permutation_p": 0.0178982101789821,
+    "n": 267,
+    "n_positive": 37
+   },
+   "P2_-abs_dRMSF_buried_only": {
+    "auroc": 0.4915254237288136,
+    "block_ci_95": [
+     0.3168131429165721,
+     0.6590909090909091
+    ],
+    "naive_ci_95": [
+     0.3656822647998035,
+     0.6209730112524844
+    ],
+    "permutation_p": 0.9174082591740826,
+    "n": 133,
+    "n_positive": 15
+   },
+   "P3_signed_dRMSF": {
+    "auroc": 0.3801410105757932,
+    "block_ci_95": [
+     0.2897433192686357,
+     0.4804973124123893
+    ],
+    "naive_ci_95": [
+     0.29981290639185376,
+     0.4630598433226718
+    ],
+    "permutation_p": 0.0178982101789821,
+    "n": 267,
+    "n_positive": 37
+   },
+   "B1_-RSA": {
+    "auroc": 0.44042303172737957,
+    "block_ci_95": [
+     0.34328303126257087,
+     0.567052573663565
+    ],
+    "naive_ci_95": [
+     0.349719730941704,
+     0.5297369715999625
+    ],
+    "permutation_p": 0.24067593240675933,
+    "n": 267,
+    "n_positive": 37
+   },
+   "B2_WCN": {
+    "auroc": 0.490951821386604,
+    "block_ci_95": [
+     0.3626290498065764,
+     0.6278917379443164
+    ],
+    "naive_ci_95": [
+     0.4035235689551716,
+     0.5794146000320303
+    ],
+    "permutation_p": 0.8602139786021398,
+    "n": 267,
+    "n_positive": 37
+   },
+   "C1_combined_z": {
+    "auroc": 0.49506462984723854,
+    "block_ci_95": [
+     0.39424476645153267,
+     0.6024591173382863
+    ],
+    "naive_ci_95": [
+     0.41336017117694884,
+     0.5771014361525015
+    ],
+    "permutation_p": 0.9268073192680731,
+    "n": 267,
+    "n_positive": 37
+   }
+  },
+  {
+   "system": "DHFR",
+   "analysis_block": "primary",
+   "window_K": [
+    100,
+    277
+   ],
+   "n": 53,
+   "n_positive": 25,
+   "P1_-abs_dRMSF": {
+    "auroc": 0.6285714285714286,
+    "block_ci_95": [
+     0.5028490028490028,
+     0.8125578703703701
+    ],
+    "naive_ci_95": [
+     0.4643960643186649,
+     0.7739200561009817
+    ],
+    "permutation_p": 0.10988901109889011,
+    "n": 53,
+    "n_positive": 25
+   },
+   "P2_-abs_dRMSF_buried_only": {
+    "auroc": 0.6686390532544378,
+    "block_ci_95": [
+     0.5384615384615384,
+     0.8214285714285714
+    ],
+    "naive_ci_95": [
+     0.4513888888888889,
+     0.8812601701183431
+    ],
+    "permutation_p": 0.1498850114988501,
+    "n": 26,
+    "n_positive": 13
+   },
+   "P3_signed_dRMSF": {
+    "auroc": 0.37142857142857144,
+    "block_ci_95": [
+     0.18744212962962964,
+     0.49715099715099714
+    ],
+    "naive_ci_95": [
+     0.22607994389901823,
+     0.535603935681335
+    ],
+    "permutation_p": 0.10988901109889011,
+    "n": 53,
+    "n_positive": 25
+   },
+   "B1_-RSA": {
+    "auroc": 0.5071428571428571,
+    "block_ci_95": [
+     0.38746438746438744,
+     0.6714906832298133
+    ],
+    "naive_ci_95": [
+     0.35041666666666665,
+     0.6771428571428572
+    ],
+    "permutation_p": 0.9344065593440656,
+    "n": 53,
+    "n_positive": 25
+   },
+   "B2_WCN": {
+    "auroc": 0.5028571428571429,
+    "block_ci_95": [
+     0.33704761904761904,
+     0.7157142857142857
+    ],
+    "naive_ci_95": [
+     0.34757657217334637,
+     0.6666788856304984
+    ],
+    "permutation_p": 0.9712028797120288,
+    "n": 53,
+    "n_positive": 25
+   },
+   "C1_combined_z": {
+    "auroc": 0.5414285714285715,
+    "block_ci_95": [
+     0.41452991452991456,
+     0.7037037037037037
+    ],
+    "naive_ci_95": [
+     0.37976539589442815,
+     0.6968818715642177
+    ],
+    "permutation_p": 0.6075392460753924,
+    "n": 53,
+    "n_positive": 25
+   }
+  }
+ ],
+ "fisher_combined_p_P1": {
+  "X2": 27.453246024887132,
+  "df": 8,
+  "p": 0.0005901959135555801,
+  "individual_p": [
+   0.0096990300969903,
+   0.05729427057294271,
+   0.0178982101789821,
+   0.10988901109889011
+  ],
+  "method": "Fisher's method on the four independent permutation p-values for P1 (same directional hypothesis in each system)"
+ },
+ "pooled_auroc_logit_fixed_effect": {
+  "P1_-abs_dRMSF": {
+   "pooled_auroc": 0.6224084239584377,
+   "ci_95": [
+    0.5659292808497403,
+    0.6757492871220538
+   ],
+   "se_logit": 0.11965394177281913,
+   "z": 4.176906963487824,
+   "p": 2.954998176663004e-05,
+   "n_systems": 4
+  },
+  "P3_signed_dRMSF": {
+   "pooled_auroc": 0.37759157604156235,
+   "ci_95": [
+    0.32425071287794616,
+    0.43407071915025974
+   ],
+   "se_logit": 0.1196539417728191,
+   "z": -4.176906963487825,
+   "p": 2.954998176663004e-05,
+   "n_systems": 4
+  },
+  "B1_-RSA": {
+   "pooled_auroc": 0.503273548277472,
+   "ci_95": [
+    0.4481096039434058,
+    0.5583579113174879
+   ],
+   "se_logit": 0.1129622422183387,
+   "z": 0.11591820372410364,
+   "p": 0.9077173684670077,
+   "n_systems": 4
+  },
+  "B2_WCN": {
+   "pooled_auroc": 0.5186221536526114,
+   "ci_95": [
+    0.4551370085257679,
+    0.5815116734844721
+   ],
+   "se_logit": 0.12982600271244002,
+   "z": 0.5740227978519892,
+   "p": 0.5659523741009849,
+   "n_systems": 4
+  },
+  "C1_combined_z": {
+   "pooled_auroc": 0.5416015238613406,
+   "ci_95": [
+    0.47647267228812135,
+    0.6053391876577713
+   ],
+   "se_logit": 0.13314824208212386,
+   "z": 1.252676652162185,
+   "p": 0.21032340626604595,
+   "n_systems": 3
+  }
+ },
+ "pooled_method": "Fixed-effect inverse-variance pooling on the logit scale, SE from the block-bootstrap CI width (SE = (hi-lo)/(2*1.96)), back-transformed. DESCRIPTIVE summary, not a formal meta-analysis: the four systems use different windows and PK uses the all-shared secondary. The four point estimates and their range are the primary evidence.",
+ "P1_auroc_range": [
+  0.6040582726326743,
+  0.637405647190383
+ ],
+ "P1_auroc_mean": 0.6224735844546732,
+ "P1_auroc_median": 0.6242152089978177,
+ "verdict": "YES \u2014 AUROC ~0.6+ REPLICATES CONSISTENTLY. P1 (-|dRMSF|) scores 0.6374 (CypA), 0.6041 (PK powered analysis), 0.6199 (PTP1B) and 0.6286 (DHFR): all four in [0.60, 0.64], mean 0.6225, median 0.6242. The baselines are null in every powered analysis (pooled B1 0.50, pooled B2 0.52 \u2014 see pooled table), and the flipped sign (P3 < 0.5) is confirmed in all four systems. Fisher's combined p = 0.0005902. No single primary analysis survives Bonferroni on its own (alpha=0.0083 across 6 predictors: CypA p=0.0097, PTP1B p=0.0179, DHFR p=0.1099, PK powered p=0.0573) \u2014 but the replication logic was never about one system's p-value: four independent systems landing in the same narrow band with null baselines is the evidence. (CypA's all-shared secondary P1 p=0.0029 would survive alpha=0.0083, but it is a secondary outcome, not the pre-registered primary.) TEST H is UPGRADED from hypothesis-generating to REPLICATED WEAK POSITIVE (AUROC ~0.62, small but consistent, Meltra-specific). It remains a weak effect: P1 explains a small part of rotamer redistribution, and no system shows AUROC above 0.64 on a powered analysis.",
+ "caveats": [
+  "Four systems, four different designs: CypA 240->310 K (9 temps), PK 313->363 K (5 temps, saturated ensemble), PTP1B 100->278 K (4 temps, WT@100K vs C32S/C92V mutant@278K, 2 residues excluded), DHFR 100->277 K (2 temps, churn pair, ligand-bound). The consistency is across heterogeneous designs, which strengthens it \u2014 but it is not four identical replications.",
+  "Effect size is small (AUROC ~0.62) and no powered analysis exceeds 0.64. This is a weak, consistent signal, not a strong predictor.",
+  "DHFR is a conditional 2-point fallback (flat net fraction, 25 gains vs 26 losses, ligand-bound, both temps below the training floor). Excluding DHFR, the three clean systems (CypA 0.6374, PK 0.6041, PTP1B 0.6199) still span [0.60, 0.64].",
+  "PK's primary set (n=27) does NOT replicate Meltra-specificity: WCN 0.8944 and RSA 0.8111 beat P1 0.8556 there. The PK replication rests on its powered all-shared secondary (P1 0.6041, baselines null).",
+  "All four windows include temps below Meltra's 320 K training floor (CypA 240 K, PTP1B 100 K, DHFR 100 K; PK 313 K is 7 K below). The signal is measured in extrapolation throughout.",
+  "Per-system peer review: PK verify PASS (10/10 AUROCs, diff 0.0000); PTP1B verify PASS (10/10, diff 0.0000); DHFR verify PASS (10/10, diff 0.0000). CypA numbers are quoted from test_h_cypa_occupancy.json (the original TEST H)."
+ ]
+}

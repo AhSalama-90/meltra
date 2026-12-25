@@ -1,0 +1,12 @@
+{
+ "method": "Recomputed from RAW per-domain Spearman values (see module docstring); retentions are ratios of FULL-PRECISION gains/captures, not of the 4-decimal-rounded stored values. Both print identically to the rounded-input ratios (95.6% / 90.8%), confirming the paper. temp_channel_gain_share = 1 - gain_retention (the share of the paired gain the temperature-response channel contributes). paired_gain_over_headroom = production paired gain / 450K headroom median (the fn (g) paired-gain version, 34.9%).",
+ "production_paired_gain_median_full_precision": 0.1362118608440751,
+ "prodminus_paired_gain_median_full_precision": 0.13022655977692577,
+ "production_capture_full_precision": 0.29322700206169716,
+ "prodminus_capture_full_precision": 0.2662289782780384,
+ "gain_retention": 0.9560588848132626,
+ "capture_retention": 0.9079279070691512,
+ "temp_channel_gain_share": 0.04394111518673738,
+ "headroom_450_median": 0.39012501837019953,
+ "paired_gain_over_headroom": 0.34914925839188354
+}

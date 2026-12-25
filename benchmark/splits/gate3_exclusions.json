@@ -1,0 +1,204 @@
+{
+  "decision": "Ahmed 2026-11-30 ~13:52 EET: exclude the 17 (quarantine, NOT to train); keep the superfamily split; stratified evaluation by TM-score for mdCATH and ATLAS.",
+  "splits_original": {
+    "train": 4319,
+    "val": 540,
+    "test": 539,
+    "valtest": 1079
+  },
+  "train_unchanged": true,
+  "quarantined_17": [
+    {
+      "query": "1euvA02",
+      "split": "test",
+      "seq_target": "1th0B00",
+      "seq_pident": 0.343,
+      "seq_qcov": 0.9714,
+      "max_tm": 0.8156,
+      "tm_target": "1th0B00"
+    },
+    {
+      "query": "1k8bA00",
+      "split": "test",
+      "seq_target": "1neeA01",
+      "seq_pident": 0.645,
+      "seq_qcov": 0.9231,
+      "max_tm": 0.3612,
+      "tm_target": "3f8mA01"
+    },
+    {
+      "query": "1qhhB02",
+      "split": "val",
+      "seq_target": "1uaaA04",
+      "seq_pident": 0.65,
+      "seq_qcov": 0.4,
+      "max_tm": 0.4716,
+      "tm_target": "3zdmB00"
+    },
+    {
+      "query": "1r8oA01",
+      "split": "val",
+      "seq_target": "1fmzA00",
+      "seq_pident": 0.426,
+      "seq_qcov": 0.9146,
+      "max_tm": 0.8444,
+      "tm_target": "1fmzA00"
+    },
+    {
+      "query": "1vw4E00",
+      "split": "val",
+      "seq_target": "1vsaE00",
+      "seq_pident": 0.388,
+      "seq_qcov": 0.573,
+      "max_tm": 0.6523,
+      "tm_target": "1vsaE00"
+    },
+    {
+      "query": "2kzhA00",
+      "split": "test",
+      "seq_target": "1nsjA00",
+      "seq_pident": 0.365,
+      "seq_qcov": 0.6119,
+      "max_tm": 0.5631,
+      "tm_target": "1nsjA00"
+    },
+    {
+      "query": "2lt5A00",
+      "split": "val",
+      "seq_target": "1oj1A00",
+      "seq_pident": 0.544,
+      "seq_qcov": 0.5667,
+      "max_tm": 0.5569,
+      "tm_target": "1oj1A00"
+    },
+    {
+      "query": "2vz8A03",
+      "split": "test",
+      "seq_target": "2jfdA03",
+      "seq_pident": 0.841,
+      "seq_qcov": 0.1921,
+      "max_tm": 0.9411,
+      "tm_target": "2jfdA03"
+    },
+    {
+      "query": "3i32A02",
+      "split": "test",
+      "seq_target": "4i69A00",
+      "seq_pident": 0.985,
+      "seq_qcov": 0.536,
+      "max_tm": 0.8269,
+      "tm_target": "4i69A00"
+    },
+    {
+      "query": "3i5pA03",
+      "split": "test",
+      "seq_target": "3i5qA02",
+      "seq_pident": 1.0,
+      "seq_qcov": 0.3279,
+      "max_tm": 0.9812,
+      "tm_target": "3i5qA02"
+    },
+    {
+      "query": "3ieyB00",
+      "split": "test",
+      "seq_target": "2zyzC00",
+      "seq_pident": 0.313,
+      "seq_qcov": 0.5461,
+      "max_tm": 0.7952,
+      "tm_target": "3p1zB02"
+    },
+    {
+      "query": "3k1dA01",
+      "split": "test",
+      "seq_target": "3amlA02",
+      "seq_pident": 0.341,
+      "seq_qcov": 0.3378,
+      "max_tm": 0.7261,
+      "tm_target": "2fgzA02"
+    },
+    {
+      "query": "3kihC02",
+      "split": "val",
+      "seq_target": "3kifD00",
+      "seq_pident": 0.894,
+      "seq_qcov": 1.0,
+      "max_tm": 0.9393,
+      "tm_target": "3kifD00"
+    },
+    {
+      "query": "4bemJ00",
+      "split": "test",
+      "seq_target": "2wgmA01",
+      "seq_pident": 0.643,
+      "seq_qcov": 0.4033,
+      "max_tm": 0.8906,
+      "tm_target": "2wgmA01"
+    },
+    {
+      "query": "4c1nA01",
+      "split": "val",
+      "seq_target": "2yclA01",
+      "seq_pident": 1.0,
+      "seq_qcov": 1.0,
+      "max_tm": 0.92,
+      "tm_target": "2yclA01"
+    },
+    {
+      "query": "4fl4F02",
+      "split": "test",
+      "seq_target": "5k39B02",
+      "seq_pident": 0.509,
+      "seq_qcov": 0.3376,
+      "max_tm": 0.8041,
+      "tm_target": "5k39B02"
+    },
+    {
+      "query": "5c2mA00",
+      "split": "val",
+      "seq_target": "3kifD00",
+      "seq_pident": 0.516,
+      "seq_qcov": 0.3755,
+      "max_tm": 0.9476,
+      "tm_target": "3kifD00"
+    }
+  ],
+  "overlap_17_with_tm_ge05": 15,
+  "strata_after_exclusion": {
+    "strict_unseen_fold": 672,
+    "strict_unseen_fold_val": 333,
+    "strict_unseen_fold_test": 339,
+    "seen_fold": 390,
+    "seen_fold_val": 200,
+    "seen_fold_test": 190,
+    "quarantined": 17
+  },
+  "valtest_no_foldseek_hit": 31,
+  "val_clean": 533,
+  "test_clean": 529,
+  "valtest_clean_total": 1062,
+  "atlas": {
+    "total": 1938,
+    "homologous_seq_ge30": 511,
+    "strict_ood_seq_lt30": 1427,
+    "tm_ge05": 1062,
+    "tm_lt05": 876,
+    "homologous_and_tm_ge05": 501,
+    "strict_ood_and_tm_lt05": 866,
+    "strict_ood_double_slice_note": "Strict-OOD double slice (seq<30% AND TM<0.5) = 866 \u2014 the harshest ATLAS OOD slice, recorded alongside the 511/1,427 sequence split."
+  },
+  "meltome_exclusions_among_17": [
+    "2kzhA00",
+    "3i32A02"
+  ],
+  "meltome_unseen": {
+    "n_unseen_original": 229,
+    "quarantined_within_unseen": [
+      "2kzhA00",
+      "3i32A02"
+    ],
+    "n_quarantined_within_unseen": 2,
+    "n_unseen_after_quarantine": 227,
+    "source": "results/full/mmseqs_unseen_vs_train/query_unseen.fasta headers \u2229 splits_clean.json quarantined (verified 2026-11-30 ~13:56 EET)",
+    "note": "Only the 2 already-known domains fall in the 229 \u2014 the unseen count stays 227, no update needed."
+  }
+}

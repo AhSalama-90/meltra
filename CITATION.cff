@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use meltra-bench, please cite it as below."
+type: software
+title: "meltra-bench: a runnable benchmark for temperature-dependent protein flexibility prediction"
+authors:
+  - family-names: Salama
+    given-names: Ahmed
+    affiliation: "Biotechnology and Genetic Engineering, Helwan National University, Cairo, Egypt"
+  - family-names: Ahmed
+    given-names: Sara
+    affiliation: "Biotechnology and Genetic Engineering, Helwan National University, Cairo, Egypt"
+  - family-names: Elabed
+    given-names: Seifeldin
+    affiliation: "Biotechnology and Genetic Engineering, Helwan National University, Cairo, Egypt; Medical Biophysics Division, Physics Department, Faculty of Science, Helwan University, Cairo, Egypt"
+  - family-names: Omran
+    given-names: Mohamed Mostafa
+    affiliation: "Biotechnology and Genetic Engineering, Helwan National University, Cairo, Egypt; Chemistry Department, Faculty of Science, Capital University, Cairo, Egypt"
+abstract: >
+  Runnable benchmark for the BMC Bioinformatics manuscript "Temperature-dependent
+  re-ranking headroom in protein flexibility prediction" (Salama, Ahmed, Elabed
+  (corresponding), Omran): mdCATH split train 4,319 / validation 533 / test 529
+  plus 17 quarantined, CATH-superfamily separated, frozen Meltra checkpoint
+  (headline test-529 mean Spearman 0.6543, three-seed mean 0.6199), 67-feature
+  correction head capturing 29.3% of the 0.3901 median 450 K headroom
+  (exploratory recoverability estimate), predictions of Meltra, BackFlip-2,
+  DynaProt, aSAMt, FlexPert-3D, WCN, GDV and ANM, ground truth, evaluation
+  scripts, leakage audits, and eight documented protocols.
+keywords:
+  - protein flexibility
+  - RMSF
+  - temperature dependence
+  - benchmark
+  - mdCATH
+  - ATLAS
+license: MIT
+version: 1.0.0
+date-released: 2026-12-25
+# TODO (when publishing):
+#   - add repository-code with the real GitHub URL after the repo is created
+#   - add doi with the Zenodo DOI minted after the first release
+#   - fill in the ORCIDs

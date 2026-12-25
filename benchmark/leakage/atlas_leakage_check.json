@@ -1,0 +1,463 @@
+{
+  "evidence": {
+    "md5": {
+      "atlas_eval.jsonl": "57dffa33e01a7b2101b91f212bfcbc00",
+      "atlas_masks.json": "4c7073b25131736e1d3752ee0b8ad226",
+      "length_matched_results.json": "9e5b3fb612a76152cc1654033fd21aaa",
+      "length_matched_report.md": "f0943ab0d30745d87ec579c1afde302d",
+      "57_atlas_eval.py": "fe507220aeb056487d3b114a405f76c1",
+      "43_gate3_exclusions.py": "e9651384d69b03470e9477b2d1f8d9a3"
+    },
+    "definition": {
+      "strict_ood": "best MMseqs2 identity vs TRAIN < 0.30 AND max Foldseek TM vs TRAIN < 0.5",
+      "missing_mmseqs_hit": "defaults to pident 0.0 -> strict_ood (script 43 line 158)",
+      "missing_foldseek_hit": "max_tm None -> tm_lt05, i.e. counts as TM<0.5 (script 43 lines 114, 171-172)",
+      "source": "scripts/43_gate3_exclusions.py lines 157-172 (mask build); scripts/57_atlas_eval.py lines 126-128 (Strict OOD set)",
+      "temperature_K": 300,
+      "units": "Angstrom (model native; no x10 conversion)"
+    },
+    "n_eval_rows": 1938,
+    "n_mask_entries": 1938
+  },
+  "checks": {
+    "eval_domains_==_mask_domains": true,
+    "eval_minus_masks": [],
+    "masks_minus_eval": [],
+    "eval_strict_ood_flag_==_masks_definition": true,
+    "eval_strict_ood_flag_mismatches": [],
+    "n_strict_ood_flag_true": 866,
+    "two_by_two": {
+      "seq_lt30_and_tm_lt05_strict_ood": 866,
+      "seq_lt30_and_tm_ge05_remote_fold": 561,
+      "seq_ge30_and_tm_lt05": 10,
+      "seq_ge30_and_tm_ge05_homologous": 501
+    },
+    "two_by_two_sums_to_1938": true,
+    "two_by_two_matches_addendum": true,
+    "seq_lt30_total": 1427,
+    "tm_lt05_total": 876,
+    "non_ood_total": 1072,
+    "homologous_fraction_of_1938": 0.5531475748194015,
+    "strict_ood_fraction_of_1938": 0.44685242518059853,
+    "n_missing_foldseek_hit_max_tm_none": 36,
+    "n_missing_foldseek_hit_in_strict_ood": 34,
+    "n_missing_mmseqs_hit_target_none": 1427,
+    "n_missing_mmseqs_hit_in_strict_ood": 866,
+    "n_seq_best_pident_zero": 1427,
+    "recomputed_metrics": {
+      "full_1938": {
+        "spearman300": {
+          "n": 1938,
+          "mean": 0.7688730557663913,
+          "median": 0.7974903670742302
+        },
+        "pearson300": {
+          "n": 1938,
+          "mean": 0.8141678144443389,
+          "median": 0.8522955253332758
+        },
+        "mae300_A": {
+          "n": 1938,
+          "mean": 0.8668229662626051,
+          "median": 0.6123239998313386
+        }
+      },
+      "strict_ood_866": {
+        "spearman300": {
+          "n": 866,
+          "mean": 0.7756288171074979,
+          "median": 0.802068870879261
+        },
+        "pearson300": {
+          "n": 866,
+          "mean": 0.8292866630400036,
+          "median": 0.8646367477005477
+        },
+        "mae300_A": {
+          "n": 866,
+          "mean": 0.9081135738397234,
+          "median": 0.6583360063952939
+        }
+      },
+      "non_ood_1072": {
+        "spearman300": {
+          "n": 1072,
+          "mean": 0.7634155097576245,
+          "median": 0.7906768492316051
+        },
+        "pearson300": {
+          "n": 1072,
+          "mean": 0.8019542669780652,
+          "median": 0.8385223437615077
+        },
+        "mae300_A": {
+          "n": 1072,
+          "mean": 0.8334669343952689,
+          "median": 0.585747788557154
+        }
+      },
+      "remote_fold_561": {
+        "spearman300": {
+          "n": 561,
+          "mean": 0.7673927001028801,
+          "median": 0.7932326257447296
+        },
+        "pearson300": {
+          "n": 561,
+          "mean": 0.8162882079786927,
+          "median": 0.8562863458709282
+        },
+        "mae300_A": {
+          "n": 561,
+          "mean": 0.7896521691855742,
+          "median": 0.5586375262921908
+        }
+      },
+      "homologous_501": {
+        "spearman300": {
+          "n": 501,
+          "mean": 0.7620951920750213,
+          "median": 0.7897115488949757
+        },
+        "pearson300": {
+          "n": 501,
+          "mean": 0.7860499685556476,
+          "median": 0.8242476471690509
+        },
+        "mae300_A": {
+          "n": 501,
+          "mean": 0.8588813853016015,
+          "median": 0.5970306161920625
+        }
+      },
+      "seq_ge30_tm_lt05_10": {
+        "spearman300": {
+          "n": 10,
+          "mean": 0.6064430472871998,
+          "median": 0.6491847103138306
+        },
+        "pearson300": {
+          "n": 10,
+          "mean": 0.7946255278059775,
+          "median": 0.8463638985630001
+        },
+        "mae300_A": {
+          "n": 10,
+          "mean": 2.0182112722518655,
+          "median": 1.614198950573591
+        }
+      }
+    },
+    "recomputed_vs_addendum_max_abs_diff": 4.9968555647539326e-05,
+    "recomputed_vs_addendum_all_within_1e-4": true,
+    "recomputed_vs_addendum_diffs": {
+      "full_1938.spearman300.mean": 2.6944233608716672e-05,
+      "full_1938.spearman300.median": 9.632925769831324e-06,
+      "full_1938.pearson300.mean": 3.2185555661090604e-05,
+      "full_1938.pearson300.median": 4.474666724152421e-06,
+      "full_1938.mae300_A.mean": 2.296626260511747e-05,
+      "full_1938.mae300_A.median": 2.3999831338605837e-05,
+      "strict_ood_866.spearman300.mean": 2.8817107497913774e-05,
+      "strict_ood_866.spearman300.median": 3.112912073899299e-05,
+      "strict_ood_866.pearson300.mean": 1.3336959996390618e-05,
+      "strict_ood_866.pearson300.median": 3.674770054762355e-05,
+      "strict_ood_866.mae300_A.mean": 1.3573839723335368e-05,
+      "strict_ood_866.mae300_A.median": 3.600639529388605e-05,
+      "remote_fold_561.spearman300.mean": 7.299897119894538e-06,
+      "remote_fold_561.spearman300.median": 3.2625744729619655e-05,
+      "remote_fold_561.pearson300.mean": 1.1792021307299727e-05,
+      "remote_fold_561.pearson300.median": 1.3654129071727361e-05,
+      "remote_fold_561.mae300_A.mean": 4.7830814425720014e-05,
+      "remote_fold_561.mae300_A.median": 3.752629219078152e-05,
+      "homologous_501.spearman300.mean": 4.8079249787003064e-06,
+      "homologous_501.spearman300.median": 1.1548894975788038e-05,
+      "homologous_501.pearson300.mean": 4.9968555647539326e-05,
+      "homologous_501.pearson300.median": 4.76471690508129e-05,
+      "homologous_501.mae300_A.mean": 1.861469839847807e-05,
+      "homologous_501.mae300_A.median": 3.061619206257138e-05,
+      "non_ood_1072.spearman300.mean": 1.550975762454332e-05,
+      "non_ood_1072.spearman300.median": 2.3150768394875065e-05,
+      "non_ood_1072.pearson300.mean": 4.5733021934890594e-05,
+      "non_ood_1072.pearson300.median": 2.234376150767048e-05,
+      "non_ood_1072.mae300_A.mean": 3.306560473115283e-05,
+      "non_ood_1072.mae300_A.median": 4.778855715403818e-05,
+      "seq_ge30_tm_lt05_10.spearman300.mean": 4.3047287199726725e-05,
+      "seq_ge30_tm_lt05_10.spearman300.median": 1.5289686169372985e-05,
+      "seq_ge30_tm_lt05_10.pearson300.mean": 2.5527805977532125e-05,
+      "seq_ge30_tm_lt05_10.pearson300.median": 3.6101436999946834e-05,
+      "seq_ge30_tm_lt05_10.mae300_A.mean": 1.1272251865257488e-05,
+      "seq_ge30_tm_lt05_10.mae300_A.median": 1.0494264091054362e-06
+    },
+    "standardised_ood_to_full_length_mix": {
+      "spearman300": {
+        "standardised_median": 0.7951549014759052,
+        "standardised_mean": 0.7722660934819277
+      },
+      "pearson300": {
+        "standardised_median": 0.8540546084910839,
+        "standardised_mean": 0.8230080212885534
+      },
+      "mae300_A": {
+        "standardised_median": 0.705379443932432,
+        "standardised_mean": 0.8581978804928067
+      }
+    },
+    "standardised_ood_to_homologous_length_mix": {
+      "spearman300": {
+        "standardised_median": 0.7938753171946495,
+        "standardised_mean": 0.7695826581725531
+      },
+      "pearson300": {
+        "standardised_median": 0.8485616949133528,
+        "standardised_mean": 0.8170938277593197
+      },
+      "mae300_A": {
+        "standardised_median": 0.6574802633729571,
+        "standardised_mean": 0.8052324165807352
+      }
+    },
+    "standardisation_vs_addendum_diffs": {
+      "ood_reweighted_to_full_length_mix.spearman300.standardised_median": 4.509852409484427e-05,
+      "ood_reweighted_to_full_length_mix.spearman300.standardised_mean": 3.3906518072335246e-05,
+      "ood_reweighted_to_full_length_mix.pearson300.standardised_median": 4.539150891602617e-05,
+      "ood_reweighted_to_full_length_mix.pearson300.standardised_mean": 8.021288553483608e-06,
+      "ood_reweighted_to_full_length_mix.mae300_A.standardised_median": 2.055606756801165e-05,
+      "ood_reweighted_to_full_length_mix.mae300_A.standardised_mean": 2.1195071933099996e-06,
+      "ood_reweighted_to_homologous_length_mix.spearman300.standardised_median": 2.4682805350506598e-05,
+      "ood_reweighted_to_homologous_length_mix.spearman300.standardised_mean": 1.734182744683732e-05,
+      "ood_reweighted_to_homologous_length_mix.pearson300.standardised_median": 3.830508664726118e-05,
+      "ood_reweighted_to_homologous_length_mix.pearson300.standardised_mean": 6.172240680335506e-06,
+      "ood_reweighted_to_homologous_length_mix.mae300_A.standardised_median": 1.9736627042910015e-05,
+      "ood_reweighted_to_homologous_length_mix.mae300_A.standardised_mean": 3.241658073516174e-05
+    },
+    "standardisation_vs_addendum_max_abs_diff": 4.539150891602617e-05,
+    "standardisation_vs_addendum_all_within_1e-4": true,
+    "matching_B1_ood_vs_nonood_no_replacement": {
+      "n_pairs": 866,
+      "n_unique_controls_used": 866,
+      "matched_ood": {
+        "spearman300": {
+          "n": 866,
+          "mean": 0.7756288171074979,
+          "median": 0.802068870879261
+        },
+        "pearson300": {
+          "n": 866,
+          "mean": 0.8292866630400036,
+          "median": 0.8646367477005477
+        },
+        "mae300_A": {
+          "n": 866,
+          "mean": 0.9081135738397231,
+          "median": 0.6583360063952939
+        }
+      },
+      "matched_ctrl": {
+        "spearman300": {
+          "n": 866,
+          "mean": 0.7781321797223483,
+          "median": 0.805342606232764
+        },
+        "pearson300": {
+          "n": 866,
+          "mean": 0.8169046368569981,
+          "median": 0.8558828823409914
+        },
+        "mae300_A": {
+          "n": 866,
+          "mean": 0.8204050092027355,
+          "median": 0.6081033986111769
+        }
+      },
+      "paired_tests": {
+        "spearman300": {
+          "n_pairs": 866,
+          "median_paired_diff": -0.0023923682501741927,
+          "mean_paired_diff": -0.0025033626148504933,
+          "wilcoxon_p": 0.6030943244842071
+        },
+        "pearson300": {
+          "n_pairs": 866,
+          "median_paired_diff": 0.000629590320422091,
+          "mean_paired_diff": 0.012382026183005495,
+          "wilcoxon_p": 0.12491386611611813
+        },
+        "mae300_A": {
+          "n_pairs": 866,
+          "median_paired_diff": 0.051519253055727604,
+          "mean_paired_diff": 0.08770856463698777,
+          "wilcoxon_p": 0.00017494945757277409
+        }
+      }
+    },
+    "matching_B1_ood_vs_nonood_no_replacement_vs_addendum_diffs": {
+      "matched_ctrl.spearman300.mean": 3.217972234825783e-05,
+      "matched_ctrl.spearman300.median": 4.260623276397535e-05,
+      "paired_p.spearman300": 0.0,
+      "matched_ctrl.pearson300.mean": 4.636856998141425e-06,
+      "matched_ctrl.pearson300.median": 1.7117659008580866e-05,
+      "paired_p.pearson300": 0.0,
+      "matched_ctrl.mae300_A.mean": 5.009202735495322e-06,
+      "matched_ctrl.mae300_A.median": 3.3986111769301885e-06,
+      "paired_p.mae300_A": 0.0
+    },
+    "matching_B1_ood_vs_nonood_no_replacement_n_unique_controls_matches_addendum": true,
+    "matching_B3_ood_vs_homologous_with_replacement": {
+      "n_pairs": 866,
+      "n_unique_controls_used": 227,
+      "matched_ood": {
+        "spearman300": {
+          "n": 866,
+          "mean": 0.7756288171074979,
+          "median": 0.802068870879261
+        },
+        "pearson300": {
+          "n": 866,
+          "mean": 0.8292866630400036,
+          "median": 0.8646367477005477
+        },
+        "mae300_A": {
+          "n": 866,
+          "mean": 0.9081135738397234,
+          "median": 0.6583360063952939
+        }
+      },
+      "matched_ctrl": {
+        "spearman300": {
+          "n": 866,
+          "mean": 0.7760428395460436,
+          "median": 0.8050169142948626
+        },
+        "pearson300": {
+          "n": 866,
+          "mean": 0.7898371318111541,
+          "median": 0.8242476471690509
+        },
+        "mae300_A": {
+          "n": 866,
+          "mean": 0.8701985130409039,
+          "median": 0.6553144543960887
+        }
+      },
+      "paired_tests": {
+        "spearman300": {
+          "n_pairs": 866,
+          "median_paired_diff": -0.0022723270617477365,
+          "mean_paired_diff": -0.00041402243854577007,
+          "wilcoxon_p": 0.9712360629668805
+        },
+        "pearson300": {
+          "n_pairs": 866,
+          "median_paired_diff": 0.023869683974697964,
+          "mean_paired_diff": 0.03944953122884954,
+          "wilcoxon_p": 2.9740212258336067e-08
+        },
+        "mae300_A": {
+          "n_pairs": 866,
+          "median_paired_diff": 0.024419299563321784,
+          "mean_paired_diff": 0.037915060798819435,
+          "wilcoxon_p": 0.007945528331238474
+        }
+      }
+    },
+    "matching_B3_ood_vs_homologous_with_replacement_vs_addendum_diffs": {
+      "matched_ctrl.spearman300.mean": 4.283954604356044e-05,
+      "matched_ctrl.spearman300.median": 1.6914294862502288e-05,
+      "paired_p.spearman300": 0.0,
+      "matched_ctrl.pearson300.mean": 3.7131811154167416e-05,
+      "matched_ctrl.pearson300.median": 4.76471690508129e-05,
+      "paired_p.pearson300": 0.0,
+      "matched_ctrl.mae300_A.mean": 1.4869590960753243e-06,
+      "matched_ctrl.mae300_A.median": 1.445439608871446e-05,
+      "paired_p.mae300_A": 0.0
+    },
+    "matching_B3_ood_vs_homologous_with_replacement_n_unique_controls_matches_addendum": true
+  },
+  "intersections": {
+    "atlas_full_n": 1938,
+    "strict_ood_n": 866,
+    "homologous_to_train_n": 1072,
+    "homologous_to_train_fraction": 0.5531475748194015,
+    "strict_ood_fraction": 0.44685242518059853,
+    "homologous_breakdown": {
+      "remote_fold_seq_lt30_tm_ge05": 561,
+      "homologous_seq_ge30_tm_ge05": 501,
+      "seq_ge30_tm_lt05": 10
+    },
+    "full_set_median_spearman_0.7975_is_on_a_majority_homologous_set": true
+  },
+  "headline": {
+    "full_1938_supplementary_only": {
+      "spearman300": {
+        "n": 1938,
+        "mean": 0.7688730557663913,
+        "median": 0.7974903670742302
+      },
+      "pearson300": {
+        "n": 1938,
+        "mean": 0.8141678144443389,
+        "median": 0.8522955253332758
+      },
+      "mae300_A": {
+        "n": 1938,
+        "mean": 0.8668229662626051,
+        "median": 0.6123239998313386
+      },
+      "why_supplementary": "1,072/1,938 (55.3%) of the set is homologous to train by seq>=30% or TM>=0.5"
+    },
+    "strict_ood_866_headline": {
+      "spearman300": {
+        "n": 866,
+        "mean": 0.7756288171074979,
+        "median": 0.802068870879261
+      },
+      "pearson300": {
+        "n": 866,
+        "mean": 0.8292866630400036,
+        "median": 0.8646367477005477
+      },
+      "mae300_A": {
+        "n": 866,
+        "mean": 0.9081135738397234,
+        "median": 0.6583360063952939
+      }
+    },
+    "strict_ood_standardised_to_full_length_mix_sensitivity": {
+      "spearman300": {
+        "standardised_median": 0.7951549014759052,
+        "standardised_mean": 0.7722660934819277
+      },
+      "pearson300": {
+        "standardised_median": 0.8540546084910839,
+        "standardised_mean": 0.8230080212885534
+      },
+      "mae300_A": {
+        "standardised_median": 0.705379443932432,
+        "standardised_mean": 0.8581978804928067
+      }
+    },
+    "length_matched_control_B1_nonood": {
+      "spearman300": {
+        "n": 866,
+        "mean": 0.7781321797223483,
+        "median": 0.805342606232764
+      },
+      "pearson300": {
+        "n": 866,
+        "mean": 0.8169046368569981,
+        "median": 0.8558828823409914
+      },
+      "mae300_A": {
+        "n": 866,
+        "mean": 0.8204050092027355,
+        "median": 0.6081033986111769
+      },
+      "paired_wilcoxon_p": {
+        "spearman300": 0.6030943244842071,
+        "pearson300": 0.12491386611611813,
+        "mae300_A": 0.00017494945757277409
+      }
+    },
+    "recommendation": "Headline the Strict OOD (n=866) numbers — Spearman median 0.8021 / mean 0.7756, Pearson median 0.8646 / mean 0.8293, MAE mean 0.9081 / median 0.6583 — with the length-matched control (B1 non-OOD Spearman median 0.8053) and the standardised values (Spearman median 0.7952 / mean 0.7723) in the same sentence. The full-set 0.7975 goes to the supplementary with the homology line."
+  }
+}

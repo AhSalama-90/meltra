@@ -1,0 +1,22 @@
+2026-12-10 02:22:17 INFO === FlexPert-3D Q2 B-factor scoring (n=300) ===
+2026-12-10 02:22:17 INFO tarball flexpert3d_q2.tar_0_dbel.gz: 12503946 B, MD5 a997f26b4b51327d6b61b603e2a3319a
+2026-12-10 02:22:18 INFO tarball extracted OK
+2026-12-10 02:22:18 INFO merged predictions: 300 proteins
+2026-12-10 02:22:18 INFO all 300 expected proteins present, 0 extra
+2026-12-10 02:22:18 INFO flex_keys loaded (span positions incl. GAPs, per protein)
+2026-12-10 02:22:20 INFO negatives clipped to 0: 79 values in 57 proteins (Q1: 20 values, 0.04%)
+2026-12-10 02:22:20 INFO alignment: {'ca_keys': 178, 'span': 122} (expected: ca_keys ~178, span ~122, 0 skipped)
+2026-12-10 02:22:20 INFO scored n = 300/300 (skipped: 0)
+2026-12-10 02:22:20 INFO Spearman FlexPert-3D: n=300 mean=0.5223 [0.5031, 0.5409] median=0.5434 [0.5233, 0.5578]
+2026-12-10 02:22:20 INFO Pearson FlexPert-3D: n=300 mean=0.5340 [0.5175, 0.5507] median=0.5594 [0.5362, 0.5740]
+2026-12-10 02:22:20 INFO FlexPert-3D vs Meltra: n=300 median_diff=-0.0528 mean_diff=-0.0500 wins=97/203 wilcoxon_p=9.22e-11
+2026-12-10 02:22:20 INFO FlexPert-3D vs BackFlip-2: n=300 median_diff=-0.0674 mean_diff=-0.0665 wins=83/217 wilcoxon_p=1.09e-17
+2026-12-10 02:22:20 INFO FlexPert-3D vs DynaProt: n=300 median_diff=-0.0846 mean_diff=-0.0838 wins=59/241 wilcoxon_p=8.98e-24
+2026-12-10 02:22:20 INFO FlexPert-3D vs GDV: n=300 median_diff=-0.1243 mean_diff=-0.1309 wins=34/266 wilcoxon_p=8.18e-39
+2026-12-10 02:22:20 INFO FlexPert-3D vs WCN: n=300 median_diff=-0.1144 mean_diff=-0.1260 wins=51/249 wilcoxon_p=6.41e-36
+2026-12-10 02:22:20 INFO FlexPert-3D vs Meltra: n=300 median_diff=-0.0061 mean_diff=-0.0187 wins=144/156 wilcoxon_p=0.0751
+2026-12-10 02:22:20 INFO FlexPert-3D vs BackFlip-2: n=300 median_diff=-0.0019 mean_diff=-0.0085 wins=147/153 wilcoxon_p=0.481
+2026-12-10 02:22:20 INFO FlexPert-3D vs DynaProt: n=300 median_diff=-0.0219 mean_diff=-0.0304 wins=127/173 wilcoxon_p=0.00246
+2026-12-10 02:22:20 INFO FlexPert-3D vs GDV: n=300 median_diff=-0.1131 mean_diff=-0.1159 wins=48/252 wilcoxon_p=3.28e-33
+2026-12-10 02:22:20 INFO FlexPert-3D vs WCN: n=300 median_diff=-0.0918 mean_diff=-0.0990 wins=73/227 wilcoxon_p=7.98e-27
+2026-12-10 02:22:20 INFO wrote flexpert3d_q2_rows.csv + flexpert3d_q2_results.json

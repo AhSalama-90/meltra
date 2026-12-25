@@ -1,0 +1,202 @@
+{
+  "checkpoint": "results/full/loto_379_clean/best_val.pt",
+  "random_weights": false,
+  "test": {
+    "model": {
+      "320": {
+        "spearman": 0.7657,
+        "mae_A": 0.913
+      },
+      "348": {
+        "spearman": 0.7437,
+        "mae_A": 1.1006
+      },
+      "379": {
+        "spearman": 0.6854,
+        "mae_A": 1.4828
+      },
+      "413": {
+        "spearman": 0.6043,
+        "mae_A": 2.1529
+      },
+      "450": {
+        "spearman": 0.4876,
+        "mae_A": 2.781
+      }
+    },
+    "persistence": {
+      "320": {
+        "spearman": 1.0,
+        "mae_A": 0.0
+      },
+      "348": {
+        "spearman": 0.914,
+        "mae_A": 0.689
+      },
+      "379": {
+        "spearman": 0.8484,
+        "mae_A": 1.6723
+      },
+      "413": {
+        "spearman": 0.7182,
+        "mae_A": 3.6478
+      },
+      "450": {
+        "spearman": 0.4979,
+        "mae_A": 7.3911
+      }
+    },
+    "by_regime": {
+      "folded": {
+        "model": {
+          "320": {
+            "spearman": 0.7917,
+            "mae_A": 0.6161
+          },
+          "348": {
+            "spearman": 0.7767,
+            "mae_A": 0.8172
+          },
+          "379": {
+            "spearman": 0.7295,
+            "mae_A": 1.2226
+          },
+          "413": {
+            "spearman": 0.6466,
+            "mae_A": 2.11
+          },
+          "450": {
+            "spearman": 0.4966,
+            "mae_A": 2.9923
+          }
+        },
+        "persistence": {
+          "320": {
+            "spearman": 1.0,
+            "mae_A": 0.0
+          },
+          "348": {
+            "spearman": 0.9388,
+            "mae_A": 0.52
+          },
+          "379": {
+            "spearman": 0.8823,
+            "mae_A": 1.3811
+          },
+          "413": {
+            "spearman": 0.7567,
+            "mae_A": 3.3686
+          },
+          "450": {
+            "spearman": 0.5136,
+            "mae_A": 7.6857
+          }
+        }
+      },
+      "disordered": {
+        "model": {
+          "320": {
+            "spearman": 0.6936,
+            "mae_A": 1.738
+          },
+          "348": {
+            "spearman": 0.652,
+            "mae_A": 1.8878
+          },
+          "379": {
+            "spearman": 0.563,
+            "mae_A": 2.2057
+          },
+          "413": {
+            "spearman": 0.4868,
+            "mae_A": 2.2721
+          },
+          "450": {
+            "spearman": 0.4627,
+            "mae_A": 2.1942
+          }
+        },
+        "persistence": {
+          "320": {
+            "spearman": 1.0,
+            "mae_A": 0.0
+          },
+          "348": {
+            "spearman": 0.8451,
+            "mae_A": 1.1584
+          },
+          "379": {
+            "spearman": 0.7541,
+            "mae_A": 2.4816
+          },
+          "413": {
+            "spearman": 0.611,
+            "mae_A": 4.4234
+          },
+          "450": {
+            "spearman": 0.4543,
+            "mae_A": 6.5726
+          }
+        }
+      }
+    },
+    "tm50_saturation": {
+      "overall": 0.0,
+      "n_residues": 62149,
+      "by_regime": {
+        "folded": 0.0,
+        "disordered": 0.0
+      }
+    },
+    "sigma": {
+      "log_frobenius": 0.6405,
+      "trace_ratio_median": 1.0426,
+      "direction_frobenius": 0.274,
+      "principal_axis_cosine": 0.586,
+      "principal_axis_cosine_per_temp": {
+        "320": 0.6583,
+        "348": 0.6435,
+        "379": 0.58,
+        "413": 0.5509,
+        "450": 0.5117
+      },
+      "predicted_anisotropy_per_temp": {
+        "320": 2.4864,
+        "348": 2.0913,
+        "379": 1.7194,
+        "413": 1.3454,
+        "450": 1.1694
+      },
+      "predicted_anisotropy_mean": 1.7888,
+      "n_domains": 529
+    }
+  },
+  "delta_rmsf": {
+    "348": {
+      "spearman_mean": 0.2782,
+      "mae_A_mean": 0.5474,
+      "frac_positive": 0.8204,
+      "n_domains": 529
+    },
+    "379": {
+      "spearman_mean": 0.3913,
+      "mae_A_mean": 0.9983,
+      "frac_positive": 0.8847,
+      "n_domains": 529
+    },
+    "413": {
+      "spearman_mean": 0.3873,
+      "mae_A_mean": 1.8482,
+      "frac_positive": 0.8752,
+      "n_domains": 529
+    },
+    "450": {
+      "spearman_mean": 0.3681,
+      "mae_A_mean": 2.7061,
+      "frac_positive": 0.8922,
+      "n_domains": 529
+    }
+  },
+  "meltome": null,
+  "elapsed_s": 480.9
+}

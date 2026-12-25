@@ -1,0 +1,107 @@
+{
+ "task": "Door 1 Q2 consolidated per-model results",
+ "date": "2026-12-06",
+ "method": "CPU only, no GPU, no training. Same scripts/labels/ground truth as Meltra. Every number peer-verified by the coordinator from the raw files.",
+ "framing": "Do NOT cite \"0 by construction\" as proof the field fails. Use the two-part framing in door1_q2_report.md.",
+ "table_rule": "State MEAN and MEDIAN, and the REGIME (in-distribution vs zero-shot), for every number.",
+ "model": "AlphaFlow-MD Full (base 202402, precomputed ensembles, 250x82)",
+ "regime": "NOT zero-shot on ATLAS: trained on ATLAS train split (1,266 chains). The 82-set is its held-out test set. Meltra is zero-shot on ATLAS on the same set.",
+ "temperature": "NO temperature input (verified: no T argument in predict.py; trained on ATLAS MD at 300K only).",
+ "q1_clean82_means": {
+  "n": 82,
+  "pearson": {
+   "mean": 0.8381,
+   "ci95": [
+    0.8,
+    0.874
+   ],
+   "median": 0.9027,
+   "vs_meltra": {
+    "paired_median_diff": 0.052,
+    "wins": 53,
+    "wilcoxon_p": 0.0369,
+    "note": "nominal - would not survive Bonferroni over 9 tests"
+   },
+   "vs_backflip2": {
+    "wilcoxon_p": 0.727,
+    "verdict": "tie"
+   },
+   "vs_dynaprot": {
+    "wilcoxon_p": 0.504,
+    "verdict": "tie"
+   }
+  },
+  "spearman": {
+   "mean": 0.8356,
+   "ci95": [
+    0.805,
+    0.864
+   ],
+   "median": 0.8761,
+   "vs_meltra": {
+    "paired_median_diff": 0.0911,
+    "wins": 60,
+    "wilcoxon_p": 2.36e-05
+   },
+   "vs_backflip2": {
+    "wilcoxon_p": 0.906,
+    "verdict": "tie"
+   },
+   "vs_dynaprot": {
+    "wilcoxon_p": 0.102,
+    "verdict": "tie"
+   }
+  },
+  "mae_A": {
+   "mean": 0.8717,
+   "ci95": [
+    0.647,
+    1.138
+   ],
+   "median": 0.5346,
+   "vs_meltra": {
+    "paired_median_diff": -0.2082,
+    "wins": 54,
+    "wilcoxon_p": 0.0307,
+    "note": "nominal; MEAN MAE is WORSE than Meltra (0.8717 vs 0.8422) - report both"
+   },
+   "vs_backflip2": {
+    "wilcoxon_p": 0.0314,
+    "verdict": "BackFlip-2 wins"
+   },
+   "vs_dynaprot": {
+    "wilcoxon_p": 0.571,
+    "verdict": "tie"
+   }
+  },
+  "global_pooled_pearson": {
+   "n_residues": 21904,
+   "pearson": 0.6335,
+   "note": "GLOBAL pooled Pearson across all residues/targets (paper Table 2 context: 0.600 all-atom). NOT a per-target median."
+  },
+  "paper_check_all_atom": {
+   "n_proteins": 6,
+   "median_pearson_per_atom": 0.8452,
+   "paper_value": 0.85,
+   "note": "paper 0.85/0.600 are ALL-ATOM, not CA"
+  },
+  "mae_tail": {
+   "n_proteins_mae_gt_3A": 5,
+   "worst": "7nmq_A 6.52 A (pred mean RMSF 7.52 vs true 1.00 A)"
+  }
+ },
+ "q2": {
+  "coverage": "NO COVERAGE on any Q2 test (B-factor 300, S2 72, Meltome-227, PocketMiner 60, CypA, Gromiha 346 proteins) at PDB+chain AND PDB-only identity. All Q2 entries are no-coverage, not scores. dRMSF / Tm / slope undefined (no temperature input).",
+  "zip_provenance": {
+   "url": "https://huggingface.co/bjing-mit/alphaflow/resolve/main/samples/alphaflow_md_base_202402.zip",
+   "size_bytes": 770473952,
+   "md5": "1281263a9fceb29d077399cb27a4f237",
+   "n_ensembles": 82,
+   "frames_per_protein": 250
+  }
+ },
+ "verdict": "Ties BackFlip-2/DynaProt on ATLAS ranking, beats Meltra on ranking, loses on magnitude (mean MAE). Cannot be scored on any experimental test - the generative representative is unevaluable on the Audit.",
+ "sources": [
+  "alphaflow/alphaflow_q2_results.json"
+ ]
+}

@@ -1,0 +1,386 @@
+{
+  "method": {
+    "checkpoint": "results/full/meltra/best_val.pt",
+    "epoch": 19,
+    "split": "val only (533 clean domains; test and Meltome never touched)",
+    "n_domains": 533,
+    "n_residues": 63244,
+    "true_rmsf": "replica-mean RMSF (evaluation basis, same as scripts/24 evaluate())",
+    "empirical_tm50": "50%-rise temperature of the replica-mean RMSF(T) curve, linearly interpolated between the 5 measured temps; defined only where the residue rises >= 0.5 A",
+    "dynamode_reference": 0.844,
+    "dynamode_caveat": "DynaMode 0.844 is a Pearson r on THEIR split, printed as a reference only -- NOT a same-split comparison and no claim is made from it",
+    "delta_rmsf_note": "persistence Delta-RMSF(T) is 0 by construction (320K used as the prediction for all T)"
+  },
+  "checkpoint_val_metrics": {
+    "model": {
+      "320": {
+        "spearman": 0.7676,
+        "mae_A": 0.8993
+      },
+      "348": {
+        "spearman": 0.745,
+        "mae_A": 1.099
+      },
+      "379": {
+        "spearman": 0.6937,
+        "mae_A": 1.5197
+      },
+      "413": {
+        "spearman": 0.608,
+        "mae_A": 2.1515
+      },
+      "450": {
+        "spearman": 0.4553,
+        "mae_A": 2.8048
+      }
+    },
+    "persistence": {
+      "320": {
+        "spearman": 1.0,
+        "mae_A": 0.0
+      },
+      "348": {
+        "spearman": 0.9136,
+        "mae_A": 0.6912
+      },
+      "379": {
+        "spearman": 0.8439,
+        "mae_A": 1.7977
+      },
+      "413": {
+        "spearman": 0.6978,
+        "mae_A": 4.0006
+      },
+      "450": {
+        "spearman": 0.4676,
+        "mae_A": 7.8754
+      }
+    },
+    "by_regime": {
+      "folded": {
+        "model": {
+          "320": {
+            "spearman": 0.7893,
+            "mae_A": 0.6344
+          },
+          "348": {
+            "spearman": 0.7758,
+            "mae_A": 0.8128
+          },
+          "379": {
+            "spearman": 0.741,
+            "mae_A": 1.2171
+          },
+          "413": {
+            "spearman": 0.6492,
+            "mae_A": 2.0536
+          },
+          "450": {
+            "spearman": 0.4632,
+            "mae_A": 2.9544
+          }
+        },
+        "persistence": {
+          "320": {
+            "spearman": 1.0,
+            "mae_A": 0.0
+          },
+          "348": {
+            "spearman": 0.9331,
+            "mae_A": 0.5219
+          },
+          "379": {
+            "spearman": 0.8736,
+            "mae_A": 1.4739
+          },
+          "413": {
+            "spearman": 0.7349,
+            "mae_A": 3.7275
+          },
+          "450": {
+            "spearman": 0.488,
+            "mae_A": 8.1951
+          }
+        }
+      },
+      "disordered": {
+        "model": {
+          "320": {
+            "spearman": 0.7123,
+            "mae_A": 1.5759
+          },
+          "348": {
+            "spearman": 0.6665,
+            "mae_A": 1.8296
+          },
+          "379": {
+            "spearman": 0.573,
+            "mae_A": 2.2923
+          },
+          "413": {
+            "spearman": 0.5031,
+            "mae_A": 2.4016
+          },
+          "450": {
+            "spearman": 0.4352,
+            "mae_A": 2.4228
+          }
+        },
+        "persistence": {
+          "320": {
+            "spearman": 1.0,
+            "mae_A": 0.0
+          },
+          "348": {
+            "spearman": 0.8637,
+            "mae_A": 1.1233
+          },
+          "379": {
+            "spearman": 0.7679,
+            "mae_A": 2.6246
+          },
+          "413": {
+            "spearman": 0.6031,
+            "mae_A": 4.6981
+          },
+          "450": {
+            "spearman": 0.4155,
+            "mae_A": 7.059
+          }
+        }
+      }
+    },
+    "tm50_saturation": {
+      "overall": 0.0,
+      "n_residues": 63244,
+      "by_regime": {
+        "folded": 0.0,
+        "disordered": 0.0
+      }
+    },
+    "sigma": {
+      "log_frobenius": 0.6286,
+      "trace_ratio_median": 1.0279,
+      "direction_frobenius": 0.2743,
+      "principal_axis_cosine": 0.5872,
+      "principal_axis_cosine_per_temp": {
+        "320": 0.6673,
+        "348": 0.642,
+        "379": 0.5956,
+        "413": 0.5418,
+        "450": 0.5054
+      },
+      "predicted_anisotropy_per_temp": {
+        "320": 2.3779,
+        "348": 1.996,
+        "379": 1.6741,
+        "413": 1.3477,
+        "450": 1.1891
+      },
+      "predicted_anisotropy_mean": 1.7606,
+      "n_domains": 533
+    }
+  },
+  "pearson_global": {
+    "320": {
+      "r": 0.8022,
+      "n_pairs": 63244
+    },
+    "348": {
+      "r": 0.7862,
+      "n_pairs": 63244
+    },
+    "379": {
+      "r": 0.7453,
+      "n_pairs": 63244
+    },
+    "413": {
+      "r": 0.6847,
+      "n_pairs": 63244
+    },
+    "450": {
+      "r": 0.5379,
+      "n_pairs": 63244
+    }
+  },
+  "pearson_per_protein": {
+    "320": {
+      "mean": 0.8099,
+      "median": 0.8436,
+      "n_domains": 533
+    },
+    "348": {
+      "mean": 0.7942,
+      "median": 0.8335,
+      "n_domains": 533
+    },
+    "379": {
+      "mean": 0.7651,
+      "median": 0.8078,
+      "n_domains": 533
+    },
+    "413": {
+      "mean": 0.7165,
+      "median": 0.761,
+      "n_domains": 533
+    },
+    "450": {
+      "mean": 0.6408,
+      "median": 0.6818,
+      "n_domains": 533
+    }
+  },
+  "delta_rmsf_spearman": {
+    "348": {
+      "median": 0.3376,
+      "mean": 0.3016,
+      "n_domains": 533
+    },
+    "379": {
+      "median": 0.4762,
+      "mean": 0.4147,
+      "n_domains": 533
+    },
+    "413": {
+      "median": 0.449,
+      "mean": 0.3923,
+      "n_domains": 533
+    },
+    "450": {
+      "median": 0.3519,
+      "mean": 0.3299,
+      "n_domains": 533
+    }
+  },
+  "tm50_order_spearman": {
+    "median": 0.3677,
+    "mean": 0.3306,
+    "n_domains": 523,
+    "min_domain_rise_A": 1.0,
+    "min_residues_per_domain": 20,
+    "rule": "median over domains with domain-mean RMSF rise >= min_domain_rise and >= 20 residues with a defined empirical Tm50 (rise >= 0.5 A per residue)"
+  },
+  "tm50_w_quantiles": {
+    "tm50_K": {
+      "p5": 406.97,
+      "p25": 427.46,
+      "p50": 443.02,
+      "p75": 453.26,
+      "p95": 461.07
+    },
+    "w_K": {
+      "p5": 23.5,
+      "p25": 25.84,
+      "p50": 28.21,
+      "p75": 33.14,
+      "p95": 69.25
+    },
+    "frac_tm50_lt_305K": 0.0,
+    "frac_tm50_gt_465K": 0.0039,
+    "n_residues": 63244
+  },
+  "spread_calibration": {
+    "320": {
+      "pearson_vs_true_std": 0.5789,
+      "spearman_vs_true_std": 0.5894,
+      "pearson_vs_abs_error": 0.5087,
+      "spearman_vs_abs_error": 0.5188,
+      "n_pairs": 63244
+    },
+    "348": {
+      "pearson_vs_true_std": 0.5107,
+      "spearman_vs_true_std": 0.5646,
+      "pearson_vs_abs_error": 0.4478,
+      "spearman_vs_abs_error": 0.487,
+      "n_pairs": 63244
+    },
+    "379": {
+      "pearson_vs_true_std": 0.406,
+      "spearman_vs_true_std": 0.4717,
+      "pearson_vs_abs_error": 0.3701,
+      "spearman_vs_abs_error": 0.4282,
+      "n_pairs": 63244
+    },
+    "413": {
+      "pearson_vs_true_std": 0.2411,
+      "spearman_vs_true_std": 0.2258,
+      "pearson_vs_abs_error": 0.2472,
+      "spearman_vs_abs_error": 0.2544,
+      "n_pairs": 63244
+    },
+    "450": {
+      "pearson_vs_true_std": 0.2504,
+      "spearman_vs_true_std": 0.2248,
+      "pearson_vs_abs_error": 0.2531,
+      "spearman_vs_abs_error": 0.2403,
+      "n_pairs": 63244
+    }
+  },
+  "sigma_anisotropy": {
+    "320": {
+      "predicted": {
+        "median": 2.38,
+        "p25": 1.684,
+        "p75": 3.47
+      },
+      "label": {
+        "median": 4.754,
+        "p25": 3.097,
+        "p75": 7.626
+      },
+      "n_domains_label": 533
+    },
+    "348": {
+      "predicted": {
+        "median": 2.002,
+        "p25": 1.512,
+        "p75": 2.745
+      },
+      "label": {
+        "median": 4.564,
+        "p25": 3.042,
+        "p75": 7.126
+      },
+      "n_domains_label": 533
+    },
+    "379": {
+      "predicted": {
+        "median": 1.686,
+        "p25": 1.365,
+        "p75": 2.183
+      },
+      "label": {
+        "median": 4.09,
+        "p25": 2.792,
+        "p75": 6.206
+      },
+      "n_domains_label": 533
+    },
+    "413": {
+      "predicted": {
+        "median": 1.364,
+        "p25": 1.234,
+        "p75": 1.608
+      },
+      "label": {
+        "median": 3.272,
+        "p25": 2.262,
+        "p75": 4.894
+      },
+      "n_domains_label": 533
+    },
+    "450": {
+      "predicted": {
+        "median": 1.184,
+        "p25": 1.135,
+        "p75": 1.241
+      },
+      "label": {
+        "median": 2.285,
+        "p25": 1.728,
+        "p75": 3.278
+      },
+      "n_domains_label": 533
+    }
+  }
+}

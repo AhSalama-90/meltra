@@ -1,0 +1,183 @@
+{
+ "task": "Meltome-227: BackFlip-2 / DynaProt mean RMSF(300K) vs Tm",
+ "n_domains": 227,
+ "n_val": 123,
+ "n_test": 104,
+ "domains_source": "results/full/meltome_stratification/per_domain_features.csv (same 227 unseen val+test mdCATH domains as the Meltome null)",
+ "tm_source": "data/meltome/mdcath_meltome_map.json via per_domain_features.csv (tm_C, degC)",
+ "models": {
+  "backflip2": "public checkpoint backflip-2.1 (ATLAS), CPU, rmsf = sqrt(trace Sigma) in Angstrom; chain-'A'-stamped PDB copies in pdb_chainA/ (mdCATH chain ids outside A-Z break chain_int_mapping)",
+  "dynaprot": "public checkpoint mihirbafna/dynaprot (AlphaFlow-split, joint=None, RMSF only), CPU, raw extracted PDBs, chain_id=None"
+ },
+ "method": "script91 test_pair exactly: scipy Spearman/Pearson two-sided p; bootstrap 95% CI for Spearman, 2,000 resamples, seed 42; signal rule = p < Bonferroni AND |rho| >= 0.30 AND CI excludes 0",
+ "tests": {
+  "bf2_mean": {
+   "test": "BackFlip-2 mean RMSF(300K) vs Tm",
+   "n": 227,
+   "spearman": -0.00164711392145343,
+   "spearman_p": 0.9803107750298823,
+   "spearman_ci95": [
+    -0.13693472345277802,
+    0.1343124142321149
+   ],
+   "n_boot": 2000,
+   "pearson": 0.03121125902882162,
+   "pearson_p": 0.6399540970931905,
+   "bonferroni_threshold_27": 0.001851851851851852,
+   "bonferroni_threshold_31": 0.0016129032258064516,
+   "passes_bonferroni_27": false,
+   "passes_bonferroni_31": false,
+   "signal_27": false
+  },
+  "bf2_med": {
+   "test": "BackFlip-2 median RMSF(300K) vs Tm",
+   "n": 227,
+   "spearman": -0.005319906097599976,
+   "spearman_p": 0.936467476352402,
+   "spearman_ci95": [
+    -0.1384329003778452,
+    0.13119944845005663
+   ],
+   "n_boot": 2000,
+   "pearson": 0.04227967568587455,
+   "pearson_p": 0.5262280951227576,
+   "bonferroni_threshold_27": 0.001851851851851852,
+   "bonferroni_threshold_31": 0.0016129032258064516,
+   "passes_bonferroni_27": false,
+   "passes_bonferroni_31": false,
+   "signal_27": false
+  },
+  "dp_mean": {
+   "test": "DynaProt mean RMSF(300K) vs Tm",
+   "n": 227,
+   "spearman": 0.06691868381723098,
+   "spearman_p": 0.31547925257207987,
+   "spearman_ci95": [
+    -0.06601295293926059,
+    0.1963944846267938
+   ],
+   "n_boot": 2000,
+   "pearson": 0.10077717425190218,
+   "pearson_p": 0.130067578123868,
+   "bonferroni_threshold_27": 0.001851851851851852,
+   "bonferroni_threshold_31": 0.0016129032258064516,
+   "passes_bonferroni_27": false,
+   "passes_bonferroni_31": false,
+   "signal_27": false
+  },
+  "dp_med": {
+   "test": "DynaProt median RMSF(300K) vs Tm",
+   "n": 227,
+   "spearman": 0.07469464144267868,
+   "spearman_p": 0.26239779480421993,
+   "spearman_ci95": [
+    -0.0551412049980417,
+    0.20130792056753868
+   ],
+   "n_boot": 2000,
+   "pearson": 0.10760600228444103,
+   "pearson_p": 0.10587912867527006,
+   "bonferroni_threshold_27": 0.001851851851851852,
+   "bonferroni_threshold_31": 0.0016129032258064516,
+   "passes_bonferroni_27": false,
+   "passes_bonferroni_31": false,
+   "signal_27": false
+  },
+  "meltra_rmsf_mean_320": {
+   "test": "Meltra mean RMSF(320K) vs Tm [ref]",
+   "n": 227,
+   "spearman": 0.003098277198872226,
+   "spearman_p": 0.9629733756532249,
+   "spearman_ci95": [
+    -0.12662191982001747,
+    0.14306639567764556
+   ],
+   "n_boot": 2000,
+   "pearson": 0.09448770482824129,
+   "pearson_p": 0.15592288863850515,
+   "bonferroni_threshold_27": 0.001851851851851852,
+   "bonferroni_threshold_31": 0.0016129032258064516,
+   "passes_bonferroni_27": false,
+   "passes_bonferroni_31": false,
+   "signal_27": false
+  },
+  "meltra_rmsf_med_320": {
+   "test": "Meltra median RMSF(320K) vs Tm [ref]",
+   "n": 227,
+   "spearman": 0.019815124158151527,
+   "spearman_p": 0.7665230399717811,
+   "spearman_ci95": [
+    -0.10965701640556932,
+    0.16075885124004152
+   ],
+   "n_boot": 2000,
+   "pearson": 0.11644394631591712,
+   "pearson_p": 0.08000107231189528,
+   "bonferroni_threshold_27": 0.001851851851851852,
+   "bonferroni_threshold_31": 0.0016129032258064516,
+   "passes_bonferroni_27": false,
+   "passes_bonferroni_31": false,
+   "signal_27": false
+  },
+  "meltra_tmid_pred": {
+   "test": "Meltra Tmid_pred vs Tm [ref, shipped headline]",
+   "n": 227,
+   "spearman": -0.008663378081416064,
+   "spearman_p": 0.8967177013235299,
+   "spearman_ci95": [
+    -0.14653227780337558,
+    0.12654092704609501
+   ],
+   "n_boot": 2000,
+   "pearson": -0.08786518295873288,
+   "pearson_p": 0.18714680103694037,
+   "bonferroni_threshold_27": 0.001851851851851852,
+   "bonferroni_threshold_31": 0.0016129032258064516,
+   "passes_bonferroni_27": false,
+   "passes_bonferroni_31": false,
+   "signal_27": false
+  }
+ },
+ "descriptive": {
+  "bf2_mean": {
+   "mean": 1.6741721824335958,
+   "median": 1.2070327162742616,
+   "min": 0.5811810791492462,
+   "max": 7.58428516652849,
+   "q25": 0.9517699991386035,
+   "q75": 1.9018251773421513
+  },
+  "bf2_med": {
+   "mean": 1.371259008735287,
+   "median": 0.964354932308197,
+   "min": 0.531606137752533,
+   "max": 7.6575610637664795,
+   "q25": 0.7499724477529526,
+   "q75": 1.4024356007575989
+  },
+  "dp_mean": {
+   "mean": 2.0058943636578777,
+   "median": 1.4541806965417188,
+   "min": 0.7034276061472992,
+   "max": 10.848420305437578,
+   "q25": 1.1733508345918533,
+   "q75": 2.19478278182745
+  },
+  "dp_med": {
+   "mean": 1.7000992388570366,
+   "median": 1.2406703102787262,
+   "min": 0.6303870341699193,
+   "max": 10.463902901772594,
+   "q25": 1.000752837200003,
+   "q75": 1.7492394211171796
+  },
+  "tm_C": {
+   "mean": 51.73804348745315,
+   "median": 50.1737924876129,
+   "min": 40.7708750953748,
+   "max": 75.9680404259795
+  }
+ },
+ "verdict": "null",
+ "n_signals_bf2_dp": 0
+}

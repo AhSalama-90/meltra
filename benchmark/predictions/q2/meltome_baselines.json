@@ -1,0 +1,136 @@
+{
+  "method": {
+    "split": "build_splits reproduced from src/idea3/data.py (superfamily-grouped greedy fill, seed 42, 0.8/0.1/0.1) over all 5,398 domains from data/mdcath/tarball_npz_domains.txt",
+    "stratification": "seen = domain assigned to train split; unseen = assigned to val or test split (exact, since splits are superfamily-grouped)",
+    "sequences": "BackFlip-processed mdCATH tarball `sequence` field (same mdCATH sequences); verified exact against extracted RMSF npz `seq` where available",
+    "charged": "D,E,K,R,H / resolved residues (X excluded)",
+    "hydrophobic": "A,V,I,L,M,F,W,Y / resolved residues (X excluded)",
+    "wcn": "mean per-residue sum of 1/r^2 over CA neighbours with r < 12 A, from the extracted PDB (protein chain only, CA preferred over CAY)",
+    "spearman": "scipy.stats.spearmanr, two-sided p",
+    "wcn_caveat": "WCN only on the extracted subset of mapped domains (alphabetical prefix of the extraction order, NOT a random sample); sequence-feature Spearman on the same subset is reported alongside for comparability"
+  },
+  "split": {
+    "counts": {
+      "train": 4319,
+      "val": 540,
+      "test": 539
+    },
+    "superfamilies_spanning_splits": 0,
+    "unresolved_domains_singletons": 59,
+    "mapped_per_split": {
+      "train": 1058,
+      "val": 123,
+      "test": 106
+    }
+  },
+  "strata_tm_C": {
+    "seen_train": {
+      "n": 1058,
+      "median_C": 51.177093710126,
+      "mean_C": 52.082019930760616,
+      "q25_C": 47.734382877620476,
+      "q75_C": 55.5700716102896,
+      "min_C": 35.6165906544256,
+      "max_C": 97.8784915609992
+    },
+    "unseen_val_test": {
+      "n": 229,
+      "median_C": 50.1737924876129,
+      "mean_C": 51.82272985452907,
+      "q25_C": 47.7638776352092,
+      "q75_C": 55.2296031002202,
+      "min_C": 40.7708750953748,
+      "max_C": 77.0523324317614
+    },
+    "all": {
+      "n": 1287,
+      "median_C": 51.0455827371605,
+      "mean_C": 52.03588362349021,
+      "q25_C": 47.73891468762125,
+      "q75_C": 55.548680074204455,
+      "min_C": 35.6165906544256,
+      "max_C": 97.8784915609992
+    }
+  },
+  "baselines_all_1287": {
+    "length": {
+      "rho": 0.015181425536285247,
+      "p_value": 0.5863503094681755,
+      "n": 1287
+    },
+    "frac_charged": {
+      "rho": -0.17268953473068058,
+      "p_value": 4.4865358301883765e-10,
+      "n": 1287
+    },
+    "frac_hydrophobic": {
+      "rho": -0.038367410318276604,
+      "p_value": 0.16894813092499816,
+      "n": 1287
+    }
+  },
+  "baselines_per_stratum": {
+    "length__seen_train": {
+      "rho": 0.041016746811512655,
+      "p_value": 0.18248848376609453,
+      "n": 1058
+    },
+    "length__unseen_val_test": {
+      "rho": -0.13692283250520354,
+      "p_value": 0.03841106171946042,
+      "n": 229
+    },
+    "frac_charged__seen_train": {
+      "rho": -0.1700775083723972,
+      "p_value": 2.604188072750984e-08,
+      "n": 1058
+    },
+    "frac_charged__unseen_val_test": {
+      "rho": -0.18571987816964594,
+      "p_value": 0.004807694003480782,
+      "n": 229
+    },
+    "frac_hydrophobic__seen_train": {
+      "rho": -0.02704245998830182,
+      "p_value": 0.3795484398754433,
+      "n": 1058
+    },
+    "frac_hydrophobic__unseen_val_test": {
+      "rho": -0.08601991511834428,
+      "p_value": 0.19463135848215202,
+      "n": 229
+    }
+  },
+  "wcn_subset": {
+    "n": 497,
+    "n_mapped_total": 1287,
+    "spearman": {
+      "rho": 0.09121857681627846,
+      "p_value": 0.04208284734864908,
+      "n": 497
+    },
+    "sequence_features_same_subset": {
+      "length": {
+        "rho": 0.06640089691185003,
+        "p_value": 0.1393509032440924,
+        "n": 497
+      },
+      "frac_charged": {
+        "rho": -0.13955472244426628,
+        "p_value": 0.0018171082187352164,
+        "n": 497
+      },
+      "frac_hydrophobic": {
+        "rho": 0.02844429454042798,
+        "p_value": 0.5269595612496072,
+        "n": 497
+      }
+    },
+    "failures": []
+  },
+  "sequence_verification": {
+    "n_exact_match_vs_extracted_npz": 497,
+    "mismatched": []
+  },
+  "sequence_failures": []
+}

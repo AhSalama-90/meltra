@@ -1,0 +1,5 @@
+# meltra-bench requirements (CPU-only, no GPU, no training)
+# Pinned to the versions used for verification (2026-12-08).
+numpy>=1.26,<3
+scipy>=1.11
+scikit-learn>=1.3

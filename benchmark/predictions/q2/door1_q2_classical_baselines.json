@@ -1,0 +1,73 @@
+{
+ "task": "Door 1 Q2 consolidated per-model results",
+ "date": "2026-12-06",
+ "method": "CPU only, no GPU, no training. Same scripts/labels/ground truth as Meltra. Every number peer-verified by the coordinator from the raw files.",
+ "framing": "Do NOT cite \"0 by construction\" as proof the field fails. Use the two-part framing in door1_q2_report.md.",
+ "table_rule": "State MEAN and MEDIAN, and the REGIME (in-distribution vs zero-shot), for every number.",
+ "model": "Classical baselines (GDV + WCN) - reference, not Door 1 models",
+ "gdv": {
+  "bfactors_n300": {
+   "spearman_mean": 0.6532,
+   "spearman_median": 0.6796,
+   "pearson_mean": 0.6499,
+   "pearson_median": 0.675,
+   "vs_meltra_spearman": {
+    "median_diff": 0.073,
+    "wins": 235,
+    "n": 300,
+    "wilcoxon_p": 1e-26
+   },
+   "vs_wcn_spearman": {
+    "median_diff": 0.004,
+    "wins": 161,
+    "wilcoxon_p": 0.112,
+    "verdict": "tie on Spearman; GDV wins on Pearson (+0.022, p=1.4e-06)"
+   },
+   "note": "GDV was NOT run on other Q2 tests. Earlier ATLAS result: beats Meltra on Spearman at 300K on every split, including the honest 886."
+  }
+ },
+ "wcn": {
+  "bfactors_n300": {
+   "spearman_mean": 0.6483,
+   "spearman_median": 0.6745,
+   "pearson_mean": 0.633,
+   "pearson_median": 0.651,
+   "vs_meltra_spearman": {
+    "median_diff": 0.068,
+    "wins": 223,
+    "n": 300,
+    "wilcoxon_p": 7.7e-23
+   }
+  },
+  "nmr_s2_n72": {
+   "spearman_mean": 0.3408,
+   "median": 0.3718,
+   "note": "headline = Spearman(WCN, S2) directly"
+  },
+  "pocketminer": {
+   "auroc_pooled": 0.721,
+   "ci_cluster": [
+    0.685,
+    0.758
+   ],
+   "auroc_test": 0.7435,
+   "top_decile_or_pooled": 2.66,
+   "top_decile_or_test": 3.04,
+   "per_pocket_median_pct": 0.758,
+   "pockets_median_pct_gt_0.5": "44/45",
+   "note": "Computed fresh for Q2; script 88 never had WCN. Correction: use JSON ORs 2.66/3.04, NOT the worker report text 3.22."
+  },
+  "cypa": {
+   "mean_spearman_negwcn": 0.688,
+   "note": "above both ML models at every temp (100-310K)"
+  }
+ },
+ "verdict": "WCN wins or ties on every experimental observable it can be computed on. GDV ties WCN on B-factors and wins on Pearson. The cheap classical baselines are the strongest predictors on the experimental tests - the central Q2 finding.",
+ "sources": [
+  "q2/bfactor300/bfactor300_q2_results.json",
+  "q2/s2/s2_q2_results.json",
+  "q2/pocketminer/pocketminer_q2_results.json",
+  "q2/pocketminer/wcn_pocketminer.json",
+  "q2/cypa/cypa_q2_results.json"
+ ]
+}

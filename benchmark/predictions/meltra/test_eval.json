@@ -1,0 +1,224 @@
+{
+  "checkpoint": "results/full/meltra/best_val.pt",
+  "random_weights": false,
+  "test": {
+    "model": {
+      "320": {
+        "spearman": 0.7704,
+        "mae_A": 0.9166
+      },
+      "348": {
+        "spearman": 0.7487,
+        "mae_A": 1.1046
+      },
+      "379": {
+        "spearman": 0.6925,
+        "mae_A": 1.4798
+      },
+      "413": {
+        "spearman": 0.606,
+        "mae_A": 2.1563
+      },
+      "450": {
+        "spearman": 0.4537,
+        "mae_A": 2.8375
+      }
+    },
+    "persistence": {
+      "320": {
+        "spearman": 1.0,
+        "mae_A": 0.0
+      },
+      "348": {
+        "spearman": 0.914,
+        "mae_A": 0.689
+      },
+      "379": {
+        "spearman": 0.8484,
+        "mae_A": 1.6723
+      },
+      "413": {
+        "spearman": 0.7182,
+        "mae_A": 3.6478
+      },
+      "450": {
+        "spearman": 0.4979,
+        "mae_A": 7.3911
+      }
+    },
+    "by_regime": {
+      "folded": {
+        "model": {
+          "320": {
+            "spearman": 0.7958,
+            "mae_A": 0.6085
+          },
+          "348": {
+            "spearman": 0.7815,
+            "mae_A": 0.8143
+          },
+          "379": {
+            "spearman": 0.7372,
+            "mae_A": 1.2157
+          },
+          "413": {
+            "spearman": 0.6489,
+            "mae_A": 2.1141
+          },
+          "450": {
+            "spearman": 0.4595,
+            "mae_A": 3.051
+          }
+        },
+        "persistence": {
+          "320": {
+            "spearman": 1.0,
+            "mae_A": 0.0
+          },
+          "348": {
+            "spearman": 0.9388,
+            "mae_A": 0.52
+          },
+          "379": {
+            "spearman": 0.8823,
+            "mae_A": 1.3811
+          },
+          "413": {
+            "spearman": 0.7567,
+            "mae_A": 3.3686
+          },
+          "450": {
+            "spearman": 0.5136,
+            "mae_A": 7.6857
+          }
+        }
+      },
+      "disordered": {
+        "model": {
+          "320": {
+            "spearman": 0.6996,
+            "mae_A": 1.7727
+          },
+          "348": {
+            "spearman": 0.6573,
+            "mae_A": 1.9113
+          },
+          "379": {
+            "spearman": 0.5682,
+            "mae_A": 2.2134
+          },
+          "413": {
+            "spearman": 0.4866,
+            "mae_A": 2.2737
+          },
+          "450": {
+            "spearman": 0.4374,
+            "mae_A": 2.2445
+          }
+        },
+        "persistence": {
+          "320": {
+            "spearman": 1.0,
+            "mae_A": 0.0
+          },
+          "348": {
+            "spearman": 0.8451,
+            "mae_A": 1.1584
+          },
+          "379": {
+            "spearman": 0.7541,
+            "mae_A": 2.4816
+          },
+          "413": {
+            "spearman": 0.611,
+            "mae_A": 4.4234
+          },
+          "450": {
+            "spearman": 0.4543,
+            "mae_A": 6.5726
+          }
+        }
+      }
+    },
+    "tm50_saturation": {
+      "overall": 0.0,
+      "n_residues": 62149,
+      "by_regime": {
+        "folded": 0.0,
+        "disordered": 0.0
+      }
+    },
+    "sigma": {
+      "log_frobenius": 0.6355,
+      "trace_ratio_median": 1.0245,
+      "direction_frobenius": 0.2736,
+      "principal_axis_cosine": 0.5891,
+      "principal_axis_cosine_per_temp": {
+        "320": 0.6633,
+        "348": 0.6446,
+        "379": 0.6064,
+        "413": 0.5468,
+        "450": 0.5027
+      },
+      "predicted_anisotropy_per_temp": {
+        "320": 2.4781,
+        "348": 2.0762,
+        "379": 1.748,
+        "413": 1.3842,
+        "450": 1.1945
+      },
+      "predicted_anisotropy_mean": 1.797,
+      "n_domains": 529
+    }
+  },
+  "delta_rmsf": {
+    "348": {
+      "spearman_mean": 0.2858,
+      "mae_A_mean": 0.5458,
+      "frac_positive": 0.8412,
+      "n_domains": 529
+    },
+    "379": {
+      "spearman_mean": 0.4013,
+      "mae_A_mean": 0.9976,
+      "frac_positive": 0.8885,
+      "n_domains": 529
+    },
+    "413": {
+      "spearman_mean": 0.385,
+      "mae_A_mean": 1.8656,
+      "frac_positive": 0.8677,
+      "n_domains": 529
+    },
+    "450": {
+      "spearman_mean": 0.3234,
+      "mae_A_mean": 2.7652,
+      "frac_positive": 0.8582,
+      "n_domains": 529
+    }
+  },
+  "meltome": {
+    "n_unseen": 227,
+    "n_defined": 227,
+    "n_undefined_flat": 0,
+    "n_boundary_clipped": 0,
+    "coverage": 1.0,
+    "primary_50pct_rise": {
+      "spearman": -0.008,
+      "pearson": -0.0842,
+      "ci95_spearman": [
+        -0.14501712880458142,
+        0.12709545000967054
+      ]
+    },
+    "sensitivity_weighted_median": {
+      "spearman": 0.0023,
+      "pearson": -0.0335,
+      "ci95_spearman": [
+        -0.13059325769364794,
+        0.13042380269512366
+      ]
+    }
+  },
+  "elapsed_s": 44.5
+}

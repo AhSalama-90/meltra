@@ -1,0 +1,215 @@
+{
+  "model": "FlexPert-3D (Kouba et al., ICLR 2025, 3D, 300K, no T input)",
+  "test": "Door 1 Q2 B-factors, n=300 proteins (8ak3_A + 5r63_A renumbered 1..N in bundle_300: original FlexPert span > 1023), CA B-factors -> rmsf sqrt(3B/(8pi^2)) A, blank-icode residues only",
+  "n_scored": 300,
+  "n_skipped": 0,
+  "skipped": [],
+  "n_neg_values_clipped_to_0": 79,
+  "n_proteins_with_negatives": 57,
+  "alignment_counts": {
+    "ca_keys": 178,
+    "span": 122
+  },
+  "units": "FlexPert outputs nm, clipped to 0, x10 to Angstrom at scoring time only",
+  "aggregates": {
+    "spearman_flexpert3d": {
+      "n": 300,
+      "mean": 0.5222953621026244,
+      "median": 0.5433507171528478,
+      "q1": 0.43702946333515186,
+      "q3": 0.642850104343472,
+      "ci95_mean": [
+        0.5030881355209426,
+        0.5409241326336934
+      ],
+      "ci95_median": [
+        0.5233341124783355,
+        0.5578295156329183
+      ]
+    },
+    "pearson_flexpert3d": {
+      "n": 300,
+      "mean": 0.5340095696324192,
+      "median": 0.5594426422263722,
+      "q1": 0.4503551396032089,
+      "q3": 0.6278015194952726,
+      "ci95_mean": [
+        0.5174864119695601,
+        0.5506658102774129
+      ],
+      "ci95_median": [
+        0.5361989838325509,
+        0.5740270552664439
+      ]
+    }
+  },
+  "paired_tests": {
+    "spearman_flexpert3d_vs_meltra": {
+      "n": 300,
+      "median_diff": -0.05277333305929088,
+      "mean_diff": -0.04998547061063214,
+      "a_wins": 97,
+      "b_wins": 203,
+      "wilcoxon_statistic": 12832.0,
+      "wilcoxon_p": 9.22482676571361e-11
+    },
+    "spearman_flexpert3d_vs_backflip2": {
+      "n": 300,
+      "median_diff": -0.06738910066701181,
+      "mean_diff": -0.06647003370294843,
+      "a_wins": 83,
+      "b_wins": 217,
+      "wilcoxon_statistic": 9697.0,
+      "wilcoxon_p": 1.0908740990907088e-17
+    },
+    "spearman_flexpert3d_vs_dynaprot": {
+      "n": 300,
+      "median_diff": -0.08462378042969781,
+      "mean_diff": -0.08383188911592548,
+      "a_wins": 59,
+      "b_wins": 241,
+      "wilcoxon_statistic": 7459.0,
+      "wilcoxon_p": 8.983326657002247e-24
+    },
+    "spearman_flexpert3d_vs_gdv": {
+      "n": 300,
+      "median_diff": -0.12430055373501553,
+      "mean_diff": -0.13092363572225935,
+      "a_wins": 34,
+      "b_wins": 266,
+      "wilcoxon_statistic": 2980.0,
+      "wilcoxon_p": 8.178789246474654e-39
+    },
+    "spearman_flexpert3d_vs_wcn": {
+      "n": 300,
+      "median_diff": -0.11436146529474878,
+      "mean_diff": -0.12600652688096867,
+      "a_wins": 51,
+      "b_wins": 249,
+      "wilcoxon_statistic": 3760.0,
+      "wilcoxon_p": 6.414100319076025e-36
+    },
+    "pearson_flexpert3d_vs_meltra": {
+      "n": 300,
+      "median_diff": -0.006091852721162916,
+      "mean_diff": -0.018692508005980147,
+      "a_wins": 144,
+      "b_wins": 156,
+      "wilcoxon_statistic": 19899.0,
+      "wilcoxon_p": 0.07514935069590659
+    },
+    "pearson_flexpert3d_vs_backflip2": {
+      "n": 300,
+      "median_diff": -0.001946604820045883,
+      "mean_diff": -0.008548626726383948,
+      "a_wins": 147,
+      "b_wins": 153,
+      "wilcoxon_statistic": 21516.0,
+      "wilcoxon_p": 0.48128354578826926
+    },
+    "pearson_flexpert3d_vs_dynaprot": {
+      "n": 300,
+      "median_diff": -0.021897878933794745,
+      "mean_diff": -0.030414374568171094,
+      "a_wins": 127,
+      "b_wins": 173,
+      "wilcoxon_statistic": 18021.0,
+      "wilcoxon_p": 0.002458280427170967
+    },
+    "pearson_flexpert3d_vs_gdv": {
+      "n": 300,
+      "median_diff": -0.11305138763203648,
+      "mean_diff": -0.11593822066568853,
+      "a_wins": 48,
+      "b_wins": 252,
+      "wilcoxon_statistic": 4520.0,
+      "wilcoxon_p": 3.278424298918578e-33
+    },
+    "pearson_flexpert3d_vs_wcn": {
+      "n": 300,
+      "median_diff": -0.09176356092093535,
+      "mean_diff": -0.09901638699967555,
+      "a_wins": 73,
+      "b_wins": 227,
+      "wilcoxon_statistic": 6451.0,
+      "wilcoxon_p": 7.978976861664251e-27
+    }
+  },
+  "reference": {
+    "meltra_spearman": {
+      "n": 300,
+      "mean": 0.5722808327132565,
+      "median": 0.6115161505627082,
+      "q1": 0.48905178062961396,
+      "q3": 0.6824338834806579,
+      "ci95_mean": [
+        0.5534179160004551,
+        0.5906628908354723
+      ],
+      "ci95_median": [
+        0.5843977609937865,
+        0.6250000601450292
+      ]
+    },
+    "backflip2_spearman": {
+      "n": 300,
+      "mean": 0.5887653958055727,
+      "median": 0.6206077144238009,
+      "q1": 0.49732362000391384,
+      "q3": 0.7184376429322168,
+      "ci95_mean": [
+        0.568774427155315,
+        0.6080279876956434
+      ],
+      "ci95_median": [
+        0.6008782084885813,
+        0.6476131083239289
+      ]
+    },
+    "dynaprot_spearman": {
+      "n": 300,
+      "mean": 0.6061272512185498,
+      "median": 0.648784675052317,
+      "q1": 0.5055513475202056,
+      "q3": 0.7263319509528843,
+      "ci95_mean": [
+        0.5855568856203263,
+        0.626078997204165
+      ],
+      "ci95_median": [
+        0.6245581312800998,
+        0.6688048785541874
+      ]
+    },
+    "gdv_spearman": {
+      "n": 300,
+      "mean": 0.6532189978248837,
+      "median": 0.6796341783849608,
+      "q1": 0.5749004533016148,
+      "q3": 0.763136114543058,
+      "ci95_mean": [
+        0.6357682229817812,
+        0.6700021683744304
+      ],
+      "ci95_median": [
+        0.6613832691841143,
+        0.7019616075529849
+      ]
+    },
+    "wcn_spearman": {
+      "n": 300,
+      "mean": 0.648301888983593,
+      "median": 0.6744547081858896,
+      "q1": 0.5757361071335505,
+      "q3": 0.7508337780931228,
+      "ci95_mean": [
+        0.6314723583042049,
+        0.664427684219935
+      ],
+      "ci95_median": [
+        0.6559155043390491,
+        0.6912136602086655
+      ]
+    }
+  }
+}

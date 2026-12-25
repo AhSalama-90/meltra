@@ -1,0 +1,221 @@
+{
+ "task": "Door 1 Q2 consolidated per-model results",
+ "date": "2026-12-06",
+ "method": "CPU only, no GPU, no training. Same scripts/labels/ground truth as Meltra. Every number peer-verified by the coordinator from the raw files.",
+ "framing": "Do NOT cite \"0 by construction\" as proof the field fails. Use the two-part framing in door1_q2_report.md.",
+ "table_rule": "State MEAN and MEDIAN, and the REGIME (in-distribution vs zero-shot), for every number.",
+ "model": "DynaProt",
+ "regime": "ATLAS-trained (in-distribution on ATLAS sets); zero-shot on mdCATH test-529, Meltome-227, Gromiha, PocketMiner",
+ "q1_clean82_means": {
+  "n": 82,
+  "pearson": {
+   "mean": 0.8493,
+   "median": 0.8698,
+   "meltra_mean": 0.8122,
+   "wilcoxon_p": 0.00219
+  },
+  "spearman": {
+   "mean": 0.822,
+   "median": 0.846,
+   "meltra_mean": 0.7441,
+   "wilcoxon_p": 3.53e-08
+  },
+  "mae_A": {
+   "mean": 0.6139,
+   "median": 0.3996,
+   "meltra_mean": 0.8422,
+   "wilcoxon_p": 1.28e-07
+  }
+ },
+ "q2": {
+  "bfactors_n300": {
+   "spearman_mean": 0.6061,
+   "spearman_median": 0.6488,
+   "pearson_mean": 0.5644,
+   "pearson_median": 0.5898,
+   "vs_meltra_spearman": {
+    "median_diff": 0.024,
+    "wins": 188,
+    "n": 300,
+    "wilcoxon_p": 2.1e-07,
+    "verdict": "beats Meltra"
+   },
+   "vs_wcn_spearman": {
+    "median_diff": -0.036,
+    "wins": 108,
+    "n": 300,
+    "wilcoxon_p": 1.6e-08,
+    "verdict": "loses to WCN"
+   },
+   "meltra_ref": {
+    "spearman_mean": 0.5723,
+    "spearman_median": 0.6115
+   },
+   "wcn_ref": {
+    "spearman_mean": 0.6483,
+    "spearman_median": 0.6745
+   }
+  },
+  "nmr_s2_n72": {
+   "spearman_negRMSF_mean": 0.3166,
+   "ci95": [
+    0.263,
+    0.37
+   ],
+   "median": 0.3223,
+   "vs_meltra": {
+    "mean_diff": 0.033,
+    "wins": 42,
+    "n": 72,
+    "wilcoxon_p": 0.0158,
+    "verdict": "beats Meltra"
+   },
+   "vs_wcn": {
+    "wilcoxon_p": 0.0464,
+    "verdict": "nominal only vs WCN (Bonferroni bar 0.0125)"
+   },
+   "meltra_ref": 0.2836,
+   "wcn_ref": 0.3408
+  },
+  "meltome_n227": {
+   "verdict": "NOT APPLICABLE - no temperature input, no Tm output; record as n/a, not 0",
+   "exploratory_static_meanRMSF_vs_Tm": {
+    "spearman": 0.064,
+    "ci95": [
+     -0.069,
+     0.195
+    ],
+    "p": 0.339,
+    "note": "exploratory secondary, NOT the Meltome test"
+   },
+   "meltra_ref_null": {
+    "spearman": -0.0087,
+    "p": 0.897,
+    "n": 227
+   }
+  },
+  "pocketminer": {
+   "n_proteins": 60,
+   "n_pos": 999,
+   "n_neg": 1547,
+   "rmsf_pct_pooled_auroc": 0.4496,
+   "ci_cluster": [
+    0.405,
+    0.489
+   ],
+   "rmsf_pct_test_auroc": 0.422,
+   "neg_rmsf_pct_pooled_auroc": 0.5491,
+   "neg_rmsf_pct_test_auroc": 0.5773,
+   "meltra_dRMSF_ref": {
+    "pooled": 0.4082,
+    "test": 0.4117
+   },
+   "wcn_ref": {
+    "pooled": 0.721,
+    "test": 0.7435
+   },
+   "verdict": "anti-enriches like Meltra dRMSF; WCN wins"
+  },
+  "cypa_n162_9temps": {
+   "mean_spearman": 0.364,
+   "per_temp": [
+    0.401,
+    0.364,
+    0.358,
+    0.261,
+    0.291,
+    0.412,
+    0.376,
+    0.408,
+    0.405
+   ],
+   "vs_meltra": {
+    "mean_diff": -0.0959,
+    "wins_temps": 0,
+    "n_temps": 9,
+    "wilcoxon_p": 0.0039,
+    "verdict": "clearly worse than Meltra"
+   },
+   "meltra_ref_mean": 0.46,
+   "negwcn_ref_mean": 0.688,
+   "slope_test_h_delta_ranking": "INAPPLICABLE (no T axis, no dRMSF)"
+  },
+  "gromiha_n173": {
+   "fraction_thermo_stiffer": 0.613,
+   "n_stiffer": 106,
+   "bootstrap_ci95": [
+    0.543,
+    0.682
+   ],
+   "wilcoxon_p": 0.00047,
+   "mean_d_A": -0.083,
+   "vs_meltra_320K": {
+    "diff": 0.087,
+    "ci95": [
+     0.0,
+     0.179
+    ],
+    "verdict": "borderline - CI lower bound exactly 0.0"
+   },
+   "meltra_ref_fraction": 0.526,
+   "verdict": "THE ONE PARTIAL EXCEPTION IN Q2: beats chance where Meltra does not, but does not clearly beat Meltra"
+  },
+  "fang_n407": {
+   "agreement_fraction": 0.5823,
+   "n_agree": 237,
+   "wilson_ci95": [
+    0.534,
+    0.629
+   ],
+   "wilcoxon_p": 0.00033,
+   "spearman_rho": -0.204,
+   "n_scored_pairs": 408,
+   "n_proteins_scored": 589,
+   "n_proteins_missing": 0,
+   "meltra_320K_ref_fraction": 0.5995,
+   "verdict": "significant but BELOW Meltra 320K control; signal in thermophile contrasts only"
+  },
+  "test529_450K_fixed_baseline_n528": {
+   "spearman_mean": 0.4119,
+   "spearman_ci95": [
+    0.385,
+    0.44
+   ],
+   "spearman_median": 0.4637,
+   "vs_meltra_spearman": {
+    "wilcoxon_p": 0.000979,
+    "wins": 242,
+    "verdict": "loses"
+   },
+   "pearson_mean": 0.4614,
+   "pearson_median": 0.5123,
+   "pearson_p": 9.46e-47,
+   "mae_A_mean": 8.19,
+   "mae_A_median": 8.44,
+   "mae_p": 2.7e-79,
+   "meltra_ref": {
+    "spearman_mean": 0.4535,
+    "spearman_median": 0.4839,
+    "pearson_mean": 0.6373,
+    "mae_mean": 2.84
+   },
+   "control_320K": {
+    "spearman_mean": 0.7801,
+    "vs_meltra_spearman_p": 0.132,
+    "verdict": "ties Meltra on Spearman at 320K"
+   },
+   "note": "FIXED BASELINE, NOT a temperature prediction"
+  }
+ },
+ "verdict": "Falls on the same walls, with one borderline exception (Gromiha 0.613, p=0.00047; edge over Meltra borderline, below Meltra on Fang).",
+ "sources": [
+  "q2/bfactor300/bfactor300_q2_results.json",
+  "q2/s2/s2_q2_results.json",
+  "q2/meltome/meltome_q2_results.json",
+  "q2/pocketminer/pocketminer_q2_results.json",
+  "q2/cypa/cypa_q2_results.json",
+  "q2/gromiha/gromiha_q2_results.json",
+  "q2/test529_450k/test529_450k_q2_results.json",
+  "dynaprot/dynaprot_q1_results.json"
+ ]
+}

@@ -1,0 +1,833 @@
+{
+ "scope": "FULL SET \u2014 5,398 mdCATH domains, Gate 3 split seed 42 (train 4319 / val 533 / test 529). NOT the pilot-100. This file replaces the pilot-scope parent-PDB numbers in idea3_peer_review_checks.json (which ran check 1 on 105 domains).",
+ "source_script": "scripts/92_parent_pdb_leak_full.py (review F1 fix)",
+ "supersedes": "idea3_peer_review_checks.json parent_pdb_leak / test_domains_sharing_parent_pdb_with_train (pilot-100 scope)",
+ "n_domains": 5398,
+ "split_seed": 42,
+ "split_sizes": {
+  "train": 4319,
+  "val": 533,
+  "test": 529
+ },
+ "n_parent_pdb_codes": 4897,
+ "parent_pdb_spanning_splits": {
+  "4ak1": [
+   "test",
+   "train"
+  ],
+  "5jtw": [
+   "test",
+   "train"
+  ],
+  "1z6t": [
+   "train",
+   "val"
+  ],
+  "2a6h": [
+   "train",
+   "val"
+  ],
+  "2xzm": [
+   "train",
+   "val"
+  ],
+  "3cuq": [
+   "test",
+   "train"
+  ],
+  "3t5x": [
+   "train",
+   "val"
+  ],
+  "1rif": [
+   "test",
+   "train"
+  ],
+  "2eyq": [
+   "train",
+   "val"
+  ],
+  "4tx8": [
+   "train",
+   "val"
+  ],
+  "3q8d": [
+   "test",
+   "train"
+  ],
+  "1vw4": [
+   "test",
+   "train",
+   "val"
+  ],
+  "1pjq": [
+   "test",
+   "train"
+  ],
+  "4gx0": [
+   "test",
+   "train"
+  ],
+  "2zyr": [
+   "train",
+   "val"
+  ],
+  "1ea0": [
+   "test",
+   "train"
+  ],
+  "2xn1": [
+   "train",
+   "val"
+  ],
+  "3win": [
+   "test",
+   "train"
+  ],
+  "1b35": [
+   "test",
+   "train"
+  ],
+  "1opo": [
+   "test",
+   "train"
+  ],
+  "2ztn": [
+   "train",
+   "val"
+  ],
+  "1khc": [
+   "test",
+   "train"
+  ],
+  "2ynm": [
+   "test",
+   "train"
+  ],
+  "3c1y": [
+   "test",
+   "train"
+  ],
+  "3n6r": [
+   "train",
+   "val"
+  ],
+  "4ifd": [
+   "train",
+   "val"
+  ],
+  "2xxp": [
+   "test",
+   "train"
+  ],
+  "2rhq": [
+   "train",
+   "val"
+  ],
+  "4oj5": [
+   "train",
+   "val"
+  ],
+  "1k32": [
+   "test",
+   "train"
+  ],
+  "4ncb": [
+   "test",
+   "train"
+  ],
+  "2der": [
+   "test",
+   "train"
+  ],
+  "3oy2": [
+   "test",
+   "train"
+  ],
+  "1vs5": [
+   "train",
+   "val"
+  ],
+  "3jam": [
+   "test",
+   "train"
+  ],
+  "2yev": [
+   "train",
+   "val"
+  ],
+  "3cx5": [
+   "train",
+   "val"
+  ],
+  "3vsm": [
+   "test",
+   "train"
+  ],
+  "1f0x": [
+   "test",
+   "train"
+  ],
+  "1ffv": [
+   "train",
+   "val"
+  ],
+  "3kvn": [
+   "test",
+   "train"
+  ],
+  "2x0s": [
+   "test",
+   "train"
+  ],
+  "3wnz": [
+   "train",
+   "val"
+  ],
+  "3pm9": [
+   "test",
+   "train"
+  ],
+  "1f7u": [
+   "train",
+   "val"
+  ],
+  "1vx7": [
+   "test",
+   "train"
+  ],
+  "1v8c": [
+   "train",
+   "val"
+  ],
+  "2vqe": [
+   "train",
+   "val"
+  ],
+  "3c8y": [
+   "test",
+   "train"
+  ],
+  "1vi7": [
+   "train",
+   "val"
+  ],
+  "1r0v": [
+   "train",
+   "val"
+  ],
+  "5g5g": [
+   "test",
+   "train"
+  ],
+  "1g8k": [
+   "test",
+   "train"
+  ],
+  "4dlq": [
+   "train",
+   "val"
+  ],
+  "4c91": [
+   "test",
+   "train"
+  ],
+  "1jqk": [
+   "train",
+   "val"
+  ],
+  "1jyo": [
+   "train",
+   "val"
+  ],
+  "2e1m": [
+   "test",
+   "train"
+  ],
+  "3k7d": [
+   "test",
+   "train"
+  ],
+  "1l5j": [
+   "test",
+   "train"
+  ],
+  "2hek": [
+   "train",
+   "val"
+  ],
+  "1w36": [
+   "test",
+   "train"
+  ],
+  "1eys": [
+   "test",
+   "train"
+  ],
+  "2inc": [
+   "test",
+   "train"
+  ],
+  "4bsz": [
+   "train",
+   "val"
+  ],
+  "5aj3": [
+   "train",
+   "val"
+  ],
+  "3h0g": [
+   "train",
+   "val"
+  ],
+  "1wth": [
+   "train",
+   "val"
+  ],
+  "3ovu": [
+   "train",
+   "val"
+  ],
+  "3qye": [
+   "train",
+   "val"
+  ],
+  "2cfo": [
+   "train",
+   "val"
+  ],
+  "1vs9": [
+   "train",
+   "val"
+  ],
+  "1yua": [
+   "train",
+   "val"
+  ],
+  "2lf0": [
+   "train",
+   "val"
+  ],
+  "2f5t": [
+   "test",
+   "train"
+  ],
+  "2yeq": [
+   "test",
+   "train"
+  ],
+  "4edg": [
+   "train",
+   "val"
+  ],
+  "2wyh": [
+   "train",
+   "val"
+  ],
+  "1s03": [
+   "train",
+   "val"
+  ],
+  "5a2q": [
+   "train",
+   "val"
+  ],
+  "3zxs": [
+   "train",
+   "val"
+  ],
+  "1ccw": [
+   "train",
+   "val"
+  ],
+  "5gip": [
+   "test",
+   "train"
+  ],
+  "1n0u": [
+   "train",
+   "val"
+  ],
+  "3cb4": [
+   "test",
+   "train"
+  ],
+  "1gax": [
+   "test",
+   "train"
+  ],
+  "1vq8": [
+   "test",
+   "train",
+   "val"
+  ],
+  "4ap5": [
+   "test",
+   "train"
+  ],
+  "2zuo": [
+   "test",
+   "train"
+  ],
+  "2nsf": [
+   "test",
+   "train"
+  ],
+  "1vsa": [
+   "train",
+   "val"
+  ],
+  "1jey": [
+   "test",
+   "train"
+  ],
+  "1efy": [
+   "test",
+   "train"
+  ],
+  "1nd7": [
+   "test",
+   "train"
+  ],
+  "3tix": [
+   "train",
+   "val"
+  ],
+  "1ib8": [
+   "train",
+   "val"
+  ],
+  "3pqs": [
+   "test",
+   "train"
+  ],
+  "3abq": [
+   "test",
+   "train"
+  ],
+  "4akg": [
+   "test",
+   "train",
+   "val"
+  ],
+  "2vk9": [
+   "test",
+   "train"
+  ],
+  "4a18": [
+   "train",
+   "val"
+  ],
+  "2ve7": [
+   "train",
+   "val"
+  ],
+  "2e9x": [
+   "test",
+   "train"
+  ],
+  "2uva": [
+   "test",
+   "train",
+   "val"
+  ],
+  "3o3m": [
+   "test",
+   "train"
+  ],
+  "1lsh": [
+   "test",
+   "train"
+  ],
+  "2fji": [
+   "train",
+   "val"
+  ],
+  "1oao": [
+   "train",
+   "val"
+  ],
+  "3f6k": [
+   "train",
+   "val"
+  ],
+  "4jc0": [
+   "test",
+   "train"
+  ],
+  "2fhz": [
+   "test",
+   "train"
+  ],
+  "2kin": [
+   "train",
+   "val"
+  ],
+  "5b1a": [
+   "test",
+   "train"
+  ],
+  "3x1l": [
+   "test",
+   "train"
+  ],
+  "2hsn": [
+   "test",
+   "train"
+  ],
+  "1qu3": [
+   "train",
+   "val"
+  ],
+  "5lnk": [
+   "test",
+   "train"
+  ],
+  "2uv8": [
+   "train",
+   "val"
+  ],
+  "3gw6": [
+   "train",
+   "val"
+  ],
+  "2w82": [
+   "test",
+   "train"
+  ],
+  "2h6o": [
+   "test",
+   "train",
+   "val"
+  ],
+  "1o75": [
+   "train",
+   "val"
+  ],
+  "3qq5": [
+   "train",
+   "val"
+  ],
+  "1ezj": [
+   "test",
+   "train"
+  ],
+  "1m9s": [
+   "train",
+   "val"
+  ],
+  "3chx": [
+   "test",
+   "train"
+  ],
+  "2wzp": [
+   "test",
+   "train"
+  ],
+  "4ii2": [
+   "train",
+   "val"
+  ],
+  "3or1": [
+   "test",
+   "val"
+  ],
+  "2b9s": [
+   "test",
+   "val"
+  ],
+  "3rfz": [
+   "test",
+   "val"
+  ],
+  "2z4t": [
+   "test",
+   "val"
+  ],
+  "4a15": [
+   "test",
+   "val"
+  ],
+  "3h20": [
+   "test",
+   "val"
+  ],
+  "4a0t": [
+   "test",
+   "val"
+  ],
+  "3i9v": [
+   "test",
+   "val"
+  ],
+  "1iq8": [
+   "test",
+   "val"
+  ],
+  "1s5l": [
+   "test",
+   "val"
+  ],
+  "1zvu": [
+   "test",
+   "val"
+  ]
+ },
+ "parent_pdb_leak": true,
+ "test_domains_sharing_parent_pdb_with_train": [
+  "1jeyA03",
+  "1k32A01",
+  "3cb4A05",
+  "3c8yA01",
+  "4akgA16",
+  "1vw4V00",
+  "3x1lB03",
+  "2xxpA02",
+  "3oy2A01",
+  "2e1mC01",
+  "1ea0B04",
+  "2ynmD04",
+  "2e1mC02",
+  "5b1aJ00",
+  "4c91A04",
+  "3chxC00",
+  "1b35D00",
+  "5gipA03",
+  "2nsfA02",
+  "3q8dA02",
+  "3kvnA02",
+  "1opoA02",
+  "2w82A01",
+  "1vw4J01",
+  "4akgA10",
+  "5jtwA06",
+  "2derA02",
+  "2e9xB01",
+  "1khcA02",
+  "1pjqA03",
+  "3jamb00",
+  "4ncbA02",
+  "3k7dA01",
+  "1gaxA04",
+  "4ak1A01",
+  "1f0xA04",
+  "2uvaG07",
+  "3o3mB02",
+  "3cuqC01",
+  "1efyA01",
+  "1nd7A03",
+  "2hsnA01",
+  "3vsmA03",
+  "2x0sA02",
+  "2incC00",
+  "1rifA01",
+  "3pqsA03",
+  "5lnk103",
+  "3winE03",
+  "1eysH02",
+  "2zuoA05",
+  "4jc0A02",
+  "1vx7P01",
+  "2h6oA01",
+  "1g8kC01",
+  "1w36C06",
+  "2fhzA00",
+  "3pm9A04",
+  "2vk9A03",
+  "4ap5A01",
+  "1vq8L01",
+  "1l5jA01",
+  "3c1yA02",
+  "2wzpR03",
+  "3abqA01",
+  "2yeqA02",
+  "1lshB00",
+  "2f5tX02",
+  "1ezjA02",
+  "5g5gB01",
+  "2vk9A01",
+  "1vq8B03",
+  "4gx0B05"
+ ],
+ "n_test_sharing_parent_pdb": 73,
+ "val_domains_sharing_parent_pdb_with_train": [
+  "3t5xA01",
+  "3zxsA04",
+  "4dlqA03",
+  "1vs9O01",
+  "1v8cA02",
+  "3h0gE01",
+  "2zyrB03",
+  "2cfoA05",
+  "1vq8C00",
+  "3cx5E01",
+  "3wnzA04",
+  "5a2qf00",
+  "1yuaA01",
+  "2ztnA02",
+  "2eyqA07",
+  "1vq8X00",
+  "2yevC00",
+  "2lf0A02",
+  "2ve7A01",
+  "1s03G02",
+  "4ii2A03",
+  "1jqkA03",
+  "2fji102",
+  "2kinA00",
+  "4akgA08",
+  "1vsaT01",
+  "1wthA01",
+  "2wyhB06",
+  "3n6rA03",
+  "3qq5A02",
+  "1oaoC01",
+  "3gw6A02",
+  "2wyhA07",
+  "1o75A02",
+  "1vs5T00",
+  "1qu3A05",
+  "3f6kA03",
+  "1vw4L01",
+  "3tixB01",
+  "4edgA01",
+  "2rhqB03",
+  "2uv8G11",
+  "2h6oA02",
+  "1vw4M01",
+  "1ccwB02",
+  "4ifdE00",
+  "1m9sA02",
+  "1z6tA05",
+  "3ovuA00",
+  "2hekA02",
+  "3qyeA02",
+  "1z6tA03",
+  "2xzmV01",
+  "1vw4Z00",
+  "2vqeR00",
+  "4a18L02",
+  "4tx8A01",
+  "4oj5C04",
+  "1vi7A01",
+  "1jyoE00",
+  "1r0vA02",
+  "5aj3P00",
+  "2xzm203",
+  "2xn1A01",
+  "1ib8A01",
+  "2a6hC04",
+  "1f7uA03",
+  "1ffvB03",
+  "4bszA02",
+  "1n0uA03",
+  "1vq8W02",
+  "2uvaG06"
+ ],
+ "n_val_sharing_parent_pdb": 72,
+ "test_domains_sharing_parent_chain_with_train": [
+  "1jeyA03",
+  "1k32A01",
+  "3cb4A05",
+  "3c8yA01",
+  "4akgA16",
+  "3x1lB03",
+  "2xxpA02",
+  "3oy2A01",
+  "2ynmD04",
+  "4c91A04",
+  "5gipA03",
+  "2nsfA02",
+  "3q8dA02",
+  "3kvnA02",
+  "2w82A01",
+  "4akgA10",
+  "5jtwA06",
+  "2derA02",
+  "1khcA02",
+  "1pjqA03",
+  "4ncbA02",
+  "3k7dA01",
+  "1gaxA04",
+  "4ak1A01",
+  "1f0xA04",
+  "2uvaG07",
+  "1efyA01",
+  "1nd7A03",
+  "2hsnA01",
+  "3vsmA03",
+  "2x0sA02",
+  "1rifA01",
+  "3pqsA03",
+  "5lnk103",
+  "2zuoA05",
+  "4jc0A02",
+  "2h6oA01",
+  "1w36C06",
+  "3pm9A04",
+  "2vk9A03",
+  "4ap5A01",
+  "1l5jA01",
+  "3c1yA02",
+  "2wzpR03",
+  "3abqA01",
+  "2yeqA02",
+  "2f5tX02",
+  "1ezjA02",
+  "5g5gB01",
+  "2vk9A01",
+  "4gx0B05"
+ ],
+ "n_test_sharing_parent_chain": 51,
+ "val_domains_sharing_parent_chain_with_train": [
+  "3t5xA01",
+  "3zxsA04",
+  "4dlqA03",
+  "1v8cA02",
+  "2cfoA05",
+  "3wnzA04",
+  "1yuaA01",
+  "2ztnA02",
+  "2eyqA07",
+  "2lf0A02",
+  "4ii2A03",
+  "1jqkA03",
+  "2fji102",
+  "4akgA08",
+  "1wthA01",
+  "2wyhB06",
+  "3n6rA03",
+  "3qq5A02",
+  "1oaoC01",
+  "1o75A02",
+  "1qu3A05",
+  "3f6kA03",
+  "1vw4L01",
+  "3tixB01",
+  "4edgA01",
+  "2rhqB03",
+  "2uv8G11",
+  "2h6oA02",
+  "1ccwB02",
+  "1m9sA02",
+  "1z6tA05",
+  "2hekA02",
+  "3qyeA02",
+  "1z6tA03",
+  "4tx8A01",
+  "1vi7A01",
+  "1r0vA02",
+  "2xn1A01",
+  "1ib8A01",
+  "2a6hC04",
+  "1f7uA03",
+  "1n0uA03",
+  "2uvaG06"
+ ],
+ "n_val_sharing_parent_chain": 43,
+ "cross_check_v2_leakage": {
+  "expected_test_sharing_pdb": 73,
+  "expected_test_sharing_chain": 51,
+  "note": "frozen-model leakage check v2 (2026-12-06), full set. Must match exactly; a mismatch means the split or the rule differs."
+ }
+}
